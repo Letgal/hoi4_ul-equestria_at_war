@@ -2548,12 +2548,25 @@
 
   KIR_EQS_party: "Червоні підкови"
   KIR_EQS_party_long: "Міжнародний комітет Червоних підков"
-  #
+  KIR_neutrality_party_DEL: "КірСил Півдня"
+  KIR_neutrality_party_DEL_long: "Кірійські сили Півдня"
+  KIR_neutrality_party_DEL_SET: "Рада підприємців ТППМ"
+  KIR_neutrality_party_DEL_SET_long: "Рада підприємців Території Підприємства Південного моря" # підглянуто в РЛ
+  KIR_fascism_party_DEL: "ПОЗДП"
+  KIR_fascism_party_DEL_long: "Присяжний орден завоювання Далекого Півдня" # підглянуто в РЛ
+  KIR_remnants_party: "Залишки"
   KIR_pirate_party: "Пірати Перламутра"
   KIRIN_VERMILION_PARTY_fascism: "Імперська рада"
   KIRIN_VERMILION_PARTY_fascism_LONG: "Віцекоролівська рада імперської Кіноварної династії"
   KIRIN_VERMILION_PARTY: "Кіноварна рада"
   KIRIN_VERMILION_PARTY_LONG: "Віцекоролівська рада Кіноварної династії"
+  KIR_PRS: "Спільнота проникнення крізь завісу" # підглянуто в РЛ
+  FRV_communism_name: "КГК" ##big tent left-wing popular front
+  FRV_communism_name_long: "Конфедерація громадянських комітетів"
+  FRV_democratic_name: "Тимчасові збори" ##harmonist socdem liberal assembly
+  FRV_democratic_name_long: "Тимчасові збори Пахощів"
+  FRV_democratic_name_A: "Народні збори"
+  FRV_democratic_name_A_long: "Народні збори Пахощів"
   #
 
   CFR_neutrality_name_long: "Тимчасова військова адміністрація чейнджлінґів у Пахощах"
@@ -2574,6 +2587,7 @@
   KIR_fascism_bloc_party_long: "Правий альянс"
 
   harmonic_constitutionalism_KIR: "Демократичний матріархізм"
+  KIR_harmonic_constitutionalism_desc: "Під демократичним матріархізмом розуміють вид гармонії, винятковий для Кірії, що поєднує республіканські, монархістські та теократичні елементи. Верховний матріарх Кіноварної династії залишається моральною, політичниою й духовною лідеркою Кірії та народу кірінів. Однак її пряме втручання в управління царством передане прем'єр-міністрові Кірії та демократично вибраному двокамерному законодавчому органу Кірії, котрий включає в себе Ранковий секретаріат і Національний пленум провінцій."
 
  ### ПЕРСОНАЖІ ###
   # Лідери
@@ -2625,6 +2639,30 @@
   KIR_fleethoof: "Флітгуф"
   KIR_bright_burn: "Брайт Берн"
 
+ ### РИСИ ###
+  KIR_matriarch_superior: "Верховний матріарх Кірії"
+  KIR_figurehead_matriarch: "Номінальний матріарх" # (&+)
+  KIR_optimistic_reformer: "Оптимістичний реформатор"
+  KIR_bourgeois_modernizer: "Буржуа-націоналістичний модернізатор"
+  KIR_traditional_mystic: "Містикиня-традиціоналістка"
+  KIR_spiritual_communalist: "Духовна комуналістка"
+  KIR_merchant_bank: "Купецький банк"
+  KIR_literati_figurehead: "Старійшина-літератор"
+  military_academy: "Військова академія"
+  KIR_pirate_queen: "Королева піратів"
+  KIR_birdkeeper: "Птахівник" # (&+)
+  KIR_birdkeeper_lar: "$KIR_birdkeeper$"
+  bannerkirin_commander: "Командир знамена" ##unit leader trait
+  KIR_private_military_company: "Приватна військова компанія"
+  KIR_humble_theocrat: "Ієрократ-проректор"
+  KIR_imperial_premier: "Імперський прем'єр"
+  KIR_equestrian_attache: "Еквестрійський аташе"
+  KIR_heavy_works_minister: "Міністр важкої промисловості"
+  KIR_first_minister: "Перший міністр"
+  KIR_president_of_kiria: "Президент Кірії"
+  KIR_kiria_second_first_premier: "Прем'єр Кірії"
+  KIR_nationalist_general: "Кірійський націоналіст"
+  KIR_social_reformer: "Соціальний реформатор"
  ### НАЦІОНАЛЬНІ ДУХИ ###
   KIR_the_silence_dummy: "Сліди Мовчання"
   KIR_silence_dynamic_modifier: "Сліди Мовчання"
@@ -2671,6 +2709,8 @@
   KIR_great_leap_forward_category_spacer1: "\n"
   KIR_GREAT_LEAP_DECISION_TITLE: "[KIR_GREAT_LEAP_DECISION_GET_TITLE]"
   KIR_GREAT_LEAP_DECISION_TITLE_1: "§Y3½-річний план§!"
+  KIR_GREAT_LEAP_DECISION_TITLE_2: "§OВідродж. Кіноварі§!"
+  KIR_GREAT_LEAP_DECISION_TITLE_3: "§CОсяйне процвітання§!"
   KIR_GGO_PROG_BAR_TITLE: "Поступ 3½-річного плану"
   KIR_GGO_PROG_BAR_TITLE_TT: "Було виконано ([?KIR_GGO_PROG_VAR_FOCUS|0+]) із §Y20§! ключових фокусів 3½-річного плану."
   KIR_GGO_TIME_BAR_TITLE: "Час на виконання плану"
