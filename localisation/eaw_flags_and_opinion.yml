@@ -296,6 +296,8 @@
  CHN_GRI_Friendship: "Дружба чейнджлінґів із грифонами"
  not_has_poverty: "Не має §Yбідність§!\n"
  is_griffon_empire_country_tt: "Початкова держава — §Yбудь-яка герцландська країна§!"
+ any_griffon_empire_tag_has_war_with_outsiders_tt: "§YБудь-яка держава Герцланду§! воює з країною поза §YГерцландом§!"
+ any_griffon_empire_tag_has_war_with_outsiders_tt_NOT: "§YЖодна держава Герцланду§! не воює з країною поза §YГерцландом§!"
  is_core_of_griffon_empire_country_tt: "Є осердною землею §Yбудь-якої герцландської країни§!" # CORE
 
  any_controlled_state_is_coastal_tt: "Будь-яка підконтрольна область:\n   Прибережна"

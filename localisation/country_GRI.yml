@@ -1379,7 +1379,7 @@ GRI_central_bank_idea:0 "Zentralbank Griffoniens"
 GRI_central_bank_idea_desc:0 "Банківська справа — це давня традиція грифонів, і Грифенгайм знову гідно слідує цій славній традиції. До обов'язків Центрального Банку Грифонії входять: карбування нової валюти, знищення валюти підробної, забезпечення державного резерву, стримування інфляції, etc.."
 GRI_loyal_officer_core_idea:0 "Entschlossenheit"
 GRI_loyal_officer_core_idea_desc:0 "Рішучість і витривалість ведуть наші війська до перемоги."
-GRI_breadbasket_idea:0 "Brotkorb"
+GRI_breadbasket_idea: "Kornkammer"
 GRI_breadbasket_idea_desc:0 "Три повноцінні порції щодня для кожного грифона в Герцланді, і жоден не піде ображеним. Хай зерно тече рікою."
 GRI_the_anarchy_idea:0 "Die Anarchie"
 GRI_the_anarchy_idea_desc:0 "Сталося немислиме: династія Ґроверів обірвалася. Новий військовий уряд має величезні труднощі з контролем навіть незначних володінь, які він утримує, а дезертирство та бунти стали звичною справою."
@@ -1479,6 +1479,7 @@ archon_eros_desc:0 "Один із найстаріших живих грифон
  GRI_oskar_silverfeather:0 "Оскар Сільверфезер"
  GRI_cornelio_galluzzo:0 "Корнеліо Ґалуццo"
  GRI_andrea_bronzeclaw:0 "Андреа Бронзклоу"
+ GRI_andrea_bronzeclaw_desc:0 "§YBorn§!: 5th of May, 966 in Helheim, Griffonian Empire\n\n§YBiography§!: Praised be Eyr, for she blesses her faithful with a large and healthy family – and such can certainly be said for Andrea Bronzeclaw, her devoted follower.\n\nBorn to a middle-class family, Bronzeclaw early on felt pulled toward serving Eyr. At the age of seventeen, she decided to become an ordained midwife in the Order of Eyr's Grace, a charitable order providing poor families with the necessary medical consultations during and after pregnancy. For the next twelve years – four as acolyte and eight as professed sister – she became the leader of the Griffenheim chapter, a role that included being a priestess at Eyr's temple in the city. Climbing the ranks further, she became head priestess of Eyr in Griffenheim, the first from the Order of Eyr's Grace.\n\nShe is universally acknowledged as empathetic, sociable and cheerful, skilled in bringing together the enamoured, calming chaotic families and comforting the bereaved. On a personal level, Eyr did also show her favour: she has borne five chicks, including healthy twins, something rare for griffons, and has adopted three more as orphans.\n\n§YPortrait by§!: SilverFeathers" # (!)
  GRI_eggert_silverplume:0 "Еґґерт Сільверплюм"
  GRI_konrad_grimclaw:0 "Конрад Ґрімклоу"
  GRI_harald_hardbeak:0 "Гаральд Хардбік"
@@ -1515,6 +1516,7 @@ archon_eros_desc:0 "Один із найстаріших живих грифон
  NCH_puppet_leader:0 "Команндор Ґолден Вінґ"
  NTR_puppet_leader:0 "Найт Воршіппер"
  MIT_puppet_leader:0 "Король Аґамемнон IV"
+ MIT_puppet_leader_desc:0 "§YBorn§!: 12th of May, 962, Royal Palace, Aster's Landing, Kingdom of Asterion\n\n§YBiography§!: For the first ten years of his life, the then-Crown Prince Agamemnon, son of Queen Penelope II and her husband Alexios, lived a comfortable and quiet life in the royal palace, located just outside of Aster's Landing. Despite the relative calm, the young prince could feel how unpopular the monarchy had become, being seen as little more than representatives of griffon rule.\n\nIn 979, after republican rebels had stormed Griffenheim, the imperial garrison on Asterion was thrown into disarray, and not much later, the "Restoration War" would start, as pro-democratic and republican rebels rose up across the countryside. After some months of gruelling fighting, the rebels were finally able to overrun the monarchist forces, and the royal family was forced to flee into exile in the dead of night.\n\nIn the following years, the royal family wandered from court to court and city to city. Eventually, they made their way to Griffenheim, where Grover V granted them an annuity which allowed them to maintain a small estate and Agamemnon to study law in Yale. In 993, he married Helena Telemòn, a noble who also had fled the revolution. Two years later, his mother Penelope died, leaving Agamemnon to become the pretender to the Asterionese throne. In the years since, he has lived with his father and younger brother in Griffenheim and maintained a small law office, having mostly given up on his title. In 1004, Helena bore him a daughter, Princess Iphigenia.\n\nNow, however, as the empire has retaken the islands and subjugated the minotaurs once more, he was pulled back to the forefront of Asterionese politics, being restored as King Agamemnon IV. Under heavy protection from an imperial guard, he now lives on the very same estate where he spent his early years. It is no secret to him that he is almost universally hated and regarded as a foreign puppet, but he sees his reign as preferable over direct rule from Griffenheim.\n\n§YPortrait by§!: BunnyShrubby" # (!)
  RIV_puppet_leader:0 "Марк Флюсскатце" #Заглушка на випадок смерті стокової лідерки, Конради Сільвервінґ
 
  GRI_diana_von_mirabelle:0 "Diana von Mirabelle" # (!) # Ignatius and Loudbark regency
@@ -1601,8 +1603,9 @@ GRI_kurt_spiel_desc:0 "§YНародився§!: 14 листопада 972 ро�
  GRI_proposal_accepted:0 "§YГрифоно-Чейнджлінзьку§! Програму Військового Обміну було §Gприйнято§!\n\n"
  GRI_program_ongoing:0 "§YВійськовий Обмін§! §Yтриває§!\n\n"
  GRI_eros_dead:0 "Ерос зустрівся з Бореєм"
- GRI_empire_rising_flag:0 "Імперія повстала з попелу, або інша держава об'єднала Герцланд"
+ GRI_empire_rising_flag:0 "§YІмперія§! повстала з попелу, або інша держава об'єднала §YГерцланд§!"
  GRI_army_and_air_unlocked:0 "Райхсармії було надано підтримку"
+ received_trd_navy:0 "Has reclaimed the Imperial Navy" # (!)
 
  ### Партії ###
  GRI_neutrality_party: "Kaiserpartei"

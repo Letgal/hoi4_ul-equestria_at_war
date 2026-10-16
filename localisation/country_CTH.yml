@@ -1373,6 +1373,8 @@
  CTH_charger_mercs_desc:0 ""
  CTH_knight_mercs:0 "Найняти вінґбардійських кондотьєрів"
  CTH_knight_mercs_desc:0 ""
+ CTH_storm_mercs: "Найняти найманців-істот бурі"
+ CTH_storm_mercs_desc: ""
  CTH_dragon_mercs:0 "Найняти драконів-найманців"
  CTH_dragon_mercs_desc:0 ""
 
@@ -2870,6 +2872,7 @@
  CTH_pegasus_merc_tt:0 "Створює одну дивізію з §YПегасів§! шириною фронту 20.\n"
  CTH_charger_merc_tt:0 "Створює одну дивізію §YНалітників§! шириною фронту 20.\n"
  CTH_knight_merc_tt:0 "Створює одну дивізію §YЛицарів§! шириною фронту 20.\n"
+ CTH_storm_merc_tt: "Створює одну дивізію §Yістот бурі§! з шириною фронту 20.\n"
  CTH_dragon_mercs_tt:0 "Створює одну дивізію §YДраконят§! шириною фронту 20.\n"
  CTH_unlock_trade_decisions:0 "Розблоковує §YТоргові рішення§!\n"
  CTH_trade_capacity_tt:0 "Наразі наш §Yторговий потенціал§! дорівнює [?trade_capacity]. У нас є [?trade_partners^num] §Yторговельних партнерів§!"\n"

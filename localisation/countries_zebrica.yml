@@ -886,9 +886,9 @@ KXN: "Лан Кір" # Лан кір?
  KXN_neutrality: "Ланкірська конфедерація"
  KXN_neutrality_DEF: "Ланкірська конфедерація"
  KXN_neutrality_ADJ: "Ланкірськ"
- KXN_communism: "Бордові кіри"
- KXN_communism_DEF: "Бордові кіри"
- KXN_communism_ADJ: "Кірськ" # Кірськ. бордов.
+ KXN_communism: "Conciliar Kiran Vanguard" # (!)
+ KXN_communism_DEF: "Conciliar Kiran Vanguard" # (!)
+ KXN_communism_ADJ: "Кірськ"
 
 KHM: "Кхамрін"
  KHM_DEF: "Кхамрін"

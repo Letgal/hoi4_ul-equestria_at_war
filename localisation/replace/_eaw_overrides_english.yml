@@ -360,6 +360,8 @@
   EFFECT_MANPOWER_ADD_COUNTRY: "Поні-ресурси: $VAL|+=0$."
   EFFECT_DISABLE_TEMPLATE_EDITTING: "Забороняє редагувати шаблон дивізій $NAME|H$ та тренувати й розпускати війська з ним."
   EFFECT_ENABLE_TEMPLATE_EDITTING: "Дозволяє редагувати шаблон дивізій $NAME|H$ та тренувати й розпускати війська з ним."
+  EFFECT_WHITE_PEACE_WITH: "Білий мир із державою $COUNTRY|Y$."
+  EFFECT_SET_TRUCE: "Підписує перемир'я з державою $COUNTRY|H$ до $DATE|H$."
 
  #events_l
   GAME_OVER_TT: "§RГра закінчиться для Вас.§!\n"

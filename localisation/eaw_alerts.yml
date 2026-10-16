@@ -49,3 +49,9 @@ eaw_alert_desc: "[Get_eaw_alert_description]\n[!alert_click]\n§GКлацніт�
 ## ZOO
  eaw_alert_ZOO_available_railroad_construction: "Доступне будівництво залізничного маршруту" # (&): зміни назву програми, коли буде переклад Зонґа. ~ L.H.
  eaw_alert_ZOO_available_railroad_construction_Desc: "Ми можемо розпочати будівництво нового залізничного маршруту у £decision_icon_small §Yпрограмі «Рейки й держава»§!."
+
+## KXN
+ eaw_alert_KXN_avarice: "Попередження: пожадливість"
+ eaw_alert_KXN_avarice_Desc: "§OПожадливість§! Лан Кіру необхідно задовольнити!"
+ eaw_alert_KXN_bloodlust: "Попередження: кровожерливість"
+ eaw_alert_KXN_bloodlust_Desc: "§OКровожерливість§! Лан Кіру необхідно задовольнити!"

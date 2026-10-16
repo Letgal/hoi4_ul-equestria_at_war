@@ -686,3 +686,5 @@
  OLE_johan_exiled_tp: "§YКороль Юган «Дьєвулен» буде засланий.§!\n"
  OLE_johan_dungeon_tp: "§YКороль Юган «Дьєвулен» буде ув’язнений.§!\n"
  V_Seer_TP:0 "§RПровидці підтримають ваші законні претензії на трон, однак ви будете в їхньому боргу.§!\n"
+
+ OLE_rehabilitate_generals_tp: "Список генералів, котрих можна пощадити, якщо вони стали на бік ворога в нашій громадянській війні:\n§Y$OLE_roshuo$\n$OLE_haakon$\n$OLE_perkele_chief$\n$OLE_maantlerhime$\n$OLE_einair_kainen$\n$OLE_alvari_pirhonen$\n$OLE_eilert$\n$OLE_ansa_sito$\n$OLE_virta$\n$OLE_rikka_kaalinpaa$§!"
