@@ -11,15 +11,15 @@
  KIR_PSOL_alerticon_8_tt: "[!KIR_PSOL_alerticon_8_click]"
 
  #The text for your alerts. Some of them include named data scripted loc and require additional processing in their scripted loc reference.
- KIR_PSOL_alerticon_title_1: "§YНема керівної партії§! (провінційний сейм)"
+ KIR_PSOL_alerticon_title_1: "§YНемає керівної партії§! (провінційний сейм)"
  KIR_PSOL_alerticon_title_1_desc: "Провінційні сейми без керівної партії: [THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
- KIR_PSOL_alerticon_title_2: "§YВиберіть нові керівну партію§! (провінційний сейм)"
+ KIR_PSOL_alerticon_title_2: "§YВиберіть нову керівну партію§! (провінційний сейм)"
  KIR_PSOL_alerticon_title_2_desc: "Ми можемо вибрати нову керівну партію для: [THIS.KIR_PSOL_alert_location_array_recursive_loc_2]"
  KIR_PSOL_alerticon_title_3: "§YПризупинений провінційний сейм§!"
  KIR_PSOL_alerticon_title_3_desc: "Призупинені провінційні сейми: [THIS.KIR_PSOL_alert_location_array_recursive_loc_3]"
- KIR_PSOL_alerticon_title_4: "§YНема керівної партії§! (муніципалітет)"
+ KIR_PSOL_alerticon_title_4: "§YНемає керівної партії§! (муніципалітет)"
  KIR_PSOL_alerticon_title_4_desc: "Муніципалітети без керівної партії: [THIS.KIR_PSOL_alert_location_array_recursive_loc_4]"
- KIR_PSOL_alerticon_title_5: "§YВиберіть нові керівну партію§! (муніципалітет)"
+ KIR_PSOL_alerticon_title_5: "§YВиберіть нову керівну партію§! (муніципалітет)"
  KIR_PSOL_alerticon_title_5_desc: "Ми можемо вибрати нову керівну партію для: [THIS.KIR_PSOL_alert_location_array_recursive_loc_5]"
 
  KIR_PSOL_alert_location_array_recursive_loc_1_tt: "\n - Провінційний сейм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_1.GetName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
