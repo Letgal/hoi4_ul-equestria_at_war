@@ -81,9 +81,9 @@ INFUNSTRUCTURE: "Початкова інфраструктура"
 GREAT_WAR_AI_BUFFS: "£eaw_text£ Бонуси для ШІ під час Великої війни"
  RULE_OPTION_BUFFS_REMOVED_DESC: "ШІ Еквестрії не отримує жодні бонуси, воюючи проти Земель Чейнджлінґів.\n\nПеребіг £eaw_text£ §YEquestria at War§! за замовчуванням. Рекомендовано."
  RULE_OPTION_BUFFS_ADDED: "Бонуси для ШІ Еквестрії"
- RULE_OPTION_DEFAULT_BUFFS_DESC: "Еквестрія отримає різні бонуси під час війни проти Земель Чейнджлінґів, якщо та перебуває під керівництвом ШІ."
+ RULE_OPTION_DEFAULT_BUFFS_DESC: "Еквестрія отримає різні бонуси під час війни проти Земель Чейнджлінґів, якщо та перебуває під керівництвом ШІ.\n\n§YDetailed explanation§!: Equestria will begin the game without her economy and conscription laws locked. Equestria will gain one-time surges of ponypower, political power, and a core attack & core defense bonus after reaching 12% capitulation, and another time at either 25% capitulation, or 50% capitulation if the Changelings control the "Amethyst Basin" state." # (!)
  RULE_OPTION_CHN_BUFFS_ADDED: "Бонуси для ШІ Земель Чейнджлінґів"
- RULE_OPTION_DEFAULT_CHN_BUFFS_DESC: "Землі Чейнджлінґів отримають різні бонуси під час війни проти Еквестрії, якщо ті перебувають під керівництвом ШІ."
+ RULE_OPTION_DEFAULT_CHN_BUFFS_DESC: "Землі Чейнджлінґів отримають різні бонуси під час війни проти Еквестрії, якщо ті перебувають під керівництвом ШІ..\n\n§YDetailed explanation§!: Vaspier will be hired for free. The Changelings will begin the game with Extensive Conscription and War Economy. They will also begin the game with higher war support, increased starting political power, and they will be granted 100% research bonuses for several tank and plane technologies. The "Plan 'Alicorn Sunset'" and "Plan 'Steel Chitin'" national spirits have their effects strengthened. Several focuses that grant equipment, such as tanks and airplanes, will grant more of that equipment." # (!)
 
 DAY_NIGHT_OVERRIDE:0 "£eaw_text£ Day and Night Override" # (!)
  RULE_OPTION_DN_ENABLED:0 "Enabled"
@@ -119,8 +119,8 @@ EOG_APRIL_FOOL_STATUS: "Єресь Донкло"
  RULE_OPTION_EOG_APRIL_FOOL: "ЗА ІМПЕРАТОРА!"
  RULE_OPTION_EOG_APRIL_FOOL_DESC:0 "§YThe Emperor of Griffonkind will rise, and Griffonia shall bow to its rightful master.§!\n\nЦей вміст є частиною спільного проєкту між командами £eaw_text£ §YEquestria at War§! і §8Unification Wars§!, віднесений на 1-е квітня 2023 року.\n\n§AПримітка перекладача: вміст не перекладено.§!"
 
-ABY_APRIL_FOOL_STATUS: "Каценрайх"
- RULE_OPTION_ABY_APRIL_FOOL: "Кіт із далекого космосу" # Кац
+ABY_APRIL_FOOL_STATUS: "Катценрайх"
+ RULE_OPTION_ABY_APRIL_FOOL: "Кіт із далекого космосу" # Кат
  RULE_OPTION_ABY_APRIL_FOOL_DESC:0 "§YKaiser Kattail, the supreme ruler of the Katzenartig Imperium has once more begun the cycle, only to find himself not on his preferred world of Flusion...§!\n\nЦей вміст є частиною спільного проєкту між командами £eaw_text£ §YEquestria at War§! і §OGigastructural Engineering§!, віднесений на 1-е квітня 2024 року.\n\n§AПримітка перекладача: вміст не перекладено.§!"
  RULE_OPTION_ABY_APRIL_FOOL_HARD: "§RВажко§!: Дика поїздочка кайзера"
  RULE_OPTION_ABY_APRIL_FOOL_HARD_DESC:0 "§YKaiser Kattail, the supreme ruler of the Katzenartig Imperium has once more begun the cycle, only to find himself not on his preferred world of Flusion...§!§R and prepares for a showdown of cataclysmic proportions!§!\n\nThis is a §Rsignificantly more difficult§! version of the §YKaiser Kattail§! April fools, only for the best of Kaisers!\n\nIf playing as §YKattail§!, the Conquest Timer will give §Y3 days§! (§Y1.5 days§! during the Continental Conquests) per conquered state rather than §Y6 days§! (§Y3 days§! during the Continental Conquests), all of Kattail's enemies will progressively get stronger and stronger buffs as he conquers, and the §YUFS§! will form slightly earlier.\n\nIf playing §Yagainst Kattail§!, he will progressively get stronger and stronger buffs as he conquers more.\n\nIf both Kattail and another nation aren't AI, then the Kattail player will receive the penalties.\n\nЦей вміст є частиною спільного проєкту між командами £eaw_text£ §YEquestria at War§! і §OGigastructural Engineering§!, віднесений на 1-е квітня 2024 року.\n\n§AПримітка перекладача: вміст не перекладено.§!"

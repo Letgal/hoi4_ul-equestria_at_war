@@ -7,6 +7,9 @@
 # country_ALO
  ALO_king_euzegoar: "Король Евзеґор"
 
+ ALO_remnant: "Розбите королівство"
+ ALO_desert_tribes: "Союзні пустельні племена"
+
 # country_BLT
  BLT_king_boltrus: "Король Болтрус"
 
@@ -156,6 +159,34 @@
  Generic_chisimbi_cosmetic_tag_placeholder_fascism_DEF: "Чісімбійська імперія"
  Generic_chisimbi_cosmetic_tag_placeholder_fascism_ADJ: "Чісімбійськ"
 
+ chisimbi_unification_decisions: "Чісімбійські об'єднавчі війни"
+ chisimbi_consolidate_south: "Консолідувати південне Чісімбі"
+ chisimbi_consolidate_north: "Консолідувати північне Чісімбі"
+ chisimbi_start_central_conflict: "Перетнути розрив"
+ chisimbi_zeblu_attack_center: "Випустити орду"
+ chisimbi_twizanyika_attack_center: "Захопити Твізаньїку"
+ chisimbi_twizanyika_backstab_center: "Напасти на середнє Чісімбі"
+
+ unite_chisimbi_category: "Об'єднання Чісімбі"
+ unite_chisimbi_decision: "Закінчити об'єднавчі війни"
+
+ chisimbi_expansion_category: "Чісімбійське розширення"
+ chisimbi_expand_zongolese: "Вторгнутись у джунглі Зонґо"
+ chisimbi_consolidate_zongo: "Консолідувати зонґолезькі племена"
+ chisimbi_expand_far_south: "Розширитися на крайній південь"
+ chisimbi_consolidate_far_south: "Інтегрувати зебр далекого півдня"
+ chisimbi_consolidate_the_isles: "Інтегрувати острови"
+ chisimbi_expand_zakiria: "Убезпечити наш південний фланг"
+ chisimbi_expand_kiria: "Вторгнутись у Кірію"
+
+ ### МІТКИ ###
+ chisimbi_central_conflict_started: "Середнє Чісімбі перебуває у війні"
+ chisimbi_internal_consolidated: "Наші нові землі консолідовано"
+ chisimbi_has_united: "Чісімбі було об'єднано"
+ chisimbi_zeblu_attacked: "Зеблу напали на середнє Чісімбі"
+
+ chisimbi_attaking_someone_flag: "Ми готуємо напад"
+
 # country_CME
  CME_reunited_fascism: "Кемелкандська держава"
  CME_reunited_fascism_DEF: "Кемелкандська держава"
@@ -293,6 +324,39 @@
  Deerkind_formable_communism_DEF: "Паноленячий Союз"
  Deerkind_formable_ADJ: "Оленяч"
 
+ ### ПАРТІЇ ###
+  CTL_fascism_hoversholm_party: "Говерсгольмова вісь"
+  CTL_fascism_hira_party: "Рамачанина вісь"
+  CTL_fascism_gurat_party: "Ґуратова вісь"
+
+  CTL_neutrality_party_dem: "Чітальська народна партія"
+  CTL_democratic_party_dem: "Ліберальна партія Чіталу"
+  CTL_national_party: "Національна партія Чіталу"
+
+  CTL_democratic_party_co7: "Давіртанненова банда"
+  CTL_neutrality_party_co7: "Рада семи"
+  CTL_fascism_party_co7: "Реформістські фракції"
+
+  CTL_neutrality_party_con: "Республіканська партія–Г"
+  CTL_neutrality_party_con_long: "Республіканська партія Чітальської конфедерації — говерсгольмісти"
+
+  CTL_communism_party_con: "Республіканська партія–Ш"
+  CTL_communism_party_con_long: "Республіканська партія Чітальської конфедерації — шахіти"
+
+  CTL_real_neutrality_party_con: "Республіканська партія–Ц"
+  CTL_real_neutrality_party_con_long: "Республіканська партія Чітальської конфедерації — централісти"
+
+  CTL_fascism_party_con: "National Rejuvination Party"
+  CTL_fascism_party_con_long: "Chitali National Rejuvination Party"
+
+  CTL_neutrality_party_ben: "Якобіанські традиціоналісти"
+  CTL_democratic_party_ben: "Бендженові лоялісти"
+
+  CTL_fascism_party_jak: "Дім Кудлінен"
+  CTL_neutrality_part_jak: "Дім Кудлінен"
+
+  CTL_fascism_party_bhu: "Віту Ґурат" # (&): не знаю, що це значить. слід перевірити. ~ L.H.
+
  ### ПЕРСОНАЖІ ###
   CTL_benjen_v: "Бенджен V"
   CTL_council_of_three: "Рада трьох"
@@ -305,7 +369,7 @@
   CTL_sven: "Свен Авендлен"
   CTL_winter_glades: "Вінтер Ґлейдс"
   CTL_bhushan: "Бгушан Ґурат"
-  CTL_bhushan_ii: "Бгушан II"
+  CTL_bhushan_ii: "Бгушан II"
   CTL_davirtannen: "Бенджен Давіртаннен"
   CTL_ivar_hoversholm: "Івар Говерсгольм"
   CTL_konnar: "Коннар"
@@ -313,7 +377,7 @@
   CTL_jarald_virannen: "Яральд Віраннен"
   CTL_ana_srati: "Ана Шраті"
   CTL_LMB_elik: "Елік Бароннен"
-  CTL_LMB_wasil: "Васіль Канлі"
+  CTL_LMB_wasil: "Васіль Кагнлі"
   CTL_LMB_pensha: "Пенша Рашантх"
   CTL_LMB_jakob: "Якуб I"
   CTL_ascended_hoversholm: "ВОЗНЕСЕНИЙ ІВАР ГОВЕРСГОЛЬМ"
@@ -323,6 +387,40 @@
  CTL_faction: "Осткранбійський альянс"
  CTL_Olenian_Alliance: "Відновники Дірлаґа" # інак. Реставраціоністи
  CTL_Hindian_Alliance: "Всегіндійський національний блок"
+
+ ### РИСИ ###
+ CTL_benjen_trait: "Добрий вікінг"
+ CTL_the_harmonic_benjen_trait: "Добрий вікінг"
+ CTL_prince_of_cervids: "Принц оленевих"
+ CTL_the_cooler_benjen_trait: "Спадкоємець повелителів морів"
+ seer_occultist: "Протеже Коннара"
+ CTL_intellectual: "Найнудніший олень Чіталу"
+ CTL_staunch_progressive: "Запальний прогресивіст"
+ #CTL_kind_soul:0 "Revolutionary Equinophile"
+ #CTL_enlightened_executive:0 "Narcissistic Visionary"
+ #CTL_scheming_spymistress:0 "Scheming Spymistress"
+ #CTL_scheming_spymistress2:0 "The Watchful Mother of Chital"
+ CTL_scheming_spymistress3: "Мати і захисниця"
+ #CTL_liberator:0 "Vituvippavar"
+ #CTL_upjumped_socialite:0 "Jumped-up Socialite"
+ #CTL_biased_bureaucrat:0 "Biased Businessdeer"
+ CTL_bureaucratic_nightmare: "Бюрократичний кошмар"
+ #CTL_bloated_manufacturer:0 "Bloated Manufacturer"
+ CTL_voice_of_the_people: "Голос народу"
+ CTL_father_of_a_new_chital: "Батько Чіталу"
+ #CTL_whippersnapper:0 "Presumptuous Pipsqueak"
+ #CTL_whippersnapper_restrained:0 "Secluded Sovereign"
+ #CTL_whippersnapper_embraced:0 "Jakob's Favorite Nephew"
+ #CTL_a_bride_for_chital:0 "A Bride for Chital"
+ CTL_pride_of_the_south: "Гордість півдня"
+ CTL_neolib_moment: "Найнудніший олень у Чіталі"
+ #CTL_to_the_nines:0 "To the Nines"
+ #CTL_dannya_trait:0 "Carpetbagging Insurgent"
+
+ ### НАЗВИ ###
+ VICTORY_POINTS_17874: "Ааттогамн"
+ CTL_vp_ivorhamn: "Іворгамн"
+ CTL_vp_valdehamn: "Валдегамн"
 
 # country_CVA
  CVA_CTH_fascism: "Кольтфагенська республіка"
@@ -367,8 +465,8 @@
  CVA_army_communism: "Визвольна армія сходу"
  CVA_army_communism_DEF: "Визвольна армія сходу"
 
- CVA_neutrality_party: "Ґерзиди"
- CVA_neutrality_party_long: "Ґерзиди"
+ CVA_neutrality_party: "Ґерзіди"
+ CVA_neutrality_party_long: "Ґерзіди"
  CVA_communism_party: "ВАС"
  CVA_communism_party_long: "Визвольна армія сходу"
  CVA_democratic_party: "Гармоніти"
@@ -453,7 +551,7 @@
  ### ПЕРСОНАЖІ ###
   CVA_zenarvo_ozid: "Зенарво Озід"
   CVA_zeshmunazash_zeirutid: "Зешмуназаш Зейрутід"
-  CVA_zarishat_zeirutid: "Zarishat Зейрутід"
+  CVA_zarishat_zeirutid: "Зарішат Зейрутід"
   CVA_zalibi_zhandos: "Залібі Згандос"
   CVA_dolma_lurung: "Долма Лурунґ"
   CVA_caw_prestes_wingos: "Ко Престес Вінґос"
@@ -479,24 +577,6 @@
 
  DED_VMP: "Королівство Опівночі"
  DED_VAM: "Королівство Вічності"
-
- monster_equipment: "Спорядження монстрів"
- monster_equipment_0: "Спорядження монстрів"
- monster_equipment_0_short: "Спорядження монстрів"
-
- ded_anti_infantry_monster: "Мантикори"
- ded_anti_infantry_monster_2: "Хімери"
- ded_heavy_monster_2: "Гідри"
- ded_heavy_monster: "Титани"
- ded_tatzlwurm: "Татцельвурми"
- ded_anti_tank_monster: "Пращехвости"
- ded_light_aircraft: "Летючі свині"
- ded_heavy_aircraft: "Рухи"
- ded_transport: "Ведмежуки"
- ded_sea_monster: "Морські змії" # від “змій”, не “змія”
- ded_big_sea_monster: "Левіафани"
- ded_fish: "Морські змії" # від “змій”, не “змія”
- ded_big_fish: "Левіафани"
 
 # country_DEL_AF
  ### ПЕРСОНАЖІ ###
@@ -532,6 +612,8 @@
   DEL_AF_royvibobb: "Кін Стар"
   DEL_AF_japsterdam: "Япстердам" # 13371
   DEL_AF_drenthe: "Дренте"
+
+ DEL_undead_occupation: "Окупація мерцями"
 
 # country_DMT
  DMT_fascism: "Діамантова Гора"
@@ -762,6 +844,164 @@
  FAT_APRILFOOLS_communism_DEF: "Єресь Донкло"
  FAT_APRILFOOLS_communism_ADJ: "Маарськ"
 
+# country_FEA
+ FEA_c_takeover_tag_fascism: "Фетізька національна республіка"
+ FEA_c_takeover_tag_fascism_DEF: "Фетізька національна республіка"
+ FEA_c_takeover_tag_fascism_ADJ: "Фетізьк"
+ FEA_c_takeover_tag_democratic: "Фетізька республіка"
+ FEA_c_takeover_tag_democratic_DEF: "Фетізька республіка"
+ FEA_c_takeover_tag_democratic_ADJ: "Фетізьк"
+ FEA_c_takeover_tag_neutrality: "Фетізька республіка"
+ FEA_c_takeover_tag_neutrality_DEF: "Фетізька республіка"
+ FEA_c_takeover_tag_neutrality_ADJ: "Фетізьк"
+ FEA_c_takeover_tag_communism: "Об'єднані комуни Фетізії"
+ FEA_c_takeover_tag_communism_DEF: "Об'єднані комуни Фетізії"
+ FEA_c_takeover_tag_communism_ADJ: "Фетізьк"
+
+ FEA_socdem_takeover_tag_fascism: "Фетізька соціальна республіка"
+ FEA_socdem_takeover_tag_fascism_DEF: "Фетізька соціальна республіка"
+ FEA_socdem_takeover_tag_fascism_ADJ: "Фетізьк"
+ FEA_socdem_takeover_tag_democratic: "Фетізька республіка"
+ FEA_socdem_takeover_tag_democratic_DEF: "Фетізька республіка"
+ FEA_socdem_takeover_tag_democratic_ADJ: "Фетізьк"
+ FEA_socdem_takeover_tag_neutrality: "Фетізька республіка"
+ FEA_socdem_takeover_tag_neutrality_DEF: "Фетізька республіка"
+ FEA_socdem_takeover_tag_neutrality_ADJ: "Фетізьк"
+ FEA_socdem_takeover_tag_communism: "Фетізька республіка"
+ FEA_socdem_takeover_tag_communism_DEF: "Фетізька республіка"
+ FEA_socdem_takeover_tag_communism_ADJ: "Фетізьк"
+
+ FEA_heeren_fascism: "Фетізісхе Соціале Републік"
+ FEA_heeren_fascism_DEF: "Де Фетізісхе Соціале Републік"
+ FEA_heeren_fascism_ADJ: "Фетізьк"
+ FEA_heeren_democratic: "Фетізька республіка"
+ FEA_heeren_democratic_DEF: "Фетізька республіка"
+ FEA_heeren_democratic_ADJ: "Фетізьк"
+ FEA_heeren_neutrality: "Фетізька республіка"
+ FEA_heeren_neutrality_DEF: "Фетізька республіка"
+ FEA_heeren_neutrality_ADJ: "Фетізьк"
+ FEA_heeren_communism: "Фетізька республіка"
+ FEA_heeren_communism_DEF: "Фетізька республіка"
+ FEA_heeren_communism_ADJ: "Фетізьк"
+
+ FEA_nazbol_takeover_tag_fascism: "Фетізька національна республіка"
+ FEA_nazbol_takeover_tag_fascism_DEF: "Фетізька національна республіка"
+ FEA_nazbol_takeover_tag_fascism_ADJ: "Фетізьк"
+ FEA_nazbol_takeover_tag_democratic: "Фетізька республіка"
+ FEA_nazbol_takeover_tag_democratic_DEF: "Фетізька республіка"
+ FEA_nazbol_takeover_tag_democratic_ADJ: "Фетізьк"
+ FEA_nazbol_takeover_tag_neutrality: "Фетізька республіка"
+ FEA_nazbol_takeover_tag_neutrality_DEF: "Фетізька республіка"
+ FEA_nazbol_takeover_tag_neutrality_ADJ: "Фетізьк"
+ FEA_nazbol_takeover_tag_communism: "Фетізька народна держава"
+ FEA_nazbol_takeover_tag_communism_DEF: "Фетізька народна держава"
+ FEA_nazbol_takeover_tag_communism_ADJ: "Фетізьк"
+
+ FEA_nazbol_empire_tag_fascism: "Національна Республіка Грифонів"
+ FEA_nazbol_empire_tag_fascism_DEF: "Національна Республіка Грифонів"
+ FEA_nazbol_empire_tag_fascism_ADJ: "Грифонськ"
+ FEA_nazbol_empire_tag_democratic: "Республіка Грифонів"
+ FEA_nazbol_empire_tag_democratic_DEF: "Республіка Грифонів"
+ FEA_nazbol_empire_tag_democratic_ADJ: "Грифонськ"
+ FEA_nazbol_empire_tag_neutrality: "Республіка Грифонів"
+ FEA_nazbol_empire_tag_neutrality_DEF: "Республіка Грифонів"
+ FEA_nazbol_empire_tag_neutrality_ADJ: "Грифонськ"
+ FEA_nazbol_empire_tag_communism: "Грифонська народна держава"
+ FEA_nazbol_empire_tag_communism_DEF: "Грифонська народна держава"
+ FEA_nazbol_empire_tag_communism_ADJ: "Грифонськ"
+
+ FEA_STW_union_fascism: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_fascism_DEF: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_fascism_ADJ: "Фетізько-полуничн"
+ FEA_STW_union_communism: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_communism_DEF: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_communism_ADJ: "Фетізько-полуничн"
+ FEA_STW_union_democratic: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_democratic_DEF: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_democratic_ADJ: "Фетізько-полуничн"
+ FEA_STW_union_neutrality: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_neutrality_DEF: "Велике герцогство Фетізьке та Полуничне"
+ FEA_STW_union_neutrality_ADJ: "Фетізько-полуничн"
+
+ feathisia_focus: "Дерево фокусів Фетізії"
+ feathisia_focus_PvdA_led_coalition: "$feathisia_focus$"
+ feathisia_focus_LDP_led_coalition: "$feathisia_focus$"
+ feathisia_focus_FHP_led_coalition: "$feathisia_focus$"
+ feathisia_focus_FNV_led_coalition: "$feathisia_focus$"
+ feathisia_focus_fascist_country: "$feathisia_focus$"
+ feathisia_focus_communist_country: "$feathisia_focus$"
+ feathisia_focus_absolute_country: "$feathisia_focus$"
+ feathisia_focus_PvdA_led_coalition_imperial: "$feathisia_focus$"
+ feathisia_focus_LDP_led_coalition_imperial: "$feathisia_focus$"
+ feathisia_focus_FHP_led_coalition_imperial: "$feathisia_focus$"
+ feathisia_focus_FNV_led_coalition_imperial: "$feathisia_focus$"
+ feathisia_focus_fascist_country_imperial: "$feathisia_focus$"
+ feathisia_focus_communist_country_imperial: "$feathisia_focus$"
+ feathisia_focus_absolute_country_imperial: "$feathisia_focus$"
+ feathisia_focus_unwilling_dictator: "$feathisia_focus$"
+ feathisia_focus_unwilling_dictator_imperial: "$feathisia_focus$"
+
+ ### ПЕРСОНАЖІ ###
+  FEA_grand_duke_gerlach_iv: "Великий герцог Герлах IV"
+  FEA_regency_council: "Регентська рада"
+  FEA_anton_moldernik: "Антон Молдернік"
+  FEA_arjen_talonsley: "Ар'єн Талонслі"
+  FEA_gerben_kogchel: "Гербен Когхел"
+  FEA_bernhardt_stappenbeld: "Бернгардт Стаппенбелд"
+  FEA_herman_rozenkamp: "Герман Розенкамп"
+  FEA_godfried_heeren: "Годфрід Геерен"
+  FEA_karel_everhard: "Великий герцог Карел Евергард I"
+  FEA_edgar_pechvogel: "Едгар Пехвогел"
+
+  FEA_herman_of_vorst_tot_vorst: "Барон Герман Ворст тот Ворст"
+  FEA_floris_valliant: "Флоріс Валліант"
+  FEA_jan_van_analo: "Ян ван Анало"
+  FEA_pieter_best: "Пітер Бест"
+  FEA_literally_dice: "Доббелстеен Мурман"
+  FEA_jacob_klauwen: "Якоб Клауен"
+  FEA_nicolaas_swartvleugel: "Ніколаас Свартвльогел" # EU
+  FEA_jan_onverschrikt: "Ян Онверсхрікт"
+
+  ## РАДНИКИ
+  FEA_advisor_1: "Макс Гріффунстеен"
+  FEA_advisor_2: "Ян ван Арктуріус"
+  FEA_advisor_3: "Адріаан Дейксснавел"
+  FEA_advisor_4: "Антон ван Філлі"
+  FEA_advisor_5: "Лодевейк Зееаренд"
+  FEA_advisor_6: "Віллем Алклау"
+  FEA_advisor_7: "Йоган ван Олдебарневльогел" # EU
+  FEA_advisor_8: "Віллі ван Вадерен"
+  FEA_advisor_9: "Герцог Мауріц ван Бакмур"
+  FEA_advisor_10: "Рейнауд Розенкамп"
+  FEA_advisor_11: "Гуго Гроотвеер"
+  FEA_advisor_12: "Гендрік Ейгол"
+  FEA_advisor_13: "Йосеф Бореас ван Ворст тот Ворст" # Йосип Борей
+  FEA_advisor_14: "Арендгам Кьойпер" # Y
+  FEA_advisor_15: "Генк Снавліет"
+  FEA_advisor_16: "Ізаак Рейгерс"
+  FEA_advisor_17: "Анрі Ан'єр"
+  FEA_advisor_18: "Гендрікус Луп"
+  FEA_advisor_19: "Віллем Поппенкаст"
+  FEA_advisor_20: "Гердер Схерпер"
+  FEA_advisor_21: "Лудолф ван Ейерен"
+  FEA_advisor_22: "Марінус Моленаар"
+  FEA_advisor_23: "Карел Доорзеттер"
+  FEA_advisor_24: "Конраад Гелвуур"
+  FEA_advisor_25: "Йоганнес Ворстелейк"
+  FEA_advisor_26: "Йонкгеер Жюль ван Аївл"
+  FEA_advisor_27: "Ніколаас Вооркаст"
+  FEA_advisor_28: "Йоганнес Гертогсфрьойт" # Y
+  FEA_advisor_29: "Алард Гакстроо"
+  FEA_advisor_30: "Паулус Гамер"
+  FEA_advisor_31: "Густав ван Лавейк"
+  FEA_advisor_32: "Петер ван де Поол"
+  FEA_advisor_33: "Каспер Базен"
+  FEA_advisor_34: "Абрагам Мурваст"
+  FEA_advisor_35: "Гендрік Сабел"
+
+ ### СЛУЖБОВА ЛОКАЛІЗАЦІЯ ###
+  diplomacy_limited_tooltip: "Наші опції не обмежені наразі ідеологією країни чи лідера або формою уряду (монархія або республіка)" # дивний синтаксис, але мушу зберегти. ~ L.H.
+
 # country_FLO
  FLO_POM_neutrality: "Республіка Помоварра"
  FLO_POM_neutrality_DEF: "Республіка Помоварра"
@@ -971,6 +1211,337 @@
  Generic_great_lakes_cosmetic_tag_placeholder_communism_DEF: "Союз Великих Озер"
  Generic_great_lakes_cosmetic_tag_placeholder_communism_ADJ: "Великоозерн"
 
+# country_GREG
+ ### КОСМЕТИЧНІ ТЕҐИ ###
+  Terathopia_fascism: "Тамбелон"
+  Terathopia_fascism_DEF: "Тамбелон"
+  Terathopia_fascism_ADJ: "Тамбелонськ"
+  Terathopia_democratic: "Тамбелон"
+  Terathopia_democratic_DEF: "Тамбелон"
+  Terathopia_democratic_ADJ: "Тамбелонськ"
+  Terathopia_neutrality: "Тамбелон"
+  Terathopia_neutrality_DEF: "Тамбелон"
+  Terathopia_neutrality_ADJ: "Тамбелонськ"
+  Terathopia_communism: "Тамбелон"
+  Terathopia_communism_DEF: "Тамбелон"
+  Terathopia_communism_ADJ: "Тамбелонськ"
+
+  Terathopia_2_fascism_ADJ: "Тамбелонськ"
+  Terathopia_2_democratic_ADJ: "Тамбелонськ"
+  Terathopia_2_neutrality_ADJ: "Тамбелонськ"
+  Terathopia_2_communism_ADJ: "Тамбелонськ"
+
+  Terathopia_3_fascism_ADJ: "Тамбелонськ"
+  Terathopia_3_democratic_ADJ: "Тамбелонськ"
+  Terathopia_3_neutrality_ADJ: "Тамбелонськ"
+  Terathopia_3_communism_ADJ: "Тамбелонськ"
+
+ ### НАЗВИ ПАРТІЙ ###
+  baaaaaaaaaa: "Ґроґаристи"
+  baaaaaaaaa: "Ґроґаристи"
+  baaaaaaaa: "Зрадники"
+  baaaaaa: "Зрадники"
+  baaaaa: "Єретики"
+  baaaa: "Єретики"
+  baaa: "Боягузи"
+  baa: "Боягузи"
+
+ ### НАЗВИ ОБЛАСТЕЙ І ПРОВІНЦІЙ ###
+  tambelon_torpedo: "Тамбелон"
+
+ ### ПЕРСОНАЖІ ###
+  ZAI_gote: "Ґоте"
+  ZAI_pomni: "Пом"
+  ZAI_gary: "Ґері Козловський"
+  FRN_donkey_chief: "Брей"
+
+  revolt_council: "Тимчасова рада"
+  revolt_council_2: "Тимчасова рада"
+
+ ### РИСИ ###
+  navy_chief_naval_aviation_4: "Батько чудовиськ"
+  navy_chief_naval_aviation_5: "$navy_chief_naval_aviation_4$"
+
+ ### ПІДРОЗДІЛИ ###
+  ded_anti_infantry_monster: "Мантикори"
+  ded_anti_infantry_monster_2: "Хімери"
+  ded_heavy_monster_2: "Гідри"
+  ded_heavy_monster: "Титани"
+  ded_tatzlwurm: "Татцельвурми"
+  ded_anti_tank_monster: "Пращехвости"
+  ded_light_aircraft: "Летючі свині"
+  ded_heavy_aircraft: "Рухи"
+  ded_transport: "Ведмежуки"
+  ded_sea_monster: "Морські змії" # від “змій”, не “змія”
+  ded_big_sea_monster: "Левіафани"
+  ded_fish: "Морські змії" # від “змій”, не “змія”
+  ded_big_fish: "Левіафани"
+
+ ### ТЕХНОЛОГІЇ ТА СПОРЯДЖЕННЯ ###
+  monster_equipment: "Спорядження монстрів"
+  monster_equipment_0: "Спорядження монстрів"
+  monster_equipment_0_short: "Спорядження монстрів"
+
+ ### ОКУПАЦІЯ ###
+  ZAI_special_occupation: "Правління чудовиськ"
+
+ ### СЛУЖБОВА ЛОКАЛІЗАЦІЯ ТА МІТКИ ###
+  WIT_manticore_tt: "З'явиться дивізія §Yмантикор§!.\n" # (@pj) – WIT
+  WIT_monster_infantry_tech_tt: "Розблокуються §Yнові рішення§!".\nБуде отримано §Y3§! §CШаблона Істот§!.\n" # (@pj)
+  # ***
+  WIT_750_cost: "Коштує §P750§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_1500_cost: "Коштує §P1500§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_5000_cost: "Коштує §P5000§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_chimera_tt: "З'явиться дивізія §Oхімер§!.\n" # (@pj)
+  WIT_hydra_tt: "З'явиться дивізія §8гідр§!.\n" # (@pj)
+  WIT_tatzlwurm_tt: "З'явиться дивізія §Pтатцельвурмів§!.\n" # (@pj)
+  WIT_slingtail_tt: "З'явиться дивізія §gпращехвостів§!.\n" # (@pj)
+  WIT_heavy_monster_tt: "З'явиться §Rтитан§!.\n" # (@pj)
+  WIT_aircraft_tech_tt: "\nСтворити §Y1§! §Cшаблон істоти§!.\n" # (@pj)
+  WIT_naval_tech_tt: "\nСтворити §Y1§! §Cшаблон істоти§!.\n" # (@pj)
+  WIT_spell_cost_1: "Коштує §C1§! магічний заряд £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_2: "Коштує §C2§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_3: "Коштує §C3§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_4: "Коштує §C4§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_5: "Коштує §C5§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_6: "Коштує §C6§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_7: "Коштує §C7§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_8: "Коштує §C8§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_9: "Коштує §C9§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_spell_cost_10: "Коштує §C10§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_fear_factor_3: "Потрібен §gнезначний§! §Lрівень страху§! £fear_texticon£.\n" # (@pj)
+  WIT_fear_factor_6: "Потрібен §Wпомірний§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_9: "Потрібен §Yсередній§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_12: "Потрібен §Oістотний§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_15: "Потрібен §Rвисокий§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_20: "Потрібен §tпотужний§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_30: "Потрібен §rважкий§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_60: "Потрібен §6непомірний§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_fear_factor_100: "Потрібен §Dапокаліптичний§! §Lрівень страху§! £fear_texticon£." # (@pj)
+  WIT_50_gain: "Буде отримано §P50§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_150_gain: "Буде отримано §P150§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_250_gain: "Буде отримано §P250§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_500_gain: "Буде отримано §P500§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_1000_gain: "Буде отримано §P1000§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_1500_gain: "Буде отримано §P1500§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_2500_gain: "Буде отримано §P2500§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_3000_gain: "Буде отримано §P3000§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_5000_gain: "Буде отримано §P5000§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_10000_gain: "Буде отримано §P10000§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_100_gain: "Буде отримано §P100§! одиниць біомаси £biomass_texticon£.\n" # (@pj)
+  WIT_magic_1_gain: "Буде отримано §C1§! магічний заряд £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_2_gain: "Буде отримано §C2§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_3_gain: "Буде отримано §C3§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_4_gain: "Буде отримано §C4§! магічних заряду £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_5_gain: "Буде отримано §C5§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_6_gain: "Буде отримано §C6§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_7_gain: "Буде отримано §C7§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_8_gain: "Буде отримано §C8§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_9_gain: "Буде отримано §C9§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_magic_10_gain: "Буде отримано §C10§! магічних зарядів £magic_power_texticon£.\n" # (@pj)
+  WIT_bell_toll_tt: "Відбудеться масове знищення.\n" # (@pj)
+  ZAI_high_command_unlocked: "Вище командування розблоковане" # (@LH)
+  NE_new_decisions_unlocked: "Рішення розблоковані" # (@LH)
+  # ***
+  NE_wrathful_commander_stats_tt: "§RНавичка атаки§!: §Y3§!\n§YНавичка захисту§!: §Y1§!\n§GНавичка планування§!: §Y2§!\n§CНавичка логістики§!: §Y1§!\n\n" # (@LH)
+  NE_contemplative_commander_stats_tt: "§RНавичка атаки§!: §Y1§!\n§YНавичка захисту§!: §Y3§!\n§GНавичка планування§!: §Y1§!\n§CНавичка логістики§!: §Y2§!\n\n" # (@LH)
+  NE_cunning_commander_stats_tt: "§RНавичка атаки§!: §Y2§!\n§YНавичка захисту§!: §Y2§!\n§GНавичка планування§!: §Y2§!\n§CНавичка логістики§!: §Y2§!\n\n" # (@LH)
+  # ***
+  NE_crackdown_on_populace_tooltip: "Відмикає новий §Rзакон окупації§!.\n" # (@LH)
+  # ***
+  total_seapony_death: "[HIP.GetNameDefCap] втратить доступ до §Yпідводних споруд і призовників§!.\n" # (&?) # (@LH)
+
+ ### РІШЕННЯ ###
+  biomancy_decisions: "Біомантія — істоти" # (@pj)
+  WIT_make_manticores: "Амальгамувати мантикор" # (@pj)
+  WIT_make_chimeras: "Амальгамувати химер" # (@pj)
+  WIT_make_hydras: "Амальгамувати гідр" # (@pj)
+  WIT_make_pigs: "Амальгамувати свигасів" # (@pj)
+  WIT_make_rocs: "Амальгамувати птахів рух" # (@pj)
+  WIT_make_bugbears: "Амальгамувати ведмежуків" # (@pj)
+  WIT_make_sea_serpents: "Амальгамувати морських зміїв" # (@pj)
+  WIT_make_leviathans: "Амальгамувати левіафанів" # (@pj)
+  WIT_make_titan: "Амальгамувати титана" # (@pj)
+  WIT_make_tatzlwurms: "Амальгамувати татцельвурмів" # (@pj)
+  WIT_make_slingtails: "Амальгамувати пращехвостів" # (@pj)
+  WIT_train_biomancers: "Натренувати повелителів звірів" # (@pj)
+  WIT_multiply_biomass: "Розмножити біомасу" # (@pj)
+  WIT_harvest_biomass: "Зібрати біомасу в [From.GetName]" # (@pj)
+
+  crystal_related_decisions: "Використання кристалів" # (@pj)
+  WIT_mana_batteries: "Конденсація магічної енергії" # (@pj)
+  WIT_mana_batteries_2: "Масова конденсація магічної енергії" # (@pj)
+  WIT_craft_armour: "Створити броню з кристалів" # (@pj)
+  WIT_craft_armour_2: "Створити броню з кристалів" # (@pj)
+
+  biomancy_decisions_2: "Біомантія — заклинання" # (@pj)
+  WIT_harvest_magic: "Висушити магію в [From.GetName]" # (@pj)
+  WIT_blood_rain: "Кривавий дощ" # (@pj)
+  WIT_cancer: "Розривні болти" # якщо що підправлю # (@pj)
+  WIT_weakness: "Слабкість плоті" # (@pj)
+  WIT_parasprites: "Поширити параспрайтів" # (@pj)
+  WIT_strength: "Сила через страх" # (@pj)
+  WIT_polymorph: "Поліморф" # (@pj)
+  WIT_the_bell_tolls: "Вигнання" # (@pj)
+  WIT_mass_disease: "Мікробіомантія" # (@pj)
+  WIT_mass_cancer: "Глобальна прискорена дестабілізація клітин" # (@pj)
+  WIT_reality_destabilization: "Розрив реальності" # (@pj)
+
+ ### ФОКУСИ ###
+  TMB_focus: "Дерево фокусів Тамбелону"
+
+ ### ПОДІЇ ###
+  some_secrets_are.173.t: "Історії дюн" # (@Bov) — BRF
+  some_secrets_are.173.d: "Дорогий щоденнику,\n\nПісля довгої та важкої подорожі сьогодні караван нарешті прибув до своєї мети — міста-оазису Азір. Однак назвати це містом буде великою лестю. Насправді це була лише купа наметів і невеликих торгових прилавків. І все ж це найбільше поселення в усьому пустельному регіоні. Наші запаси води майже вичерпалися до кінця подорожі, тому ми з виснаженими від спраги верблюдами каравану з радістю кинулися до прісної води. Місцеві дикарі були достатньо гостинні, оскільки подібні каравани — це для них звична справа. Однак зебри проявили до мене особливу цікавість, оскільки, здається, вони ніколи в своєму житті не бачили поні з Еквестрії. Гід переклав їхні слова, сказавши, що вони захоплюються кольором мого забарвлення.\n\nПісля короткого перепочинку я вирушив до своєї основної мети, а саме загадкових руїн неподалік від поселення. На щастя, мій осел-гід знав найкращу дорогу, тому ми впевнено попрямували вдалину через піщані дюни. Коли ми піднялися на наступну з них, я, нарешті, зміг побачити ці самі руїни, від яких у мене буквально відвисла щелепа від подиву. Височіючі над навколишнім простором монолітні чорні камені були наполовину погребені під піском і, схоже, стояли тут багато століть. І подібні будівлі проглядалися повсюди. Це була справжня безцінна знахідка для археолога на зразок мене!\n\nМи з гидом спустилися вниз по дюні, щоб оглянути ці руїни ближче. Я буквально відчував, як усе всередині мене перевертається від нетерпіння! Чутки справдилися, і мені вдалося зробити знахідку, яка точно прославить мене на всю Еквестрію. Тим не менш, на моєму обличчі ці думки не відобразилися, і в дорозі я зберігав професіоналізм і зібраність, занотовуючи безліч записів у блокнот. Однак, поки ми з гідом блукали по цих руїнах, мені пощастило натрапити на дещо особливе, наполовину заховане під купою сміття — ідеально круглу сферу. Мій гід був навіть більш захоплений моєю знахідкою, ніж я. На моє запитання про цей шар він відповів, що це багатовікове втрачене багатство. Разом нам вдалося витягти цю сферу з-під сміття, не пошкодивши її в процесі. Це була по-справжньому вражаюча знахідка. А ще, якщо подивитися прямо в неї, створюється враження, що ти дивишся просто в безодню..." # (@Bov)
+  some_secrets_are.173.a: "..." # (@Bov)
+
+  # 137 – YAL
+
+  # 129 – FLO
+
+  some_secrets_are.47.t: "Збити зі сліду" # (@GK) — BAL
+  some_secrets_are.47.d: "Дорогий щоденнику,\n\nНа жаль, я не зміг зв'язатися з одним із моїх шести контактів. Країна, в якій вони проживали, була насильно анексована іншою державою, і особа, яку я шукав, схоже, зникла безслідно. Не маючи всіх шістьох, я дуже сумніваюся, що зможу повністю розкрити цю таємницю. Однак я не здамся, я зайшов надто далеко, щоб просто опустити копита. Мої розслідування не припиняться. Я впевнений, що досягну успіху. Я просто зобов'язаний." # (@GK)
+  some_secrets_are.47.a: "..." # (@GK)
+
+  katerin.152.t: "Окультист" # (@SJ) – KAT
+  katerin.152.d: "Дорогий щоденнику,\n\nСьогодні я нарешті прибув у темні землі Катерину, де жив Оскар. Не знаю, чому він вирішив оселитися в цій жалюгідній місцині. Якось так вийшло, що ліс Шайсвальд ще гірший за Вічнодикий, але грифони охоче живуть тут, зазнаючи регулярних нападів магічних чудовиськ. Я захоплююся їхньою відвагою, але шкодую про їхню дурість.\n\nДо країни я прибув, рухаючись вгору за течією річки Грифкінг, але щоб дістатися столиці, довелося кілька годин їхати возом, адже, як виявилося, місто кілька років тому перенесли подалі від річки. Місцеві казали, що це був наказ Божевільної Княгині, і я досі бачив руїни покинутих будівель на берегах могутнього Грифкінгу. Дивно, але це нагадало мені руїни в Азірі. Прибувши до міста [KAT.Capital.GetName], я розпитував різних грифонів про місцеперебування Оскара. Ніхто, здається, не знав такого і навіть не бачив кіз, окрім однієї жриці. Вона розповіла, де мешкає Оскар, і сказала, що він окультист, який дає теологічні поради місцевому жрецтву та має глибокі знання арканістики. Я не повірив словам жриці й засумнівався, що козел може дати мені якісь науково надійні поради. Але його ім’я було в списку, тож у мене не залишалося вибору, як тільки довіритися йому.\n\nОскар не бажав зустрічі, доки я не згадав про сферу. Він відчинив двері свого дому та пояснив, що був зайнятий "поглинанням" знань із релігійного трактату — буквально поїдаючи його сторінки. Я закотив очі й розповів, де знайшов сферу та що казав мій провідник, і він усе підтвердив. Кришталева куля може бути використана, але для цього знадобиться шість кіз. Тоді вона дасть бачення ключа від гробниці. Якщо це правда, то сама куля не здатна відкрити гробницю, але потрібна, щоб знайти прихований ключ. Він сказав, що зрештою поїде до Еквестрії, щоб побачити кулю на власні очі." # (@SJ)
+  katerin.152.a: "..." # (@SJ)
+
+  some_secrets_are.42.t: "Редактор" # (@Bov) – HAU
+  some_secrets_are.42.d: "Дорогий щоденнику,\n\nПодорож до Йаки-клану була нелегкою. Мало того, що країна була значною мірою ізольована від зовнішнього світу, так ще й дороги були в жахливому стані, а клімат — холодний, бо шлях пролягав через гірську долину. Мені навіть довелося найняти особистого охоронця, оскільки до мене доходили чутки, що яки раніше лінчували еквестрійців.\n\nХоча місцеві жителі були негостинні, як тільки я прибув в [JAK.Capital.GetName], я все одно ходив і розпитував їх про Абрама. Більшість з них відмовлялися навіть розмовляти зі мною, але один молодий як, який стверджував, що ненавидить правління Йаки-клану та їхній ізоляціонізм, з радістю заговорив зі мною і сказав, де його знайти. Цей Абрам працював редактором новин в уряді.\n\nКозел був радий зустрічі зі мною, хоча він був... зайнятий на роботі. Він їв газетні статті, написані прихильниками Як'якистану. Офіційно він був редактором, але насправді він був живим шматочком паперу. Коли він закінчив їсти, ми багато говорили про мої відкриття. Він сказав мені, що я не відкрив руїни по-справжньому, оскільки кози завжди знали, що вони там були. Інші раси не знали про їхнє існування, бо всі записи про них були ретельно стерті. Він відмовився сказати мені чому. Він сказав мені, що руїни були надзвичайно давніми і збереглися лише завдяки сухій спеці пустелі.  Він стверджував, що руїнам понад п'ять тисяч років, і хоча я сумнівався, але не здивувався б, якби це було правдою. Він сказав, що хоче сам побачити кулю, щоб переконатися в моїх словах. Очевидно, робота редактором зробила його скептиком." # (@Bov)
+  some_secrets_are.42.a: "..." # (@Bov)
+
+  # 3 – DRG
+
+  # 12 – TEM
+
+  some_secrets_are.153.a: "Ренді в державі [MIT.GetName]." # (@pj) – WIT
+  some_secrets_are.153.b: "Джайлз у державі [BUF.GetName]." # (@pj)
+  some_secrets_are.153.c: "Гор у державі [LMB.GetName]." # (@pj)
+
+  some_secrets_are.1852.t: "Розпорядник" # (@XXX) – MAN&ELF
+  some_secrets_are.1852.d: "Дорогий щоденнику,\n\nПливучи на кораблі, я прибула до гамірного порту Астерової Гавані в пошуках Ренді. Як було відомо, це не було надто важко, бо він працює на доволі відомого минотавра — Айрон Вілла. І справді, щойно я запитала місцевих про Айрон Вілла, мені одразу дали його адресу. Коли я дісталася нього, він подумав, що я прийшла як клієнтка на його семінар із самовпевненості, й сказав, що вже кілька років як завершив кар’єру. Я пояснила, чого хочу, й попросила зустрітись із Ренді. Він виглядав трохи розгублено, але все ж організував зустріч. Ренді й далі працював у нього помічником після повернення з Еквестрії. Я попросила Айрон Вілла залишити нас наодинці.\n\nЯ розповіла Ренді все. Йому, здається, було навіть трохи смішно, що саме поні знайшла один із найцінніших артефактів його народу. Він розповів, що саме поні свого часу спричинили занепад його раси — хоч і не затаїв злоби на давнє минуле. Жартома — наполовину — він сказав, що тепер саме поні можуть викупити свою провину, і що я маю шанс це зробити. І хоч він сказав це з усмішкою, у його словах відчувався глибший сенс.\n\nВін погодився допомогти. Сказав, що вже відклав достатньо грошей, аби вирушити до Еквестрії, якщо буде потрібно. Я подякувала, і тільки сподіваюся, що Айрон Вілл не сильно образиться за те, що я «позичаю» його помічника." # (@XXX)
+  some_secrets_are.1852.a: "..." # (@XXX)
+
+  some_secrets_are.997.t: "Шаман" # (@Bov) – OLV
+  some_secrets_are.997.d: "Любий щоденник,\n\nЯк же було чудово цього разу подорожувати Еквестрією, а не плавати морями і стикатися з прикордонним контролем безлічі країн. Моєю точкою призначення був Тихий Захід, землі, де жили бізони, що все ще самоізолювалися від усіх навколо, попри спроби Еквестрії щодо їхньої інтеграції. І нехай між поні та бізонами було кілька конфліктів у минулому, я сподівався на їхню гостинність щодо допитливого мандрівника.\n\nЗвісно, нехай вони й поставилися до мене скептично, бізони все ж дозволили мені увійти до їхнього поселення. На моє запитання про те, чи чув хтось про Джайлза, його впізнали вмить. Він був шаманом-езотериком і єдиним цапом, про якого знали бізони. Оскільки той жив сам у пустелі, мені довелося продовжити свою подорож далі. На щастя, молода бізониха допомогла мені з дорогою, оскільки вона знала місцеві стежки.\n\nШаман жив на самоті в наметі поруч із невеликим джерелом води, що пробивалося серед сухого каміння. Джайлз вискочив зі свого житла майже миттєво, як почув наші кроки, і спробував атакувати, розмахуючи довгою палицею з неприхованою погрозою. На моє полегшення, бізониха змогла вгамувати його і сказати про моє бажання з ним зустрітися. Оскільки ми були не одні, то мені довелося опустити в розповіді відомості про кришталеву кулю. Через це шаман був не особливо зацікавлений у розмові, добре що незабаром бізонисі набридло нас слухати, і вона пішла подивитися околиці. Тільки тоді в мене з'явилася можливість розповісти про артефакт, після чого цап вмить підбадьорився.\n\nВін почав щось частити про давно минулі дні, коли його раса правила світом. Джайлз сказав, що руїни, які мені вдалося знайти, насправді є §RТАМБЕЛОНОМ§!, стародавньою столицею всього козячого роду. А ще він розповів про старе пророцтво: “Коли зірки зійдуться в один день, місто повстане і здобуде стару славу”.\n\nЗвісно, це все було абсолютною нісенітницею, але Джайлз украй бажав побачити кулю на власні очі, тому ми домовилися зустрітися ще раз." # (@Bov)
+  some_secrets_are.997.a: "..." # (@Bov)
+
+  some_secrets_are.5.t: "Священик" # (@XXX) – EQC
+  some_secrets_are.5.d: "Дорогий щоденнику,\n\nПодорож до Ламбета була важкою, адже з усіх боків земля оточена гігантськими горами, а місцеві не дуже теплі до чужинців. Нарешті прибуття до міста [LMB.Capital.GetName] сьогодні стало можливістю перевести подих, якою я не скористався і негайно вирушив на пошуки т. зв. «Ґора». Лами та альпаки — зарозумілі істоти, більшість із них не хочуть мати зі мною нічого спільного. Дехто з них навіть плював на мене! Проте я зберіг свою рішучість і незабаром побачив у храмі істоту, НЕ представника одної з домінуючих рас у Ламбеті. Він вів «проповідь», голосно блеяв на присутніх, тож я терпляче чекав. Після закінчення, я підійшов і запитав, чи він — Ґор. Він кивнув, його беземоційне обличчя приховувало його думки.\n\nЯ продовжував говорити, пояснюючи мету візиту. На його обличчі так і не було жодної емоції. Тільки коли я згадав про кришталеву кулю, він нарешті посміхнувся. Він запевнив, що за допомогою кулі можна знайти Дзвін. Мабуть, це і був ключ від гробниці, про який я чув раніше. Його заховали тисячі років тому, але кози все ще знали, як його знайти, просто не мали приводу витягувати його. Він повідомив, що слід якнайшвидше повернути артефакт, бо гробницю можна відкрити лише певного дня. Мені довелося перетворити його на еквестрійський календар: 9 вересня 1009 року від З. Л.\n\nЯ не все зрозумів: Ґор явно щось приховував. Але він був потрібний мені, а я – йому, тож ми домовилися про співпрацю. Можливо, це єдиний спосіб розкрити таємницю." # (@XXX)
+  some_secrets_are.5.a: "..." # (@XXX)
+
+  # 23 – DMT
+
+  # 998 – CHN
+
+  # 666 – DED_AF
+
+  # 15 – ZRS
+
+  # 150 – TRD
+
+  some_secrets_are.283.t: "Гора" # (@SJ) – GRF
+  some_secrets_are.283.d: "Расті Бакет більше не становив загрози, нехай поні-археологу і було його шкода. Піднімаючись величезними купами снігу, всі вони могли з легкістю дістатися до початку гори і почати сходження. Як шестеро й казали, у них не було жодних проблем зі скелелазінням, але Абраму довелося нести поні на собі. Вітри тут були сильні, але вони трималися і працювали разом, щоб ніхто не зірвався зі скель. Знадобилося багато годин, але врешті-решт вони досягли вершини, і тільки заради того, щоб виявити широку прірву, що продувається всіма вітрами. З іншого боку була ще одна засніжена вершина, в якій виднілася замерзла стежка до печери. Шестеро й один почали сперечатися, як їм перетнути перешкоду. Вітри були сильними, а відстань великою. Зрештою, саме поні запропонував рішення." # (@SJ)
+  some_secrets_are.283.a: "Спустіться в прірву, потім підніміться на інший бік." # (@SJ)
+  some_secrets_are.283.b: "Знайдіть спосіб обійти прірву." # (@SJ)
+  some_secrets_are.283.c: "Просто перестрибніть через неї." # (@SJ)
+  some_secrets_are.283.e: "Телекінезом зав'яжіть мотузку поперек прірви." # (@SJ)
+
+  some_secrets_are.6.t: "Печера" # (@GK) – NCR
+  some_secrets_are.6.d: "Поки вони намагалися перетнути глибоку прірву, вітер дув із такою силою, що поні ледь не зкинуло вниз, і лише Оскар устиг врятувати супутника. Поступово всі семеро безпечно подолали перешкоду. По той бік прірви вони трималися звивистої стежки, поки нарешті не дісталися магічно запечатаної печери, в якій виднівся дзвін. Шестеро повернулися до поні та нарешті розкрили його справжнє призначення. Печатку міг відкрити лише єдиноріг. Усе, що потрібно було зробити, — це створити невеликий отвір у силовому полі за допомогою магії, тоді Рейчел зможе використати телескопічний захват, щоб вхопитися за дзвін.\n\nІ все ж наприкінці шляху поні долали сумніви." # (@GK)
+  some_secrets_are.6.a: "У мене немає іншого вибору, окрім як погодитися це зробити." # (@GK)
+  some_secrets_are.6.b: "Забудьте. Я передумав це робити." # (@GK)
+
+  good_ending.15.t: "Назад додому" # (@SJ) – FAT
+  good_ending.15.d: "Дорогий щоденник,\n\nЦе була непогана пригода, за час якої моє життя не раз висіло на волосині. Саме тому повернутися в безпечний Кантерлот було особливо приємно. Звісно, тепер він не настільки безпечний, як міг би бути, оскільки кози тепер справді злі на мене за відмову допомагати їм у поверненні дзвону. Причому це було навіть не зі зла, а тому що справді є моторошна причина. Дзвін був захищений і охоронявся не просто так. Що б то не було в гробниці в Азірі, воно було добре закрито не просто так. Утім, мої доводи не переконали шістьох, і вони відмовлялися мене слухати, тому мені довелося тікати. Звісно, не обійшлося без пари синців, але за допомогою Расті Бакет ми змогли відірватися від погоні кіз.\n\nУ мене все ще залишалася та сама кришталева куля, хай вона більше й не була потрібна. Оскільки мною було прийнято рішення залишити цю таємницю в спокої, то я можу зробити її надбанням суспільства. І все ж мені не вдається позбутися відчуття, ніби ця сфера за мною спостерігає. Мабуть, краще знищити її раз і назавжди. Так точно ніхто не знайде заборонений дзвін." # (@SJ)
+  good_ending.15.a: "Деякі секрети повинні залишитися нерозкритими." # (@SJ)
+
+  best_left_hidden.999.t: "Обряд" #Hidden star father content
+  #best_left_hidden.999.d:0 "The pony's strength was gone for days afterwards. He could barely stay conscious and was carried along as he was no longer able to stand. Only hazy memories remained of that time. He remembered descending down and screaming in agony. The Sun being raised and lowered, the same being done with the Moon afterwards. Stars swirling. A train, a ship, a caravan. Heat and cold. Dark and light. All mixed together in his mind into dull darkness and gloomy orange. The Eye looked upon him.\n\nHe was back in the ruins. They had brought him there without him even realizing. It explained the heat. It had been so long, yet he could still recognize the monoliths of dark stone, which now seemed oddly ominous and terrifying. He was carried deep within the ruins, to a familiar room.\n\n"The tomb is a lie," the familiar donkey guide said to him. "He who never died needs no tomb. No, this is an altar."\n\nIt became dark as the sun set once more. "The alignment is about to commence!" Giles shouted. "Prepare the ritual!"\n\nThe bell tolled. The pony was placed upon a slab. The occultist drew out a curved knife. Bleating began. The bell tolled. The knife entered the pony's chest. He had no strength to scream. Blood spilled everywhere as the heart was pulled out. The bell tolled. The occultist consumed the heart. The bell tolled. The stars aligned. The Eye watched.\n\nRuins began to shift and change. Dunes began to vanish. Fallen pillars stood again. Collapsed roofs repaired themselves. §RTAMBELON§! had returned to the primary dimension, after being banished for so long. The Father smiled as His summoners prostrated themselves before His presence and offered Him the Bewitching Bell." # (!)
+  best_left_hidden.999.a: "Подзвін лунає по всіх нас."
+  best_left_hidden.999.b: "Ти просто брудний чітер, так? Геть звідси."
+
+ ### МОЖЕ КОЛИ-НЕБУДЬ ###
+  ZAI_tooltip: "§RМабуть, ліпше не робити нічого.§!"
+
+  # Mane six stuff
+  ZAIBattle_m6_applejack: "Епплджек\n§AЧесність§!"
+  ZAIBattle_m6_rainbow_dash: "Рейнбоу Деш\n§DВірність§!"
+  ZAIBattle_m6_rarity: "Реріті\n§rЩедрість§!"
+  ZAIBattle_m6_fluttershy: "Флаттершай\n§FДоброта§!"
+  ZAIBattle_m6_pinkie_pie: "Пінкі Пай\n§PСміх§!"
+  ZAIBattle_m6_spike: "Спайк\n§gАсистент§!"
+  ZAIBattle_m6_twilight: "Твайлайт Спаркл\nЕлемент §0Магії§!"
+
+  ZAIBattle_m6_applejack_short: "§AЕпплджек§!"
+  ZAIBattle_m6_rainbow_dash_short: "§DРейнбоу Деш§!"
+  ZAIBattle_m6_rarity_short: "§rРеріті§!"
+  ZAIBattle_m6_fluttershy_short: "§FФлаттершай§!"
+  ZAIBattle_m6_pinkie_pie_short: "§PПінкі Пай§!"
+  ZAIBattle_m6_spike_short: "§gСпайк§!"
+  ZAIBattle_m6_twilight_short: "§0Твайлайт Спаркл§!"
+
+  ZAIBattle_m6_hp_text: "Одиниці здоров'я: ([?ZAI_mane_six_health^m6_idx|R0]/[?ZAI_mane_six_health_max^m6_idx|Y0])\nОдиниці щита: (§3[?ZAI_mane_six_shield^m6_idx|0]§!/[?ZAI_mane_six_shield_max^m6_idx|Y0])"
+  ZAIBattle_m6_mana_text: "Енергія: (§4[?ZAI_mane_six_mana^m6_idx|0|%%]§!)"
+
+  # Goats stuff
+  ZAIBattle_goats_giles: "Джайлз\n§tКозлик-шаман§!"
+  ZAIBattle_goats_randy: "Ренді\n§tКозлик-ведучий§!"
+  ZAIBattle_goats_oskar: "Оскар\n§tКозлик-окультист§!"
+  ZAIBattle_goats_gore: "Ґор\n§tКозлик-жрець§!"
+  ZAIBattle_goats_abram: "Абрам\n§tКозлик-редактор§!"
+  ZAIBattle_goats_rachel: "Рейчел\n§tРозумна кізонька§!"
+  ZAIBattle_goats_grogar: "Ґроґар\n§tБатько потвор§!"
+
+  ZAIBattle_goats_giles_short: "§tДжайлз§!"
+  ZAIBattle_goats_randy_short: "§tРенді§!"
+  ZAIBattle_goats_oskar_short: "§tОскар§!"
+  ZAIBattle_goats_gore_short: "§tҐор§!"
+  ZAIBattle_goats_abram_short: "§tАбрам§!"
+  ZAIBattle_goats_rachel_short: "§tРейчел§!"
+  ZAIBattle_goats_grogar_short: "§tҐроґар§!"
+
+  ZAIBattle_gs_confirm_ability_use: "Клацніть знову, щоби підтвердити застосування здібності."
+
+  ZAIBattle_gs_hp_text: "Одиниці здоров'я: ([?ZAI_goats_health^gs_idx|R0]/[?ZAI_goats_health_max^gs_idx|Y0])\nОдиниці щита: (§3[?ZAI_goats_shield^gs_idx|0]§!/[?ZAI_goats_shield_max^gs_idx|Y0])"
+  ZAIBattle_gs_mana_text: "Енергія: (§4[?ZAI_goats_mana^gs_idx|0%%]§!)"
+  ZAIBattle_goats_action_button_tooltip: "§Y[?gs_actions_val.GetTokenLocalizedKey]§!\n[?gs_val:ZAI_goats_actions_desc^gs_actions_idx.GetTokenLocalizedKey]"
+
+  # (&?)
+  ZAIBattle_goats_action_giles_terrors_of_the_flesh: "Жахи плоті"
+  #ZAIBattle_goats_action_giles_terrors_of_the_flesh_Desc:0 "(Terrors of the Flesh Desc here)"
+  ZAIBattle_goats_action_giles_the_sight_sees_who_lies_before_me: "Зір бачить усіх переді мною"
+  #ZAIBattle_goats_action_giles_the_sight_sees_who_lies_before_me_Desc:0 "(The Sight Sees Who Lies Before Me)"
+  ZAIBattle_goats_action_giles_the_father_with_me: "Батько зі мною"
+  #ZAIBattle_goats_action_giles_the_father_with_me_Desc:0 "(The Father With Me Desc here)"
+  ZAIBattle_goats_action_randy_come_one_come_all: "Приходь один, приходьте всі"
+  #ZAIBattle_goats_action_randy_come_one_come_all_Desc:0 "(Come One, Come All Desc here)"
+  ZAIBattle_goats_action_randy_see_the_attraction: "Подивіться на принаду!"
+  #ZAIBattle_goats_action_randy_see_the_attraction_Desc:0 "(See The Attraction! Desc here)"
+  ZAIBattle_goats_action_oskar_the_sacrifical_pony: "Жертовний поні"
+  #ZAIBattle_goats_action_oskar_the_sacrifical_pony_Desc:0 "(The Sacrifical Pony Desc here)"
+  ZAIBattle_goats_action_oskar_the_flesh_is_strong: "Плоть сильна"
+  #ZAIBattle_goats_action_oskar_the_flesh_is_strong_Desc:0 "(The Flesh is Strong Desc here)"
+  ZAIBattle_goats_action_gore_sermon_of_the_capra: "Проповідь Капри"
+  #ZAIBattle_goats_action_gore_sermon_of_the_capra_Desc:0 "(Sermon of the Capra Desc here)"
+  ZAIBattle_goats_action_gore_the_secrets_of_life: "Таємниці життя"
+  #ZAIBattle_goats_action_gore_the_secrets_of_life_Desc:0 "(The Secrets of Life Desc here)"
+  ZAIBattle_goats_action_abram_tonights_top_story: "Гіт вечора!"
+  #ZAIBattle_goats_action_abram_tonights_top_story_Desc:0 "(Tonight's Top Story! Desc here)"
+  ZAIBattle_goats_action_abram_goat_shredder_shreds_ponies: "Подрібнювач подрібнює поні!"
+  #ZAIBattle_goats_action_abram_goat_shredder_shreds_ponies_Desc:0 "(Goat Shredder Shreds Ponies! Desc here)"
+  ZAIBattle_goats_action_rachel_slick_penetration: "Спритне пробиття"
+  #ZAIBattle_goats_action_rachel_slick_penetration_Desc:0 "(Slick Penetration Desc here)"
+  ZAIBattle_goats_action_rachel_coordinated_formations: "Скоординовані дії"
+  #ZAIBattle_goats_action_rachel_coordinated_formations_Desc:0 "(Coordinated Formations Desc here)"
+  ZAIBattle_goats_action_grogar_under_the_fathers_hoof: "Під копитом Батька"
+  #ZAIBattle_goats_action_grogar_under_the_fathers_hoof_Desc:0 "(Under the Father's Hoof Desc here)"
+  ZAIBattle_goats_action_grogar_the_force_of_fear: "Сила страху"
+  #ZAIBattle_goats_action_grogar_the_force_of_fear_Desc:0 "(The Force of Fear Desc here)"
+  ZAIBattle_goats_action_grogar_cower_but_you_cannot_run: "Ховайся, та тобі не втекти"
+  #ZAIBattle_goats_action_grogar_cower_but_you_cannot_run_Desc:0 "(Cower, But You Cannot Run Desc here)"
+
 # country_GRI_aprilfool
  GRI_APRILFOOLS_neutrality: "Імперіум Роду Грифонячого"
  GRI_APRILFOOLS_fascism: "Імперіум Роду Грифонячого"
@@ -991,7 +1562,7 @@
  GYZ_fascism_party: "Кліка Віндборна"
  GYZ_neutrality_party: "Кліка Віндборна"
  GYZ_democratic_party: "Племінні комітети"
- GYZ_communism_party: "Ковалі єті"
+ GYZ_communism_party: "Ковалі-єті"
 
 # country_HAY
  HAY_queen_bamina: "Королева Баміна"
@@ -1256,6 +1827,17 @@
  HLQ_empire_2_communism: "Річкова Комуна"
  HLQ_empire_2_communism_DEF: "Річкова Комуна"
  HLQ_empire_2_communism_ADJ: "Річкоземн"
+
+ ### ПОЛІТИЧНІ ПАРТІЇ ###
+  HLQ_republic_f_party: "Залишки реформістів"
+  HLQ_republic_f_party_long: "Залишки реформістів"
+
+  HLQ_reformisten_blackcloaks: "Чорні плащі"
+  HLQ_reformisten_blackcloaks_long: "Реформісти — Чорні плащі"
+  HLQ_reformisten_sturmgreif: "Штурмґрайфи"
+  HLQ_reformisten_sturmgreif_long: "Реформісти — Штурмґрайфи"
+  HLQ_reformisten_groverists: "Ґроверисти"
+  HLQ_reformisten_groverists_long: "Реформісти — ґроверисти"
 
  ### ПЕРСОНАЖІ ###
   # Лідери
@@ -1540,12 +2122,47 @@
  HYE_dhagax: "Дгаґах"
  HYE_dhalaalaya: "Дгалаалая"
 
+ HYE_communism_party: "Колективний шлях"
+ HYE_communism_party_long: "Школа Хеера Вадарееда"
  HYE_fascism_party: "Сувора влада"
  HYE_fascism_party_long: "Школа Хукуна Адаґа"
  HYE_democratic_party: "М'який шлях"
  HYE_democratic_party_long: "Школа Вадади Жілічсан"
  HYE_neutrality_party: "Непорушна ортодоксія"
  HYE_neutrality_party_long: "Школа Чаадо Дгакаажін"
+ HYE_monarchy_party_na: "Королівське коло (Н)"
+ HYE_monarchy_party_na_long: "Королівське коло Гієнії"
+ HYE_monarchy_party_h: "Королівське коло (Г)"
+ HYE_monarchy_party_h_long: "Королівське коло Гієнії"
+
+ WDB_neutrality_party: "Кліка Шаттерсторма" # інак. Шаттершторм
+ WDB_neutrality_party_long: "Кліка Шаттерсторма"
+ WDB_fascism_party: "Кліка Шаттерсторма"
+ WDB_fascism_party_long: "Кліка Шаттерсторма"
+
+ SCV_neutrality_party: "ПВР"
+ SCV_neutrality_party_long: "Перехідна військова рада"
+ SCV_fascism_party: "ПВР"
+ SCV_fascism_party_long: "Перехідна військова рада"
+
+ #UZE_fascism_party: "EZLF"
+ #UZE_fascism_party_long: "East Zwahile Liberation Front"
+ UZE_neutrality_party: "Рада Узерасі"
+ UZE_neutrality_party_long: "Рада Узерасі"
+
+ UHZ_fascism_party: "ОАГ"
+ UHZ_fascism_party_long: "Об'єднавча армія Гейзебленду"
+ #UHZ_neutrality_party: "Zobo's Court"
+ #UHZ_neutrality_party_long: "Zobo's Court"
+ UHZ_democratic_party: "ЛВР"
+ UHZ_democratic_party_long: "Ліга визволення рабів"
+
+ #ZWC_fascism_party: "ZFF"
+ #ZWC_fascism_party_long: "Zwahile Freedom Fighters"
+ ZWC_neutrality_party: "ЗКЛ"
+ ZWC_neutrality_party_long: "Зуагільська купецька ліга"
+ ZWC_democratic_party: "Племінна рада"
+ ZWC_democratic_party_long: "Племінна рада"
 
 # country_KAT — (&): довідатися, чи застосовується
  KAT_herzland_religious_socialism_fascism: "Королівство Герцланд"
@@ -1624,8 +2241,8 @@
   KIS_confederal_union: "Конфедеративний союз"
   KIS_confederal_union_DEF: "Конфедеративний союз Північної Кірії"
   KIS_confederal_union_ADJ: "Північнокірійськ"
-  KIS_salvation_front: "Фронт національного визволення"
-  KIS_salvation_front_DEF: "Кірійський національний фронт визволення Батьківщини"
+  KIS_salvation_front: "Фронт національного порятунку"
+  KIS_salvation_front_DEF: "Кірійський національний фронт порятунку Батьківщини"
   KIS_salvation_front_ADJ: "Кірійськ"
 
   NVA_KIR: "Домініон Лотоса"
@@ -1896,9 +2513,9 @@
   #
   KIR_communism_party_A: "МСРПК"
   KIR_communism_party_A_long: "Марксистсько-сталліоністська робітнича партія Кірії"
-  KIR_communism_party_A1: "МСРПК(А)"
+  KIR_communism_party_A1: "МСРПК-А"
   KIR_communism_party_A1_long: "Марксистсько-сталліоністська робітнича партія Кірії — авангардисти"
-  KIR_communism_party_A2: "МСРПК(СР)"
+  KIR_communism_party_A2: "МСРПК-СР"
   KIR_communism_party_A2_long: "Марксистсько-сталліоністська робітнича партія Кірії — соціал-революціонери"
   KIR_communism_party_A3: "ВКП"
   KIR_communism_party_A3_long: "Всекірійська конфедерація профспілок"
@@ -1911,11 +2528,11 @@
   KIR_communism_party_X: "Зростаючий Вогонь"
   #
 
-  KIR_democratic_party_1: "ПЦтГ"
+  KIR_democratic_party_1: "ПЦТГ"
   KIR_democratic_party_1_long: "Партія царства та гармонії"
   KIR_democratic_party_2: "ПНЦ"
   KIR_democratic_party_2_long: "Партія нового царства"
-  KIR_democratic_party_3: "РзДК"
+  KIR_democratic_party_3: "РЗДК"
   KIR_democratic_party_3_long: "Рух за демократичну Кірію"
 
   KIR_fascism_party_1: "НАКП"
@@ -1931,12 +2548,25 @@
 
   KIR_EQS_party: "Червоні підкови"
   KIR_EQS_party_long: "Міжнародний комітет Червоних підков"
-  #
+  KIR_neutrality_party_DEL: "КірСил Півдня"
+  KIR_neutrality_party_DEL_long: "Кірійські сили Півдня"
+  KIR_neutrality_party_DEL_SET: "Рада підприємців ТППМ"
+  KIR_neutrality_party_DEL_SET_long: "Рада підприємців Території Підприємства Південного моря" # підглянуто в РЛ
+  KIR_fascism_party_DEL: "ПОЗДП"
+  KIR_fascism_party_DEL_long: "Присяжний орден завоювання Далекого Півдня" # підглянуто в РЛ
+  KIR_remnants_party: "Залишки"
   KIR_pirate_party: "Пірати Перламутра"
   KIRIN_VERMILION_PARTY_fascism: "Імперська рада"
   KIRIN_VERMILION_PARTY_fascism_LONG: "Віцекоролівська рада імперської Кіноварної династії"
   KIRIN_VERMILION_PARTY: "Кіноварна рада"
   KIRIN_VERMILION_PARTY_LONG: "Віцекоролівська рада Кіноварної династії"
+  KIR_PRS: "Спільнота проникнення крізь завісу" # підглянуто в РЛ
+  FRV_communism_name: "КГК" ##big tent left-wing popular front
+  FRV_communism_name_long: "Конфедерація громадянських комітетів"
+  FRV_democratic_name: "Тимчасові збори" ##harmonist socdem liberal assembly
+  FRV_democratic_name_long: "Тимчасові збори Пахощів"
+  FRV_democratic_name_A: "Народні збори"
+  FRV_democratic_name_A_long: "Народні збори Пахощів"
   #
 
   CFR_neutrality_name_long: "Тимчасова військова адміністрація чейнджлінґів у Пахощах"
@@ -1947,7 +2577,17 @@
   CFR_fascism_name: "Виконавча рада MHI"
   #
 
+  KIR_neutrality_bloc_party: "НФПЦ"
+  KIR_neutrality_bloc_party_long: "Незалучений форум поліпшення царства" # (&+?)
+  KIR_communism_bloc_party: "ПК"
+  KIR_communism_bloc_party_long: "Пробуджена Кірія"
+  KIR_democratic_bloc_party: "ОЗГ"
+  KIR_democratic_bloc_party_long: "Об'єднання за гармонію" # підглянуто в РЛ
+  KIR_fascism_bloc_party: "ПА"
+  KIR_fascism_bloc_party_long: "Правий альянс"
+
   harmonic_constitutionalism_KIR: "Демократичний матріархізм"
+  KIR_harmonic_constitutionalism_desc: "Під демократичним матріархізмом розуміють вид гармонії, винятковий для Кірії, що поєднує республіканські, монархістські та теократичні елементи. Верховний матріарх Кіноварної династії залишається моральною, політичниою й духовною лідеркою Кірії та народу кірінів. Однак її пряме втручання в управління царством передане прем'єр-міністрові Кірії та демократично вибраному двокамерному законодавчому органу Кірії, котрий включає в себе Ранковий секретаріат і Національний пленум провінцій."
 
  ### ПЕРСОНАЖІ ###
   # Лідери
@@ -1958,39 +2598,459 @@
   KIR_rising_sun: "Райзинґ Сан"
 
   # Радники
-  KIR_pol_1: "$KIR_autumn_blaze$"
+  KIR_pol_1: "$KIR_autumn_blaze$" # fem.
   KIR_pol_1_sick_tt: "$KIR_autumn_blaze$ захворіла"
   KIR_pol_2: "$KIR_fickle_current$"
-  KIR_pol_3: "$KIR_winter_frost$"
-  KIR_pol_4: "$KIR_rising_sun$"
+  KIR_pol_3: "$KIR_winter_frost$" # fem.
+  KIR_pol_4: "$KIR_rising_sun$" # fem.
   KIR_cypress_snow: "Сайпрес Сноу"
-  KIR_pol_6: "Роаринґ Файр"
+  KIR_pol_6: "Роаринґ Файр" # fem.
+  KIR_ember_wane: "Ембер Уейн"
+  KIR_zenith_bloom: "Зініт Блум" # fem.
+  KIR_ardent_bloom: "Ардент Блум"
+  KIR_mayflower_bloom: "Мейфлауер Блум" # fem.
+  KIR_mayflower_bloom_young: "$KIR_mayflower_bloom$"
+  KIR_dayspring_rose: "Дейспринґ Роуз" # fem.
+  KIR_kindling_flash: "Кіндлинґ Флеш"
+  KIS_pol_1: "Симпл Сервей"
+  KIS_pol_2: "Черрі Блоссом"
+  KIS_military_theorist: "Фелсик Кристал"
+  KIS_air_warfare_theorist: "Кобалт Уинд"
+  KIS_naval_theorist: "Джинсенґ Варниш" ##I'm imagining this posh kirin sitting on her command yacht sipping tea
+  KIS_high_command_CHN: "Одоната цу Дітрісіум"
+  KIR_fern_flare: "Ферн Флейр" # fem.
+  KIR_mahogany: "Магоґані Блейз"
+  COC_pretender_mahogany_blaze: "Магоґані Блейз"
+  KIR_COC_mahogany_tranquil_light: "Транкуил Лайт"
+  COC_common_senate: "Загальний сенат"
+  KIC_pol_1: "Емералд Брайт"
+  KIC_pol_2: "Брекен Скорч"
+  #KIC_army_chief_1: "Chiffon Glow"
+  #KIC_air_chief_1: "Umber Char"
+  KIC_navy_chief_1: "Персиммон Смоук"
+  KIC_theorist_1: "Сейдж Снут"
+  KIR_army_chief_4: "Лембент Синдер"
+  #KIR_army_chief_5: "Burnished Stanchion"
+  KIR_rain_shine_figurehead: "$KIR_rain_shine$"
+  KIR_adv_17: "Рокі Валанч"
+  KIR_adv_19: "Басалт Сут"
+  KIR_stallionist_conservative: "Силвер Тетч"
+  KIR_sweet_briar: "Світ Браяр"
+  KIR_fleethoof: "Флітгуф"
+  KIR_bright_burn: "Брайт Берн"
+
+ ### РИСИ ###
+  KIR_matriarch_superior: "Верховний матріарх Кірії"
+  KIR_figurehead_matriarch: "Номінальний матріарх" # (&+)
+  KIR_optimistic_reformer: "Оптимістичний реформатор"
+  KIR_bourgeois_modernizer: "Буржуа-націоналістичний модернізатор"
+  KIR_traditional_mystic: "Містикиня-традиціоналістка"
+  KIR_spiritual_communalist: "Духовна комуналістка"
+  KIR_merchant_bank: "Купецький банк"
+  KIR_literati_figurehead: "Старійшина-літератор"
+  military_academy: "Військова академія"
+  KIR_pirate_queen: "Королева піратів"
+  KIR_birdkeeper: "Птахівник" # (&+)
+  KIR_birdkeeper_lar: "$KIR_birdkeeper$"
+  bannerkirin_commander: "Командир знамена" ##unit leader trait
+  KIR_private_military_company: "Приватна військова компанія"
+  KIR_humble_theocrat: "Ієрократ-проректор"
+  KIR_imperial_premier: "Імперський прем'єр"
+  KIR_equestrian_attache: "Еквестрійський аташе"
+  KIR_heavy_works_minister: "Міністр важкої промисловості"
+  KIR_first_minister: "Перший міністр"
+  KIR_president_of_kiria: "Президент Кірії"
+  KIR_kiria_second_first_premier: "Прем'єр Кірії"
+  KIR_nationalist_general: "Кірійський націоналіст"
+  KIR_social_reformer: "Соціальний реформатор"
+ ### НАЦІОНАЛЬНІ ДУХИ ###
+  KIR_the_silence_dummy: "Сліди Мовчання"
+  KIR_silence_dynamic_modifier: "Сліди Мовчання"
+  KIR_silence_stability_civil_war_tt: "Якщо £stability_texticon стабільність упаде нижче §Y10%§!, §RКірія впаде в хаос і війну!§!\n\n"
+  KIR_silence_stability_civil_war_linebreaked_tt: "\nЯкщо £stability_texticon стабільність упаде нижче §Y10%§!, §RКірія впаде в хаос і війну!§!"
+  KIR_equestrian_treaty: "Гіацинтова угода"
+  KIR_equestrian_treaty_2_offmap_civ_factories: "Цивільні заводи поза мапою: §G+2§!"
+  KIR_equestrian_treaty_5_offmap_civ_factories: "Цивільні заводи поза мапою: §G+5§!"
+  KIR_auburn_isle_pirate_modifier: "Піратська гавань"
+  KIR_auburn_isle_pirate_raids_tt: "\n§RПірати Каштанового острова§! будуть час від часу влаштовувати нальоти на материкову Кірію!"
+  KIR_plenum_dynamic_modifier: "Усекірінський пленум відродження держави"
+  KIR_modernisation_exclamation_mark: "Осучаснення!"
+  KIR_failed_industrialisation_idea: "Провалена індустріалізація"
+  #KIR_civil_war: "[ROOT.GetKIR_civil_war_name]"
+  KIR_civil_war_double: "Війна подвійного відокремлення"
+  KIR_civil_war_northern: "Війна відокремлення півночі"
+  KIR_rising_fire: "Войовничість Зростаючого Вогню"
+  KIR_right_uprising: "Праведне повстання" # unused
+  KIR_NAKP: "Орден Залізної Хризантеми"
+  KIR_sunrise_massacre_memory: "Пам'ять про різанину у Світанку"
+  KIR_military_industrial_complex: "Печі війни"
+  #KIS_treasury_debt_modifier: "Treasury Debt"
+  KIS_factory_donations_modifier: "Промислові вкладення"
+  KIS_construction_modifier: "Самоврядування Великого Провидіння"
+  #KIS_reconciliation_modifier: "North-South Détente"
+  KIS_anti_communist_modifier_idea: "Проголошення єдиної Кірії"
+  KIS_destiny_modifier: "Імперські прагнення"
+  KIS_motor_drive_idea: "Поштовх до моторизації"
+  KIS_permanent_bonus_mobile_warfare_idea: "Осучаснення доктрини"
+  KIS_permanent_bonus_BASED_idea: "Проєкція сили"
+  #KIS_permanent_bonus_DICK_idea: "The Shipping Lanes"
+  KIS_griffonian_debts: "Борги перед грифонами"
+  KIS_changeling_debts1: "Борги перед чейнджлінґами"
+  KIS_changeling_debts2: "Борги перед чейнджлінґами"
+  #KIS_KIR_Windfall: "Provident Windfall"
+  KIR_way_of_fire: "Шлях Вогню"
+  KIR_banner_system: "Система тисячі знамен" #千旗制
+  KIR_neo_banner_system: "Нова система знамен"
+
+ ### РІШЕННЯ ###
+  KIR_great_leap_forward_category: "Великий стрибок уперед"
+  KIR_great_leap_forward_category_desc: "\n\n\n\n\n\n\n\n\n\n\n\n[GetKirGGOSpacer][GetKirGGOSpacer1]" ##Intentional for SGUI
+  KIR_great_leap_forward_category_spacer: "\n\n\n\n\n\n\n\n\n\n\n"
+  KIR_great_leap_forward_category_spacer1: "\n"
+  KIR_GREAT_LEAP_DECISION_TITLE: "[KIR_GREAT_LEAP_DECISION_GET_TITLE]"
+  KIR_GREAT_LEAP_DECISION_TITLE_1: "§Y3½-річний план§!"
+  KIR_GREAT_LEAP_DECISION_TITLE_2: "§OВідродж. Кіноварі§!"
+  KIR_GREAT_LEAP_DECISION_TITLE_3: "§CОсяйне процвітання§!"
+  KIR_GGO_PROG_BAR_TITLE: "Поступ 3½-річного плану"
+  KIR_GGO_PROG_BAR_TITLE_TT: "Було виконано ([?KIR_GGO_PROG_VAR_FOCUS|0+]) із §Y20§! ключових фокусів 3½-річного плану."
+  KIR_GGO_TIME_BAR_TITLE: "Час на виконання плану"
+  KIR_GGO_TIME_BAR_TITLE_TT: "На виконання 3½-річного плану лишилося ([?KIR_GGO_TIME_VAR_WEEKS|0Y]) тиж."
+  KIR_GGO_PROG_5: "\nПоступ 3½-річного плану: §G+5%§!."
 
  ### МІТКИ ###
-  KIR_pol_1_available: "Розблоковано Отем Блейз"
-  KIR_pol_2_available: "Розблоковано Фікл Каррента"
-  KIR_pol_3_available: "Розблоковано Вінтер Фрост"
-  KIR_pol_4_available: "Розблоковано Райзинґ Сан"
-  KIR_pol_5_available: "Розблоковано Сайпреса Сноу"
-  KIR_pol_6_available: "Розблоковано Роаринґ Файр"
+  KIR_pol_1_available: "Відімкнено Отем Блейз"
+  KIR_pol_2_available: "Відімкнено Фікл Каррента"
+  KIR_pol_3_available: "Відімкнено Вінтер Фрост"
+  KIR_pol_4_available: "Відімкнено Райзинґ Сан"
+  KIR_pol_5_available: "Відімкнено Сайпрес Сноуа"
+  KIR_pol_6_available: "Відімкнено Роаринґ Файр"
+  KIR_ardent_bloom_available: "Відімкнено Ардент Блума"
+  KIR_mayflower_bloom_young_available: "Відімкнено Мейфлауер Блум"
+  KIR_fern_flare_designer_available: "Відімкнено Ферн Флейр"
+  KIR_fleethoof_available: "Відімкнено Флітгуфа"
   #
   KIR_can_have_banner_system: "Систему знамен впроваджено"
   KIR_great_leap_begun: "§Y3½-річний план§! виконується"
   KIR_bipartite_war_tt: "3½-річний план провалився"
   #
 
+ ### ІНТЕРФЕЙС ЩОДЕННИКА ###
+  KIR_diary_SG_trigger_button_tt: "Щоденники персонажів"
+  KIR_diary_SG_trigger_button_delayed_tt: "§GКлацніть тут§!, щоби відкрити §Yщоденники персонажів§!."
+  KIR_diary_SG_popup_toggle_text: "Сповіщати про нові записи"
+  KIR_diary_SG_protag_1_button_tt: "Щоденникові записи §YОтем Блейз§!."
+  KIR_diary_SG_protag_2_button_tt: "Щоденникові записи §YВінтер Фрост§!."
+  KIR_diary_SG_protag_3_button_tt: "Щоденникові записи §YФікл Каррента§!."
+  KIR_diary_SG_protag_4_button_tt: "Щоденникові записи §YРайзинґ Сан§!."
+  KIR_diary_SG_protag_5_button_tt: "Щоденникові записи §YДейспринґ Роуз§!."
+  KIR_diary_SG_protag_6_button_tt: "Щоденникові записи §YМейфлауер Блум§!."
+  KIR_diary_SG_ENTRY_TEXTS_blank_CONTENT: "Запис не вибрано."
+  KIR_diary_SG_new_entry_tt1: "Новий запис!"
+  KIR_diary_SG_new_entry_tts: "Нові записи!"
+
+ ### СЛУЖБОВА ЛОКАЛІЗАЦІЯ ###
+  KIR_modify_silence_tt: "Змінює модифікатор §Y$KIR_silence_dynamic_modifier$§!:"
+  KIR_silence_advisor_cost2_tt: "$political_advisor_cost_factor$: §G-20%§!"
+  KIR_silence_advisor_cost1_tt: "$political_advisor_cost_factor$: §G-10%§!"
+  KIR_silence_stability1_tt: "$MODIFIER_STABILITY_FACTOR$: §R-1.00%§!"
+  KIR_silence_stability2_tt: "$MODIFIER_STABILITY_FACTOR$: §R-2.00%§!"
+  KIR_silence_stability3_tt: "$MODIFIER_STABILITY_FACTOR$: §R-3.00%§!"
+  KIR_silence_stabilityA_tt: "$MODIFIER_STABILITY_FACTOR$: §G+3.00%§!"
+  KIR_silence_stabilityB_tt: "$MODIFIER_STABILITY_FACTOR$: §G+5.00%§!"
+  KIR_silence_stabilityWeekly_tt: "$MODIFIER_STABILITY_WEEKLY$: §R-0.10%§!"
+  KIR_silence_stabilityWeekly1_tt: "$MODIFIER_STABILITY_WEEKLY$: §R-0.20%§!"
+  KIR_silence_stabilityWeeklyA_tt: "$MODIFIER_STABILITY_WEEKLY$: §G+0.50%§!"
+  KIR_silence_stabilityWeeklyB_tt: "$MODIFIER_STABILITY_WEEKLY$: §G+0.10%§!"
+  KIR_silence_stabilityWeeklyX_tt: "$MODIFIER_STABILITY_WEEKLY$: §R-1.00%§!"
+  KIR_silence_buildingslots1_tt: "$MODIFIER_GLOBAL_BUILDING_SLOTS_FACTOR$: §G+5%§!"
+  KIR_silence_buildingslots2_tt: "$MODIFIER_GLOBAL_BUILDING_SLOTS_FACTOR$: §G+10%§!"
+  KIR_silence_constructionspeed1_tt: "$MODIFIER_PRODUCTION_SPEED_BUILDINGS_FACTOR$: §G+10.00%§!"
+  KIR_silence_factoryoutput1_tt: "$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G+10.00%§!"
+  KIR_silence_monthpop1_tt: "$MODIFIER_GLOBAL_MONTHLY_POPULATION$: §G+10.0%§!"
+  KIR_silence_conscription1_tt: "$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$: §G+10%§!"
+  KIR_silence_conscription2_tt: "$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$: §G+20%§!"
+  KIR_silence_conscription3_tt: "$MODIFIER_CONSCRIPTION_TOTAL_FACTOR$: §G+5%§!"
+  KIR_silence_research1_tt: "$MODIFIER_RESEARCH_SPEED_FACTOR$: §G+10.00%§!"
+  KIR_silence_research2_tt: "$MODIFIER_RESEARCH_SPEED_FACTOR$: §G+5.00%§!"
+  KIR_silence_polpowergainA_tt: "$MODIFIER_POLITICAL_POWER_FACTOR$: §R-20%§!"
+  KIR_silence_polpowergain1_tt: "$MODIFIER_POLITICAL_POWER_FACTOR$: §G+10%§!"
+  KIR_silence_polpowergain2_tt: "$MODIFIER_POLITICAL_POWER_FACTOR$: §G+5%§!"
+  KIR_silence_polpowergain3_tt: "$MODIFIER_POLITICAL_POWER_FACTOR$: §G+20%§!"
+  KIR_silence_polpowergain4_tt: "$MODIFIER_POLITICAL_POWER_GAIN$: §G+0.50§!"
+  KIR_silence_training1_tt: "$MODIFIER_TRAINING_TIME_FACTOR$: §G-10.00%§!"
+  KIR_silence_attrition1_tt: "$MODIFIER_ATTRITION$: §G-20.0%§!"
+  KIR_silence_organisation1_tt: "$MODIFIER_ARMY_ORG_FACTOR$: §G+20.0%§!"
+  KIR_silence_organisation2_tt: "$MODIFIER_ARMY_ORG_FACTOR$: §G+15.0%§!"
+  KIR_silence_minimumtraining2_tt: "$MODIFIER_MINIMUM_TRAINING_LEVEL$: §G-20%§!"
+  KIR_silence_experience1_tt: "$MODIFIER_XP_GAIN_ARMY_FACTOR$: §G+10.0%§!"
+  KIR_silence_experience2_tt: "$MODIFIER_XP_GAIN_ARMY_FACTOR$: §G+20.0%§!"
+  KIR_silence_consumergoods_tt: "$MODIFIER_CONSUMER_GOODS_FACTOR$: §Y-10%§!"
+  KIR_silence_consumergoods1_tt: "$MODIFIER_CONSUMER_GOODS_FACTOR$: §Y-6%§!"
+  KIR_silence_consumergoods2_tt: "$MODIFIER_CONSUMER_GOODS_FACTOR$: §Y-4%§!"
+  KIR_silence_general_cost1_tt: "$MODIFIER_MILITARY_LEADER_COST_FACTOR$: §G-25.0%§!"
+  KIR_silence_planning1_tt: "$MODIFIER_PLANNING_SPEED$: §G+25.0%§!"
+  KIR_silence_planning2_tt: "$MODIFIER_PLANNING_SPEED$: §G+10.0%§!"
+  KIR_silence_planning3_tt: "$MODIFIER_PLANNING_SPEED$: §G+15.0%§!"
+
+  KIR_modify_plenum_tt: "Змінює модифікатор §Y$KIR_plenum_dynamic_modifier$§!:"
+  KIR_modify_plenum_democratic1_tt: "$democratic_drift$: §G+0.1§!"
+  KIR_modify_plenum_neutrality1_tt: "$neutrality_drift$: §G+0.1§!"
+  KIR_modify_plenum_neutrality2_tt: "$neutrality_drift$: §G+0.05§!"
+  KIR_modify_plenum_supremacist1_tt: "$fascism_drift$: §G+0.1§!"
+  KIR_modify_plenum_supremacist2_tt: "$fascism_drift$: §G+0.05§!"
+  KIR_modify_plenum_communist1_tt: "$communism_drift$: §G+0.1§!"
+  KIR_modify_plenum_communist2_tt: "$communism_drift$: §G+0.05§!"
+  KIR_modify_plenum_stabilityB_tt: "$MODIFIER_STABILITY_FACTOR$: §G+5.00%§!"
+  KIR_modify_plenum_stabilityC_tt: "$MODIFIER_STABILITY_FACTOR$: §G+1.00%§!"
+  KIR_modify_plenum_driftdefense1_tt: "$MODIFIER_DRIFT_DEFENCE_FACTOR$: §G+10.0%§!"
+  KIR_modify_plenum_driftdefenseA_tt: "$MODIFIER_DRIFT_DEFENCE_FACTOR$: §R-25.0%§!"
+
+  KIR_unlock_entry_autumn_blaze: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YОтем Блейз§!.\n"
+  KIR_unlock_entry_fickle_current: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YФікл Каррента§!.\n"
+  KIR_unlock_entry_winter_frost: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YВінтер Фрост§!.\n"
+  KIR_unlock_entry_rising_sun: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YРайзинґ Сан§!.\n"
+  KIR_unlock_entry_dayspring_rose: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YДейспринґ Роуз§!.\n"
+  KIR_unlock_entry_mayflower_bloom: "£GFX_kir_book_text Відмикає (§Y1§!) запис у щоденнику §YМейфлауер Блум§!.\n"
+  KIR_two_industrial_concerns_disabled: "Промислові концерни §Y$KIR_sycee_trading_house$§! та §Y$KIR_artificer_guild$§! будуть §Yвимкнені§!.\n"
+
+  # PluriJurisdictional Devolution
+  KIR_STATE_SGUI_PALACE_SLOT_tt: "[THIS.KIRGetStateRulingParty][THIS.KIRGetStateRulingPartyRemoval][THIS.KIRGetStateRulingPartyClickable]"
+  KIR_STATE_SGUI_PALACE_LOCKED_tt: "£trigger_no  Відмикається фокусом: §Y$KIR_POST_WAR_3B$§!"
+  KIR_STATE_SGUI_PALACE_CLICKABLE_tt: "§GКлацніть§!, щоби вибрати §Yпровінційну керівну партію§! для області [THIS.GetName]."
+  KIR_STATE_SGUI_PALACE_WAIT_tt: "Ми зможемо вибрати §Yпровінційну керівну партію§! для області [THIS.GetName] за ([?THIS.KIR_STATE_SGUI_PALACE_TERM_TIMER|Y*0]) дн."
+  KIR_STATE_SGUI_PALACE_REMOVAL_tt: "§YТермін повноважень§! керівної партії §Y[THIS.KIRGetStateRulingPartyShort]§! у провінційному сеймі області [THIS.GetName] §Rзакінчиться§! за ([?THIS.KIR_STATE_SGUI_PALACE_TERM_REMOVAL_TIMER|Y*0]) дн. Тоді треба буде вибрати нову §Yпровінційну керівну партію§!.\n\n"
+  KIR_STATE_SGUI_PALACE_tt: "Провінційний сейм: [THIS.GetName]"
+  KIR_STATE_SGUI_YAMEN_SLOT_tt: "[THIS.KIRGetStateRulingPartyYAMEN][THIS.KIRGetStateRulingPartyYAMENRemoval][THIS.KIRGetStateRulingPartyYAMENClickable][THIS.KIRGetYamenAvailable]"
+  KIR_STATE_SGUI_YAMEN_CLICKABLE_tt: "§GКлацніть§!, щоби вибрати §Yмуніципальну керівну партію§! для міста [THIS.GetCapitalVictoryPointName]."
+  KIR_STATE_SGUI_YAMEN_WAIT_tt: "Ми зможемо вибрати §Yмуніципальну керівну партію§! для міста [THIS.GetCapitalVictoryPointName] за ([?THIS.KIR_STATE_SGUI_PALACE_TERM_TIMER|Y*0]) дн."
+  KIR_STATE_SGUI_YAMEN_REMOVAL_tt: "§YТермін повноважень§! керівної партії §Y[THIS.KIRGetStateRulingPartyYAMENShort]§! в муніципалітеті міста [THIS.GetCapitalVictoryPointName] §Rзакінчиться§! за ([?THIS.KIR_STATE_SGUI_PALACE_TERM_REMOVAL_TIMER|Y*0]) дн. Тоді треба буде вибрати нову §Yмуніципальну керівну партію§!.\n\n"
+  KIR_STATE_SGUI_YAMEN_AVAILABLE_tt: "\n\n£trigger_no  Спершу виберіть §Yпровінційну керівну партію§!"
+  KIR_STATE_SGUI_YAMEN_tt: "Муніципалітет: [THIS.GetCapitalVictoryPointName]"
+  KIR_STATE_SGUI_PALACE_MENU_TITLE: "Провінційний сейм"
+  KIR_STATE_SGUI_PALACE_MENU_SUBTITLE: "Оберіть §Yкерівну партію§!"
+  KIR_STATE_SGUI_YAMEN_MENU_TITLE: "Муніципалітет: [THIS.GetCapitalVictoryPointName]"
+  KIR_STATE_SGUI_YAMEN_MENU_SUBTITLE: "Оберіть §Yкерівну партію§!"
+  KIR_STATE_SGUI_MAYORALTIES_tt: " і §Yмуніципалітетів§!"
+  KIR_STATE_H1_PALACE_tt: "$KIR_democratic_party_1$ [KIRGetH1Suffix]"
+  KIR_STATE_H1_PALACE_Suffix_0_tt: "(КР)"
+  KIR_STATE_H1_PALACE_Suffix_1_tt: "(КР-Р)"
+  KIR_STATE_H1_NAME_tt: "§Y$KIR_democratic_party_1_long$§! [KIRGetH1Radical]"
+  KIR_STATE_H1_PALACE_0_tt: "(§Yконституційна рада§!)"
+  KIR_STATE_H1_PALACE_1_tt: "\n(§Yконституційна рада — радикали§!)"
+  KIR_STATE_H1_Ideology_0_tt: "демократичний матріархізм"
+  KIR_STATE_H1_Ideology_1_tt: "гармонійний лібералізм"
+  KIR_STATE_H1_PALACE_STATE_tt: "§Y$KIR_democratic_party_1_long$§! [KIRGetH1Radical]\nПідсумковий бонус до щоденного приросту політичної влади: §G+[?ROOT.KIR_CONSOCSYS_political_power_gain|2]§!\nПідсумковий бонус до щоденної підтримки гармонії (§Y$KIR_democratic_bloc_party_long$§!): §G+[?ROOT.KIR_CONSOCSYS_democratic_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_H1_PALACE_NUM]§!)\n\n"
+  KIR_STATE_H1_PALACE_MENU_tt: "§Y$KIR_democratic_party_1_long$§! [KIRGetH1Radical]\nБонус до щоденного приросту політичної влади: §G+[?ROOT.KIR_CONSOCSYS_political_power_gain_var|2]§!\nБонус до щоденної підтримки гармонії: §G+0.01§!\n\n"
+  KIR_STATE_H1_PALACE_SELECTED_tt: "[THIS.KIRGetPartyH1Selected][!KIR_STATE_H1_PALACE_BUTTON_click][!KIR_STATE_H1_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_H1_desc_tt: "Ідеологія партії: §Y[THIS.KIRGetH1Ideology]§!\nПолітичний блок: §YОб'єднання за гармонію§!\nПолітичні синархії:\n  - §YПартія царства та гармонії§!\n  - §YРух за сучасну Кірію§! (§Yблок прогресивістів§!)[KIRGetH1CCSynergy][KIRGetH1LPSynergy]"
+  KIR_STATE_H1_YAMEN_MENU_tt: "§Y$KIR_democratic_party_1_long$§! [KIRGetH1Radical]\nБонус до щоденного приросту політичної влади: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_political_power_gain_var|2]§!\nБонус до щоденної підтримки гармонії: §G+0.01§![KIRGetH1Synergy]\n\n[!KIR_STATE_H1_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_H1_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetH1SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_H1_SYNERGY_tt: "Бонус до щоденного приросту політичної влади: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_political_power_gain_var|2]§!"
+  KIR_YAMEN_H1_CC_SYNERGY_tt: "\n  - §Y$KIR_neutrality_party_1_long$§!"
+  KIR_YAMEN_H1_LP_SYNERGY_tt: "\n  - §Y$KIR_fascism_party_1_long$§! (§Yкліка Сноу§!)"
+  KIR_STATE_H1_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_democratic_party_1_long$§! ([?ROOT.KIR_STATE_H1H2_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_H1H2_PALACE_NUM_CAP|Y0])\n\n[KIRGetH1PalaceCost]"
+  KIR_STATE_H2_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_democratic_party_1_long$§! ([?ROOT.KIR_STATE_H1H2_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_H1H2_PALACE_NUM_CAP|Y0])\n\n[KIRGetH2PalaceCost]"
+  KIR_STATE_H2_PALACE_tt: "$KIR_democratic_party_1$ (РК)"
+  KIR_STATE_H2_NAME_tt: "§Y$KIR_democratic_party_1_long$§! (§Yрада Конкорд§!)"
+  KIR_STATE_H2_PALACE_STATE_tt: "§Y$KIR_democratic_party_1_long$§! (§Yрада Конкорд§!)\nПідсумковий бонус до щоденного приросту командної влади: §G+[?ROOT.KIR_CONSOCSYS_command_power_gain|2]§!\nПідсумковий бонус до щоденної підтримки гармонії (§Y$KIR_democratic_bloc_party_long$§!): §G+[?ROOT.KIR_CONSOCSYS_democratic_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_H2_PALACE_NUM]§!)\n\n"
+  KIR_STATE_H2_PALACE_MENU_tt: "§Y$KIR_democratic_party_1_long$§! (§Yрада Конкорд§!)\nБонус до щоденного приросту командної влади: §G+[?ROOT.KIR_CONSOCSYS_command_power_gain_var|2]§!\nБонус до щоденної підтримки гармонії: §G+0.01§!\n\n"
+  KIR_STATE_H2_PALACE_SELECTED_tt: "[THIS.KIRGetPartyH2Selected][!KIR_STATE_H2_PALACE_BUTTON_click][!KIR_STATE_H2_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_H2_desc_tt: "Ідеологія партії: §Yмирна теократія§!\nПолітичний блок: §YОб'єднання за гармонію§!\nПолітичні синархії:\n  - §YПартія царства та гармонії§!\n  - §YРух за сучасну Кірію§! (§Yблок прогресивістів§!)\n  - §YКоло Спокою§!"
+  KIR_STATE_H2_YAMEN_MENU_tt: "§Y$KIR_democratic_party_1_long$§! (§Yрада Конкорд§!)\nБонус до щоденного приросту командної влади: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_command_power_gain_var|2]§!\nБонус до щоденної підтримки гармонії: §G+0.01§![KIRGetH2Synergy]\n\n[!KIR_STATE_H2_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_H2_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetH2SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_H2_SYNERGY_tt: "Бонус до щоденного приросту командної влади: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_command_power_gain_var|2]§!"
+  KIR_YAMEN_SYNERGY_UfH_tt: "(§C$KIR_democratic_bloc_party_long$§!):"
+  KIR_YAMEN_SYNERGY_WoF_tt: "(§CШлях Вогню§!):"
+  KIR_YAMEN_SYNERGY_CC_tt: "\n(§CConfessional Concordat§!):" # (!)
+  KIR_YAMEN_SYNERGY_LP_tt: "(§CLiberal Platform§!):" # (!)
+  KIR_YAMEN_SYNERGY_LLL_tt: "\n(§CLeague for Labour and Liberty§!):" # (!)
+
+  KIR_STATE_H3_PALACE_tt: "РЗСК (БП)"
+  KIR_STATE_H3_NAME_tt: "§YРух за сучасну Кірію§! (§Yблок прогресивістів§!)"
+  KIR_STATE_H3_PALACE_STATE_tt: "§YРух за сучасну Кірію§! (§Yблок прогресивістів§!)\nПідсумковий бонус до заводів споживчих товарів: §G[?ROOT.KIR_CONSOCSYS_consumer_goods_factor|1%]§!\nПідсумковий бонус до щоденної підтримки гармонії (§Y$KIR_democratic_bloc_party_long$§!): §G+[?ROOT.KIR_CONSOCSYS_democratic_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_H3_PALACE_NUM]§!)\n\n"
+  KIR_STATE_H3_PALACE_MENU_tt: "§YРух за сучасну Кірію§! (§Yблок прогресивістів§!)\nБонус до заводів споживчих товарів: §G-[?ROOT.KIR_CONSOCSYS_consumer_goods_factor_var|1%]§!\nБонус до щоденної підтримки гармонії: §G+0.01§!\n\n"
+  KIR_STATE_H3_PALACE_SELECTED_tt: "[THIS.KIRGetPartyH3Selected][!KIR_STATE_H3_PALACE_BUTTON_click][!KIR_STATE_H3_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_H3_desc_tt: "Ідеологія партії: §Yгармонійний соціалізм§!\nПолітичний блок: §YОб'єднання за гармонію§!\nПолітичні синархії:\n  - §YПартія царства та гармонії§!\n  - §YРух за сучасну Кірію§![KIRGetH3LLLSynergy]"
+  KIR_STATE_H3_YAMEN_MENU_tt: "§YРух за сучасну Кірію§! (§Yблок прогресивістів§!)\nБонус до заводів споживчих товарів: §G-[?ROOT.KIR_CONSOCSYS_YAMEN_consumer_goods_factor_var|1%]§!\nБонус до щоденної підтримки гармонії: §G+0.01§![KIRGetH3Synergy]\n\n[!KIR_STATE_H3_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_H3_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetH3SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_H3_SYNERGY_tt: "Бонус до заводів споживчих товарів: §G-[?ROOT.KIR_CONSOCSYS_SYNERGY_consumer_goods_factor_var|1%]§!"
+  KIR_YAMEN_SYNERGY_MMK_tt: "\n(§CРух за сучасну Кірію§!):"
+  KIR_YAMEN_H3_LLL_SYNERGY_tt: "\n  - §YУсекірійський союз фермерів і селян§!\n  - §YМарксистська робітнича партія Кірії§!"
+
+  KIR_STATE_H3_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §YРух за сучасну Кірію§! ([?ROOT.KIR_STATE_H3N1_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_H3N1_PALACE_NUM_CAP|Y0])\n\n[KIRGetH3PalaceCost]"
+  KIR_STATE_N1_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §YРух за сучасну Кірію§! ([?ROOT.KIR_STATE_H3N1_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_H3N1_PALACE_NUM_CAP|Y0])\n\n[KIRGetN1PalaceCost]"
+  KIR_STATE_N1_PALACE_tt: "РЗСК (БН)"
+  KIR_STATE_N1_NAME_tt: "§YРух за сучасну Кірію§! (§Yблок науковців§!)"
+  KIR_STATE_N1_PALACE_STATE_tt: "§YРух за сучасну Кірію§! (§Yблок науковців§!)\nПідсумковий бонус до темпів досліджень: §G+[?ROOT.KIR_CONSOCSYS_research_speed_factor|2%]§!\nПідсумковий бонус до щоденної підтримки нейтралітету (§YНезалучений форум§!): §Y+[?ROOT.KIR_CONSOCSYS_neutrality_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_N1_PALACE_NUM]§!)\n\n"
+  KIR_STATE_N1_PALACE_MENU_tt: "§YРух за сучасну Кірію§! (§Yблок науковців§!)\nБонус до темпів досліджень: §G+[?ROOT.KIR_CONSOCSYS_research_speed_factor_var|2%]§!\nБонус до щоденної підтримки нейтралітету: §Y+0.01§!\n\n"
+  KIR_STATE_N1_PALACE_SELECTED_tt: "[THIS.KIRGetPartyN1Selected][!KIR_STATE_N1_PALACE_BUTTON_click][!KIR_STATE_N1_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_N1_desc_tt: "Ідеологія партії: §Yтехнократія§!\nПолітичний блок: §YНезалучений форум§!\nПолітичні синархії:\n  - §YРух за сучасну Кірію§!\n  - §YКоло Спокою§!"
+  KIR_STATE_N1_YAMEN_MENU_tt: "§YРух за сучасну Кірію§! (§Yблок науковців§!)\nБонус до темпів досліджень: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_research_speed_factor_var|2%]§!\nБонус до щоденної підтримки нейтралітету: §Y+0.01§![KIRGetN1Synergy]\n\n[!KIR_STATE_N1_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_N1_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetN1SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_N1_SYNERGY_tt: "Бонус до темпів досліджень: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_research_speed_factor_var|2%]§!"
+  KIR_YAMEN_SYNERGY_CenCo_tt: "(§CНезалучений форум§!):"
+
+  KIR_STATE_N2_PALACE_tt: "$KIR_fascism_party_A$"
+  KIR_STATE_N2_NAME_tt: "§Y$KIR_fascism_party_A_long$§!"
+  KIR_STATE_N2_PALACE_STATE_tt: "§Y$KIR_fascism_party_A_long$§!\nПідсумковий бонус до підтримки війни: §G+[?ROOT.KIR_CONSOCSYS_war_support_factor|2%]§!\nПідсумковий бонус до щоденної підтримки супремасизму (§Y$KIR_fascism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_fascism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_N2_PALACE_NUM]§!)\n\n"
+  KIR_STATE_N2_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_fascism_party_A_long$§! ([?ROOT.KIR_STATE_N2_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_N2_PALACE_NUM_CAP|Y0])\n\n[KIRGetN2PalaceCost]"
+  KIR_STATE_N2_PALACE_MENU_tt: "§Y$KIR_fascism_party_A_long$§!\nБонус до підтримки війни: §G+[?ROOT.KIR_CONSOCSYS_war_support_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§!\n\n"
+  KIR_STATE_N2_PALACE_SELECTED_tt: "[THIS.KIRGetPartyN2Selected][!KIR_STATE_N2_PALACE_BUTTON_click][!KIR_STATE_N2_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_N2_desc_tt: "Ідеологія партії: §Yпопулізм§!\nПолітичний блок: §YПравий альянс§!\nПолітичні синархії:\n  - §YМладокірійська партія§!\n  - §YНаціональна асоціація кірінів-патріотів§!"
+  KIR_STATE_N2_YAMEN_MENU_tt: "§Y$KIR_fascism_party_A_long$§!\nБонус до підтримки війни: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_war_support_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§![KIRGetN2Synergy]\n\n[!KIR_STATE_N2_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_N2_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! (§C$KIR_fascism_bloc_party_long$§!):\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_N2_SYNERGY_tt: "Бонус до підтримки війни: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_war_support_factor_var|2%]§!"
+
+  KIR_STATE_N3_PALACE_tt: "$KIR_fascism_party_1$ (КБ)"
+  KIR_STATE_N3_NAME_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Блум§!)"
+  KIR_STATE_N3_PALACE_STATE_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Блум§!)\nПідсумковий бонус до ефективності видобутку ресурсів: §G+[?ROOT.KIR_CONSOCSYS_local_resources_factor|2%]§!\nПідсумковий бонус до щоденної підтримки супремасизму (§Y$KIR_fascism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_fascism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_N3_PALACE_NUM]§!)\n\n"
+  KIR_STATE_N3_PALACE_MENU_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Блум§!)\nБонус до ефективності видобутку ресурсів: §G+[?ROOT.KIR_CONSOCSYS_local_resources_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§!\n\n"
+  KIR_STATE_N3_PALACE_SELECTED_tt: "[THIS.KIRGetPartyN3Selected][!KIR_STATE_N3_PALACE_BUTTON_click][!KIR_STATE_N3_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_N3_desc_tt: "Ідеологія партії: §Yолігархія§!\nПолітичний блок: §YПравий альянс§!\nПолітичні синархії:\n  - §YМладокірійська партія§!\n  - §YНаціональна асоціація кірінів-патріотів§!"
+  KIR_STATE_N3_YAMEN_MENU_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Блум§!)\nБонус до ефективності видобутку ресурсів: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_local_resources_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§![KIRGetN3Synergy]\n\n[!KIR_STATE_N3_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_N3_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! (§C$KIR_fascism_bloc_party_long$§!):\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_N3_SYNERGY_tt: "Бонус до ефективності видобутку ресурсів: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_local_resources_factor_var|2%]§!"
+
+  KIR_STATE_N3N4_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_fascism_party_1_long$§! ([?ROOT.KIR_STATE_N3N4_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_N3N4_PALACE_NUM_CAP|Y0])\n\n[KIRGetN34PalaceCost]"
+  KIR_STATE_N4_PALACE_tt: "$KIR_fascism_party_1$ (КС)"
+  KIR_STATE_N4_NAME_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Сноу§!)"
+  KIR_STATE_N4_PALACE_STATE_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Сноу§!)\nПідсумковий бонус до зростання ефективності виробництва: §G+[?ROOT.KIR_CONSOCSYS_production_factory_efficiency_gain_factor|2%]§!\nПідсумковий бонус до щоденної підтримки супремасизму (§Y$KIR_fascism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_fascism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_N4_PALACE_NUM]§!)\n\n"
+  KIR_STATE_N4_PALACE_MENU_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Сноу§!)\nБонус до зростання ефективності виробництва: §G+[?ROOT.KIR_CONSOCSYS_production_factory_efficiency_gain_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§!\n\n"
+  KIR_STATE_N4_PALACE_SELECTED_tt: "[THIS.KIRGetPartyN4Selected][!KIR_STATE_N4_PALACE_BUTTON_click][!KIR_STATE_N4_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_N4_desc_tt: "Ідеологія партії: §Yконсервативний лібералізм§!\nПолітичний блок: §YПравий альянс§!\nПолітичні синархії:\n  - §YМладокірійська партія§!\n  - §YНаціональна асоціація кірінів-патріотів§!"
+  KIR_STATE_N4_YAMEN_MENU_tt: "§Y$KIR_fascism_party_1_long$§! (§Yкліка Сноу§!)\nБонус до зростання ефективності виробництва: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_production_factory_efficiency_gain_factor_var|2%]§!\nБонус до щоденної підтримки супремасизму: §Y+0.01§![KIRGetN4Synergy]\n\n[!KIR_STATE_N4_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_N4_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetN4SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_N4_SYNERGY_tt: "Бонус до зростання ефективності виробництва: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_production_factory_efficiency_gain_factor_var|2%]§!"
+  KIR_YAMEN_SYNERGY_RA_tt: "(§C$KIR_fascism_bloc_party_long$§!):"
+  KIR_YAMEN_N4_LP_SYNERGY_tt: "\n  - §YПартія царства та гармонії§! (§Yконституційна рада — радикали§!)"
+
+  KIR_STATE_N5_PALACE_tt: "$KIR_neutrality_party_1$"
+  KIR_STATE_N5_NAME_tt: "§Y$KIR_neutrality_party_1_long$§!"
+  KIR_STATE_N5_PALACE_STATE_tt: "§Y$KIR_neutrality_party_1_long$§!\nПідсумковий бонус до стабільності: §G+[?ROOT.KIR_CONSOCSYS_stability_factor|2%]§!\nПідсумковий бонус до щоденної підтримки нейтралітету (§YНезалучений форум§!): §Y+[?ROOT.KIR_CONSOCSYS_neutrality_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_N5_PALACE_NUM]§!)\n\n"
+  KIR_STATE_N5_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_neutrality_party_1_long$§! ([?ROOT.KIR_STATE_N5_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_N5_PALACE_NUM_CAP|Y0])\n\n[KIRGetN5PalaceCost]"
+  KIR_STATE_N5_PALACE_MENU_tt: "§Y$KIR_neutrality_party_1_long$§!\nБонус до стабільності: §G+[?ROOT.KIR_CONSOCSYS_stability_factor_var|2%]§!\nБонус до щоденної підтримки нейтралітету: §Y+0.01§!\n\n"
+  KIR_STATE_N5_PALACE_SELECTED_tt: "[THIS.KIRGetPartyN5Selected][!KIR_STATE_N5_PALACE_BUTTON_click][!KIR_STATE_N5_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_N5_desc_tt: "Ідеологія партії: §Yтеократія§!\nПолітичний блок: §YНезалучений форум§!\nПолітичні синархії:[KIRGetN5CCSynergy]\n  - §YРух за сучасну Кірію§! (§Yблок науковців§!)\n  - §YКоло Спокою§!"
+  KIR_STATE_N5_YAMEN_MENU_tt: "§Y$KIR_neutrality_party_1_long$§!\nБонус до стабільності: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_stability_factor_var|2%]§!\nБонус до щоденної підтримки нейтралітету: §Y+0.01§![KIRGetN5Synergy]\n\n[!KIR_STATE_N5_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_N5_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetN5SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_N5_SYNERGY_tt: "Бонус до стабільності: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_stability_factor_var|2%]§!"
+  KIR_YAMEN_N5_CC_SYNERGY_tt: "\n  - §YПартія царства та гармонії§!"
+  KIR_YAMEN_N5_CC_NO_SYNERGY_tt: "\n  - §YПартія царства та гармонії§! (§Yрада Конкорд§!)"
+
+  KIR_STATE_C1_PALACE_tt: "$KIR_communism_party_1$"
+  KIR_STATE_C1_NAME_tt: "§Y$KIR_communism_party_1_long$§!"
+  KIR_STATE_C1_PALACE_STATE_tt: "§Y$KIR_communism_party_1_long$§!\nПідсумковий бонус до множника військовозобов'язаного населення: §G+[?ROOT.KIR_CONSOCSYS_conscription_factor|0%]§!\nПідсумковий бонус до щоденної підтримки комунізму (§Y$KIR_communism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_communism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_C1_PALACE_NUM]§!)\n\n"
+  KIR_STATE_C1_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §Y$KIR_communism_party_1_long$§! ([?ROOT.KIR_STATE_C1_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_C1_PALACE_NUM_CAP|Y0])\n\n[KIRGetC1PalaceCost]"
+  KIR_STATE_C1_PALACE_MENU_tt: "§Y$KIR_communism_party_1_long$§!\nБонус до множника військовозобов'язаного населення: §G+[?ROOT.KIR_CONSOCSYS_conscription_factor_var|0%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§!\n\n"
+  KIR_STATE_C1_PALACE_SELECTED_tt: "[THIS.KIRGetPartyC1Selected][!KIR_STATE_C1_PALACE_BUTTON_click][!KIR_STATE_C1_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_C1_desc_tt: "Ідеологія партії: §Yрелігійний соціалізм§!\nПолітичний блок: §YПробуджена Кірія§!\nПолітичні синархії:\n  - §YШлях Зростаючого Вогню§!\n  - §YУсекірійський союз фермерів і селян§!\n  - §YМарксистська робітнича партія Кірії§!"
+  KIR_STATE_C1_YAMEN_MENU_tt: "§Y$KIR_communism_party_1_long$§!\nБонус до множника військовозобов'язаного населення: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_conscription_factor_var|0%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§![KIRGetC1Synergy]\n\n[!KIR_STATE_C1_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_C1_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! (§C$KIR_communism_bloc_party_long$§!):\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_C1_SYNERGY_tt: "Бонус до множника військовозобов'язаного населення: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_conscription_factor_var|0%]§!"
+
+  KIR_STATE_C2_PALACE_tt: "УСФІС"
+  KIR_STATE_C2_NAME_tt: "§YУсекірійський союз фермерів і селян§!"
+  KIR_STATE_C2_PALACE_STATE_tt: "§YУсекірійський союз фермерів і селян§!\nПідсумковий бонус до населення щомісяця: §G+[?ROOT.KIR_CONSOCSYS_monthly_population|1%]§!\nПідсумковий бонус до щоденної підтримки комунізму (§Y$KIR_communism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_communism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_C2_PALACE_NUM]§!)\n\n"
+  KIR_STATE_C2_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §YУсекірійський союз фермерів і селян§! ([?ROOT.KIR_STATE_C2_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_C2_PALACE_NUM_CAP|Y0])\n\n[KIRGetC23PalaceCost]"
+  KIR_STATE_C2_PALACE_MENU_tt: "§YУсекірійський союз фермерів і селян§!\nБонус до населення щомісяця: §G+[?ROOT.KIR_CONSOCSYS_monthly_population_var|1%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§!\n\n"
+  KIR_STATE_C2_PALACE_SELECTED_tt: "[THIS.KIRGetPartyC2Selected][!KIR_STATE_C2_PALACE_BUTTON_click][!KIR_STATE_C2_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_C2_desc_tt: "Ідеологія партії: §Yаграрний соціалізм§!\nПолітичний блок: §YПробуджена Кірія§!\nПолітичні синархії:[KIRGetC23LLLSynergy]\n  - §YШлях Зростаючого Вогню§!\n  - §YУсекірійський союз фермерів і селян§!\n  - §YМарксистська робітнича партія Кірії§!"
+  KIR_STATE_C2_YAMEN_MENU_tt: "§YУсекірійський союз фермерів і селян§!\nБонус до населення щомісяця: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_monthly_population_var|1%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§![KIRGetC2Synergy]\n\n[!KIR_STATE_C2_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_C2_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetC23SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_C2_SYNERGY_tt: "Бонус до населення щомісяця: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_monthly_population_var|1%]§!"
+  KIR_YAMEN_SYNERGY_KA_tt: "(§C$KIR_communism_bloc_party_long$§!):"
+  KIR_YAMEN_C23_LLL_SYNERGY_tt: "\n  - §YРух за сучасну Кірію§! (§Yблок прогресивістів§!)"
+
+  KIR_STATE_C3_PALACE_tt: "МРПК"
+  KIR_STATE_C3_NAME_tt: "§YМарксистська робітнича партія Кірії§!"
+  KIR_STATE_C3_PALACE_STATE_tt: "§YМарксистська робітнича партія Кірії§!\nПідсумковий бонус до швидкості будівництва: §G+[?ROOT.KIR_CONSOCSYS_production_speed_buildings_factor|2%]§!\nПідсумковий бонус до щоденної підтримки комунізму (§Y$KIR_communism_bloc_party_long$§!): §Y+[?ROOT.KIR_CONSOCSYS_communism_drift|2]§!\nЧисло втримуваних §Yпровінційних сеймів§![KIRGetMayoralties]: (§Y[?ROOT.KIR_STATE_C3_PALACE_NUM]§!)\n\n"
+  KIR_STATE_C3_PALACE_BUTTON_click_enabled_tt: " Число §Yпровінційних сеймів§![KIRGetMayoralties], котрі втримує §YМарксистська робітнича партія Кірії§! ([?ROOT.KIR_STATE_C3_PALACE_NUM|Y0]), є менше ([?ROOT.KIR_STATE_C3_PALACE_NUM_CAP|Y0])\n\n[KIRGetC23PalaceCost]"
+  KIR_STATE_C3_PALACE_MENU_tt: "§YМарксистська робітнича партія Кірії§!\nБонус до швидкості будівництва: §G+[?ROOT.KIR_CONSOCSYS_production_speed_buildings_factor_var|2%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§!\n\n"
+  KIR_STATE_C3_PALACE_SELECTED_tt: "[THIS.KIRGetPartyC3Selected][!KIR_STATE_C3_PALACE_BUTTON_click][!KIR_STATE_C3_PALACE_BUTTON_click_enabled]\n\n"
+  KIR_STATE_C3_desc_tt: "Ідеологія партії: §Yсиндикалізм§!\nПолітичний блок: §YПробуджена Кірія§!\nПолітичні синархії:[KIRGetC23LLLSynergy]\n  - §YШлях Зростаючого Вогню§!\n  - §YУсекірійський союз фермерів і селян§!\n  - §YМарксистська робітнича партія Кірії§!"
+  KIR_STATE_C3_YAMEN_MENU_tt: "§YМарксистська робітнича партія Кірії§!\nБонус до швидкості будівництва: §G+[?ROOT.KIR_CONSOCSYS_YAMEN_production_speed_buildings_factor_var|2%]§!\nБонус до щоденної підтримки комунізму: §Y+0.01§![KIRGetC3Synergy]\n\n[!KIR_STATE_C3_YAMEN_BUTTON_click_enabled]"
+  KIR_YAMEN_C3_SYNERGY_tt: "\n\n§CСинархія сеймів і муніципалітетів§! [GetC23SynergyLink]\n[KIRGetPalaceSynergy]"
+  KIR_PALACE_C3_SYNERGY_tt: "Бонус до швидкості будівництва: §G+[?ROOT.KIR_CONSOCSYS_SYNERGY_production_speed_buildings_factor_var|2%]§!"
+
+  KIR_STATE_PALACE_COST_tt: "Ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_blocked_tt: "Ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_VAR|*0R]"
+  KIR_STATE_YAMEN_COST_tt: "Ця дія коштує £pol_power£ [?KIR.KIR_STATE_YAMEN_COST_VAR|*0Y]"
+  KIR_STATE_YAMEN_COST_blocked_tt: "Ця дія коштує £pol_power£ [?KIR.KIR_STATE_YAMEN_COST_VAR|*0R]"
+
+  KIR_STATE_PALACE_COST_H12_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПартії царства та гармонії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_H12_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПартії царства та гармонії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_H123_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YОб'єднання за гармонію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_H123_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YОб'єднання за гармонію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N34_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YНаціональної асоціації кірінів-патріотів§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N34_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YНаціональної асоціації кірінів-патріотів§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N234_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПравого альянсу§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N234_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПравого альянсу§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N5_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YКола Спокою§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N5_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YКола Спокою§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_C123_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПробудженої Кірії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_C123_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YПробудженої Кірії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+  KIR_STATE_PALACE_COST_CCH_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YCongregation of the Common Hearth§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_CCH_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YCongregation of the Common Hearth§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_LLL_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YLeague for Labour and Liberty§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_LLL_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YLeague for Labour and Liberty§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_RHP_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YProcurate of Rhapsody§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_RHP_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YProcurate of Rhapsody§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_MMK_STRONGHOLD_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YРуху за сучасну Кірію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_MMK_STRONGHOLD_blocked_tt: "Оскільки [THIS.GetName] — це §Gоплот§! §YРуху за сучасну Кірію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_STRONGHOLD_VAR|*0R]"
+
+  KIR_STATE_PALACE_COST_H12_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПартії царства та гармонії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_H12_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПартії царства та гармонії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_H123_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YОб'єднання за гармонію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_H123_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YОб'єднання за гармонію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N34_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YНаціональної асоціації кірінів-патріотів§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N34_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YНаціональної асоціації кірінів-патріотів§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N234_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПравого альянсу§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N234_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПравого альянсу§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_N5_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YКола Спокою§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_N5_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YКола Спокою§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_C123_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПробудженої Кірії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_C123_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YПробудженої Кірії§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+  KIR_STATE_PALACE_COST_CCH_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YCongregation of the Common Hearth§!,\nця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_CCH_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YCongregation of the Common Hearth§!,\nця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_LLL_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YLeague for Labour and Liberty§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_LLL_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YLeague for Labour and Liberty§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_RHP_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YProcurate of Rhapsody§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]" # (!)
+  KIR_STATE_PALACE_COST_RHP_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YProcurate of Rhapsody§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]" # (!)
+  KIR_STATE_PALACE_COST_MMK_EXCLUDED_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YРуху за сучасну Кірію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0Y]"
+  KIR_STATE_PALACE_COST_MMK_EXCLUDED_blocked_tt: "Оскільки [THIS.GetName] — це §Rоплот§! §YРуху за сучасну Кірію§!, ця дія коштує £pol_power£ [?KIR.KIR_STATE_PALACE_COST_EXCLUDED_VAR|*0R]"
+
+  KIR_STATE_WoF_Exclusion_tt: " Відмикається фокусом: §Y$KIR_POST_4A$§!"
+  KIR_STATE_RF_Exclusion_tt: " Відмикається фокусом: §Y$KIR_POST_4A$§!"
+  KIR_STATE_PEASANT_Exclusion_tt: " Відмикається фокусом: §Y$KIR_POST_COM_2A$§!"
+  KIR_STATE_WORKER_Exclusion_tt: " Відмикається фокусом: §Y$KIR_POST_COM_2A$§!"
+  KIR_STATE_NAKP_Exclusion_tt: " Відмикається фокусом: §Y$KIR_POST_BOU_2A$§!"
+
+  KIR_consociational_system: "Національний пленум провінцій"
+  KIR_STATE_DIETS_Modifier: "\nЧисло §Yпровінційних сеймів§! із керівною партією"
+  KIR_STATE_MAYORALTIES_Modifier: "Число §Yмуніципалітетів§! із керівною партією"
+  KIR_STATE_DIETS_SUSPENDED_Modifier: "\nЧисло §Rпризупинених провінційних сеймів§!"
+
+  KIR_consociational_system_ideology: "Національний пленум провінцій"
+  KIR_STATE_DIETS_HARMONY_Modifier: "  - $democratic_drift$"
+  KIR_STATE_DIETS_UNALIGNED_Modifier: "  - $neutrality_drift$"
+  KIR_STATE_DIETS_FASCISM_Modifier: "  - $fascism_drift$"
+  KIR_STATE_DIETS_COMMUNISM_Modifier: "  - $communism_drift$"
+
  KIR_milset_baobab: "Баобаб"
  KIR_milset_iroko: "Іроко"
  KIR_milset_redcedar: "Баньян"
 
- KIR_TRAD_FRAGRANCE: "Благозвучність"
+ KIR_TRAD_FRAGRANCE: "Благозвучність" # напевно підглянуто в РЛ
  KIR_TRAD_CHRYSANTHEMUM: "Конкорд"
 
+ CFR_17707: "Новий Чунчі" # столиця
  CFR_17844: "Гелвіаполіс" # інак. Гелвіяполіс
- CFR_17873: "Аурантій"
+ CFR_17873: "Аурантіум"
  CFR_17799: "Арґінніссія"
  CFR_17864: "Яріана" # інак. Яріяна
  CFR_17869: "Коконополіс"
+
+ #kirin_crisis.6.t: "Розбрат і нужда в Мир-і-Достатку"
 
 # country_KLG
  ### КОСМЕТИЧНІ ТЕҐИ ###
@@ -2025,6 +3085,60 @@
  KLG_hammer_steel: "Гаммер Стіл"
  KLG_grumm: "Ґрумм"
 
+# country_KTZ
+ KTZ_earlygame_cosmetic: "Катценнія"
+ KTZ_earlygame_cosmetic_ADJ: "Катценськ"
+ KTZ_earlygame_cosmetic_DEF: "Катценнія"
+ KTZ_earlygame_cosmetic_fascism: "Катценнія"
+ KTZ_earlygame_cosmetic_fascism_ADJ: "Катценськ"
+ KTZ_earlygame_cosmetic_fascism_DEF: "Катценнія"
+
+ KTZ_katzenartig_imperium_cosmetic: "Імперіум Катценартіґ"
+ KTZ_katzenartig_imperium_cosmetic_ADJ: "Катценськ"
+ KTZ_katzenartig_imperium_cosmetic_DEF: "Імперіум Катценартіґ"
+ KTZ_katzenartig_imperium_fascism_cosmetic: "Імперіум Катценартіґ"
+ KTZ_katzenartig_imperium_fascism_cosmetic_ADJ: "Катценськ"
+ KTZ_katzenartig_imperium_fascism_cosmetic_DEF: "Імперіум Катценартіґ"
+
+ KTZ_big_katzenartig_imperium_cosmetic: "Імперіум Ґроскатценартіґ"
+ KTZ_big_katzenartig_imperium_cosmetic_ADJ: "Катценськ"
+ KTZ_big_katzenartig_imperium_cosmetic_DEF: "Імперіум Ґроскатценартіґ"
+ KTZ_big_katzenartig_imperium_fascism_cosmetic: "Імперіум Ґроскатценартіґ"
+ KTZ_big_katzenartig_imperium_fascism_cosmetic_ADJ: "Катценськ"
+ KTZ_big_katzenartig_imperium_fascism_cosmetic_DEF: "Імперіум Ґроскатценартіґ"
+
+ KTZ_world_katzenartig_imperium_cosmetic: "Вельтумішес Катцімперіум"
+ KTZ_world_katzenartig_imperium_cosmetic_ADJ: "Катценськ"
+ KTZ_world_katzenartig_imperium_cosmetic_DEF: "Вельтумішес Катцімперіум"
+ KTZ_world_katzenartig_imperium_fascism_cosmetic: "Вельтумішес Катцімперіум"
+ KTZ_world_katzenartig_imperium_fascism_cosmetic_ADJ: "Катценськ"
+ KTZ_world_katzenartig_imperium_fascism_cosmetic_DEF: "Вельтумішес Катцімперіум"
+
+ KTZ_emergency_cosmetic: "Нотфалькатцімперіум"
+ KTZ_emergency_cosmetic_ADJ: "Катценськ"
+ KTZ_emergency_cosmetic_DEF: "Нотфалькатцімперіум"
+
+ KTZ_loris_cosmetic: "Зебрикатценішес Кайзеррайх" # фонет. цебри-
+ KTZ_loris_cosmetic_ADJ: "Катценськ"
+ KTZ_loris_cosmetic_DEF: "Зебрикатценішес Кайзеррайх" # фонет. цебри-
+
+ KTZ_slaveowners_cosmetic: "Західнозебриканський патріотичний фронт"
+ KTZ_slaveowners_cosmetic_ADJ: "Західнозебриканськ"
+ KTZ_slaveowners_cosmetic_DEF: "Західнозебриканський патріотичний фронт"
+
+ UFS: "Об'єднані Вільні Держави"
+ UFS_ADJ: "Вільн"
+ UFS_DEF: "Об'єднані Вільні Держави"
+ UFS_party_name: "Комітет усесвітнього звільнення"
+
+ EQC_ED_cosmetic_UFS: "Об'єднаний гнів богинь-близнючок" # підглянуто в РЛ
+ EQC_ED_cosmetic_UFS_DEF: "Об'єднаний гнів богинь-близнючок" # підглянуто в РЛ
+ EQC_ED_cosmetic_UFS_ADJ: "Божественн"
+
+ KTZ: "Катценнія"
+ KTZ_ADJ: "Катценськ"
+ KTZ_DEF: "Катценнія"
+
 # country_KXN
  KXN_Long_Dusk: "Лонґ Даск"
  KXN_Clarion_Call: "Клеріон Колл"
@@ -2039,6 +3153,7 @@
  KXN_Tianhuo_desc: "§YАвтор портрета§!: BlakaSmoko"
 
  ### КОСМЕТИЧНІ ТЕҐИ ###
+  # деякі назви підглянуто в РЛ
   KXN_Zaikirian_Militarchy: "Зайкірська мілітархія"
   KXN_Zaikirian_Militarchy_DEF: "Зайкірська мілітархія"
   KXN_Zaikirian_Militarchy_ADJ: "Зайкірськ"
@@ -2057,8 +3172,93 @@
   KXN_Equatorarchy: "Генералархат Кір-Тай" ## KXE
   KXN_Equatorarchy_DEF: "Генералархат Кір-Тай"
   KXN_Equatorarchy_ADJ: "Кір-тайськ"
-
+  KXN_Fragrance: "Знаменополіс Пахощі" ## KXF
+  KXN_Fragrance_DEF: "Знаменополіс Пахощі"
+  KXN_Fragrance_ADJ: "Пахуч"
+  KXN_Eparchy: "Баннеретство Дзонґ-Лу" ## KXZ
+  KXN_Eparchy_DEF: "Баннеретство Дзонґ-Лу"
+  KXN_Eparchy_ADJ: "Дзонґ-Луськ"
+  KXN_Marshalcy: "Знаменне маршальство Гін-Доу" ## KXH
+  KXN_Marshalcy_DEF: "Знаменне маршальство Гін-Доу"
+  KXN_Marshalcy_ADJ: "Гін-Доуськ"
+  KXN_Satellite: "Сателітна мілітархія Замор'я" ## KXM
+  KXN_Satellite_DEF: "Сателітна мілітархія Замор'я"
+  KXN_Satellite_ADJ: "Заморськ"
+  KXN_Mellifluve: "Знаменні землі Медоносної" ## KXL
+  KXN_Mellifluve_DEF: "Знаменні землі Медоносної"
+  KXN_Mellifluve_ADJ: "Ланкірськ"
+  KXN_Domain: "Царство Закір'я" ## KXU
+  KXN_Domain_DEF: "Царство Закір'я"
+  KXN_Domain_ADJ: "Закірськ"
+  KXN_Federation: "Зовнішньокірська федерація" ## KXD
+  KXN_Federation_DEF: "Зовнішньокірська федерація"
+  KXN_Federation_ADJ: "Зовнішньокірськ"
+  KXN_Host: "Великокірське знаменне військо"
+  KXN_Host_DEF: "Великокірське знаменне військо"
   KXN_Host_ADJ: "Великокірськ"
+  KXN_Commonweal: "Маршова співдружність"
+  KXN_Commonweal_DEF: "Співдружність Маршу Десяти Тисяч" # (@+++): Наступальна Держава Десяти Тисяч, Великий Похід Десяти Тисяч, Домініон/Гегемонія/Спільнота Десяти Тисяч/Десятитисячного Маршу
+  KXN_Commonweal_ADJ: "Ланкірськ"
+  KXN_Warlord: "Інфернальний деспотат" ## KXW
+  KXN_Warlord_DEF: "Інфернальний деспотат"
+  KXN_Warlord_ADJ: "Ніріцьк"
+  KXN_Equatorarch: "Кірська екваторархія"
+  KXN_Equatorarch_DEF: "Кірська екваторархія"
+  KXN_Equatorarch_ADJ: "Кірськ"
+  ZAI_League: "Тріаполітанська ліга" ## NVA
+  ZAI_League_DEF: "Друга Тріаполітанська ліга"
+  ZAI_League_ADJ: "Зайкірськ"
+  KXN_League: "Тріаполітанська ліга" ## KTL
+  KXN_League_DEF: "Тріаполітанська ліга"
+  KXN_League_ADJ: "Зайкірськ"
+  KXN_League_neutrality: "Тріаполітанська союзна армія"
+  KXN_League_neutrality_DEF: "Тріаполітанська союзна армія"
+  KXN_League_neutrality_ADJ: "Зайкірськ"
+  KXN_Union: "Зайкірська республіка"
+  KXN_Union_DEF: "Республіка Союзу Зай Кіру"
+  KXN_Union_ADJ: "Зайкірськ"
+  KXN_March: "Кірнаамський етнархат" # основа: Кір Наам
+  KXN_March_DEF: "Кірнаамський етнархат"
+  KXN_March_ADJ: "Кірнаамськ"
+  KXN_Triarchy: "Зайкірський тріархат"
+  KXN_Triarchy_DEF: "Зайкірський тріархат"
+  KXN_Triarchy_ADJ: "Зайкірськ"
+  KXN_Navarchy: "Навархія Перламутрової брами"
+  KXN_Navarchy_DEF: "Навархія Перламутрової брами"
+  KXN_Navarchy_ADJ: "Самбоватськ"
+  KXN_Planetarium: "Велике Еквіноктіальне обсерваторіум" ## KXB
+  KXN_Planetarium_DEF: "Велике Еквіноктіальне обсерваторіум"
+  KXN_Planetarium_ADJ: "Кірськ"
+  KXN_Coprincipate: "Киранія Маґна-Кіреї"
+  KXN_Coprincipate_DEF: "Киранія Маґна-Кіреї"
+  KXN_Coprincipate_ADJ: "Кірейськ"
+  KXN_Concord: "Конкордат Маґна-Кіреї"
+  KXN_Concord_DEF: "Конкордат Маґна-Кіреї"
+  KXN_Concord_ADJ: "Кірейськ"
+  KXN_Decarchy: "Декархія Штормленду"
+  KXN_Decarchy_DEF: "Декархія Штормленду"
+  KXN_Decarchy_ADJ: "Штормлендськ"
+  KXN_Nova: "Екзархат Кірія-Нова"
+  KXN_Nova_DEF: "Екзархат Кірія-Нова"
+  KXN_Nova_ADJ: "Кір-Новськ"
+  ROA_KXN: "Роамське вождівство"
+  ROA_KXN_DEF: "Роамське вождівство"
+  ROA_KXN_ADJ: "Роамськ"
+  GAZ_KXN: "Мандат Таунґпау"
+  GAZ_KXN_DEF: "Вічний мандат Таунґпау"
+  GAZ_KXN_ADJ: "Таунґпауськ"
+  ZLU_KXN: "Зеблуський потентат"
+  ZLU_KXN_DEF: "Зеблуський потентат"
+  ZLU_KXN_ADJ: "Зеблуськ"
+  DRG_KXN: "Ієрографство Острівної Драконії"
+  DRG_KXN_DEF: "Ієрографство Острівної Драконії"
+  DRG_KXN_ADJ: "Драконськ"
+  KXN_Exult: "Відновлений Ніріцький екзальтат"
+  KXN_Exult_DEF: "Відновлений Ніріцький екзальтат"
+  KXN_Exult_ADJ: "Ніріцьк"
+  NCC: "Коаліція стримування ніріків"
+  NCC_DEF: "Коаліція стримування ніріків"
+  NCC_ADJ: "Зебриканськ"
 
 # country_LCT
  LCT: "Єзераград"
@@ -2505,6 +3705,10 @@
 # country_MAZ
  MAZ_manza_mahud: "Манза Махуд"
 
+ MAZ_destroyed_army: "Знищена армія"
+ MAZ_gold_mines: "Золоті шахти Бакуре"
+ MAZ_gold_mines_depleted: "Золоті шахти вичерпані"
+
 # country_MER
  MER_genevieve_voliere: "Женев'єва Вольєр"
 
@@ -2518,6 +3722,14 @@
   MQA_aziz_rakoto: "Азіз Ракото"
   MQA_beyza_fasika: "Бейза Фасіка"
   MQA_derya_orana: "Дер'я Орана"
+
+# country_MSH
+ MSH_prophets_call: "Слово Пророка"
+ MSH_prophets_warriors: "Меч Пророка"
+
+# country_MSS
+ MSS_free_tribes: "Вільні племена"
+ MSS_divided_tribes: "Розділені королівства"
 
 # country_NCH
  ### УРЯД ###
@@ -2617,6 +3829,9 @@
  ROA_imperial_cosmetic_tag_fascism: "Південно-східна Зебриканська імперія"
  ROA_imperial_cosmetic_tag_fascism_DEF: "Південно-східна Зебриканська імперія"
  ROA_imperial_cosmetic_tag_fascism_ADJ: "Роамськ"
+
+# country_SAM
+ SAM_universally_despised: "Нелегітимний тиран"
 
 # country_SIC
  ### ПЕРСОНАЖІ ###
@@ -2973,6 +4188,7 @@
   SLC_commie_collapse_right_side_utopia_ADJ: "Зебриканськ"
 
  SLC_stormleucus_icepaw: "Ібиз Айспо"
+ SLC_imamu: "Імаму"
 
  SLC_fascism_party: "Кліка Айспо"
  SLC_fascism_party_long: "Кліка Айспо"
@@ -3150,12 +4366,38 @@
   SON_HYE_protectorate_2_fascism_DEF: "Гієнська гірнича і залізнична корпорація"
   SON_HYE_protectorate_2_fascism_ADJ: "Гієнськ"
 
+ ### ПАРТІЇ ###
+  SON_neutrality_party: "Лоялісти Зуґе"
+  SON_neutrality_party_long: "Лоялісти Зуґе"
+  SON_communism_party: "Розгнівані раби"
+  SON_communism_party_long: "Розгнівані раби"
+  SON_democratic_party: "Лоялісти Зуґе"
+  SON_democratic_party_long: "Лоялісти Зуґе"
+  SON_fascism_party: "Прибічники Зонні"
+  SON_fascism_party_long: "Прибічники Зонні"
+  SON_new_communism_party: "РВФ"
+  SON_new_communism_party_long: "Революційний визвольний фронт"
+  SON_new_neutrality_party: "Прибічники Мейнсати"
+  SON_new_neutrality_party_long: "Прибічники Мейнсати"
+  SON_new_fascism_party: "Прибічники Мейнсати"
+  SON_new_fascism_party_long: "Прибічники Мейнсати"
+  SON_non_zonni_fascism_party: "Зонніти"
+  SON_non_zonni_fascism_party_long: "Зонніти"
+  SON_corpo_party: "Корпоративна рада"
+  SON_corpo_party_long: "Корпоративна рада"
+
+  SON_puppet_party: "Військова адміністрація"
+  SON_puppet_party_long: "Військова адміністрація"
+
  SON_zonni_zolon: "Зонні Золон"
  SON_regency_council: "Регентська рада"
- SON_angry_mob: "$BAR_angry_mob$"
+ SON_angry_mob: "Розгніваний натовп"
  SON_ture_sylla: "Туре Сілла"
  SON_azkhai_zughe: "Азхай Зуґе"
  SON_nyaberi_zargey: "Ньябері Зарґей"
+
+ SON_chieftess_meynsata: "Вождиця Мейнсата"
+ SON_meynsata_full_name: "Мейнсата Ньяме"
 
 # country_STM
  STM_ikvus_hailstorm: "Іквус Гейлсторм"
@@ -3165,10 +4407,60 @@
  STM_neutrality_party: "Кліка Гейлсторма"
  STM_neutrality_party_long: "Кліка Гейлсторма"
  STM_democratic_party: "Племінні комітети"
- STM_communism_party: "Ковалі єті"
+ STM_communism_party: "Ковалі-єті"
+
+# country_STW
+ STW_ambitious_ruler: "Амбіційний правитель"
+
+ ### ПЕРСОНАЖІ ###
+  STW_gabriela_eagleclaw: "Ґабріела Іґлкло"
+  STW_julius_eagleclaw: "Юліус Іґлкло"
+  STW_regina_eagleclaw: "Реґіна Іґлкло"
+  STW_vitalius_moonbill: "Віталіус Мунбілл"
+  STW_karl_mistfeather: "Карл Містфезер"
+  STW_fritz_helltalon: "Фріц Геллталон"
+  STW_felix_hardbeak: "Фелікс Гардбік"
+  STW_fritz_bronzetail: "Фріц Бронзтейл"
+  STW_august_goldplume: "Ауґуст Ґолдплюм"
+
+ # Радники
+  STW_captain_of_industry: "Петер Містфезер"
+  STW_war_industrialist: "Еміль Стормфезер"
+  STW_prince_of_terror: "Ганс Тандертейл"
+  STW_backroom_backstabber: "Стаффан Дарккло"
+  STW_quartermaster_general: "Отто Силверплюм"
+  STW_compassionate_gentleman: "Ерих Ґолдплюм"
+  STW_head_of_intelligence: "Ева Лайтвінґ"
+  STW_military_theorist: "Макс Гардбік"
+  STW_military_theorist_2: "Джін Іґлкло"
+  STW_military_theorist_3: "Джилліан Айронталон"
+  STW_air_warfare_theorist: "Антон Ґримвінґ"
+  STW_rocket_scientist: "Фелікс Квіквінґ"
+  STW_peasant_collective: "Селянський колектив"
+  STW_army_chief_off: "Отто Бронзтейл"
+  STW_army_chief_def: "Ганс Старбілл"
+  STW_army_chief_man: "Теодор Тандертейл"
+  STW_navy_chief_decisive_bat: "Гаральд Бімкло"
+  STW_navy_submarine: "Анікет Блутейл"
+  STW_bomber_griff: "Стаффан Геллкрест"
+  STW_fighter_griff: "Фриц Ґрейталон"
+  STW_air_chief_all_weather: "Гайнц Уайтвінґ"
+  STW_army_art: "Тобіас Геллкрест"
+  STW_army_inf: "Конрад Стормборн"
+  STW_army_arm: "Отто Стормборн"
+  STW_navy_fleet_log: "Райнголд Ґрейталон"
+  STW_safety_griff: "Ауґуст фон Біксгайм"
+  STW_ground_support_griff: "Еліас Старкрест"
+  STW_regency_council: "Регентська рада"
+
+ ### РІШЕННЯ ###
+  STW_resource_excavation: "Видобуток ресурсів"
 
 # country_TIM
  TIM_agil_agamal: "Аґіл Аґамал"
+
+ TIM_city_of_scholars: "Місто вчених"
+ TIM_trade_nexus: "Сполучна ланка Трансзебриканської торгівлі"
 
 # country_TBK
  BAT_republic: "Нова Місячна Республіка"
@@ -3211,6 +4503,25 @@
  CTH_neo_hazrumenia_puppet_DEF: "Покровительство Кольтфаген"
  CTH_neo_hazrumenia_puppet_ADJ: "Кольтфагенськ"
 
+ ### ПАРТІЇ ###
+  TBK_neutrality_party: "ТНА"
+  TBK_neutrality_party_long: "Тобуцький національний альянс"
+  TBK_communism_party: "ААТ"
+  TBK_communism_party_long: "Анмагал Анмалу Тобуку" # (?)
+  TBK_democratic_party: "ГФ"
+  TBK_democratic_party_long: "Гармонійний фронт"
+  TBK_fascism_party: "Вплив воєначальників"
+  TBK_fascism_party_long: "Вплив воєначальників"
+
+  TBK_TCP_PARTY: "ТЦП"
+  TBK_TCP_PARTY_LONG: "Традиційно-центристська партія" # підглянуто в РЛ
+
+  TBK_vasile_supremacy_PARTY: "Кліка Васіле"
+  TBK_vasile_supremacy_PARTY_LONG: "Кліка Васіле"
+
+  TBK_BAT_TMP_PARTY: "ТЛП"
+  TBK_BAT_TMP_PARTY_LONG: "Традиційно-лунаристська партія" # підглянуто в РЛ
+
  ### ПЕРСОНАЖІ ###
   TBK_pea_shooter: "Пі Шутер"
   TBK_rose_rain: "Роуз Рейн"
@@ -3228,6 +4539,32 @@
   TBK_bean_counter: "Бін Каунтер"
   TBK_home_brew: "Гоум Брю"
   ZUM_premier_balzer: "Прем'єр Балзер"
+
+# country_TBK_AF
+ TBK_AF: "Імперія Джадда"
+ TBK_AF_DEF: "Імперія Джадда"
+ TBK_AF_ADJ: "Джаддськ"
+
+ ### АЛЬЯНСИ ###
+  TBK_AF_alliance: "Альянс світла"
+
+ ### ПЕРСОНАЖІ ###
+  TBK_AF_jaddar_jexiszuir: "Джаддар Джексісзуїр"
+  TBK_AF_jahorse: "Джагорш LXIV"
+  TBK_AF_light_bringer: "Лайт Бринґер"
+  TBK_AF_light_bringer_desc: "§YАвтор портрета§!: Bunnyshrubby"
+  TBK_AF_necorin: "Некорін"
+  TBK_AF_frieren: "Колд Філ"
+  TBK_AF_peashooter: "Пішутер"
+  TBK_AF_sunflower: "Санфлауер"
+  TBK_AF_wallnut: "Уоллнат"
+  TBK_AF_daybreaker: "$EQS_SOL_daybreaker$?"
+  TBK_AF_celestia: "$EQS_princess_celestia$?"
+  TBK_AF_celestialuna: "Принцеси «Селестія» та Луна"
+
+ ### ПОЛІТИЧНІ ПАРТІЇ ###
+  TBK_AF_party_name_long: "Двір Джадда"
+  TBK_AF_party_name: "Двір Джадда"
 
 # country_TEM
  TEM_aztlan_fascism: "Астланська імперія"
@@ -3260,7 +4597,7 @@
  THU_fascism_party: "Кліка Тандербринґера"
  THU_neutrality_party: "Кліка Тандербринґера"
  THU_democratic_party: "Племінні комітети"
- THU_communism_party: "Ковалі єті"
+ THU_communism_party: "Ковалі-єті"
 
 # country_TRD
  TRD_peoples_republic_neutrality: "Скайфолльська торгова федерація"
@@ -3314,6 +4651,20 @@
  TRD_borean_archonate_fascism: "Борейський архонат"
  TRD_borean_archonate_fascism_DEF: "Борейський архонат"
  TRD_borean_archonate_fascism_ADJ: "Борейськ"
+
+ ### НАЗВИ ПАРТІЙ ###
+  TRD_GRI_party: "САУ"
+  TRD_GRI_party_long: "Скайфолльський автономний уряд"
+  #TRD_democratic_socialists: "RSP"
+  #TRD_democratic_socialists_long: "Republikeinse Socialistische Partij"
+  #TRD_imperial_leauge: "KRL"
+  #TRD_imperial_leauge_long: "Kaiserliche Reklamationsliga"
+  #TRD_new_neutral_party: "Welvaartspartij"
+  #TRD_new_neutral_party_long: "The Welvaartspartij of Skyfall"
+  #TRD_new_communist_party: "SSP"
+  #TRD_new_communist_party_long: "Syndicalistisch-Socialistische Partij"
+  #TRD_new_fascist_party: "NRP"
+  #TRD_new_fascist_party_long: "Nationale Religieuze Partij"
 
  ### ПЕРСОНАЖІ ###
   # Лідери
@@ -3896,6 +5247,16 @@
  YAN_dirk_loterijen: "Дірк Лотерейен"
 
 # country_ZAR
+ ### ПАРТІЇ ###
+  ZAR_neutrality_party: "Вплив Атаганів"
+  ZAR_neutrality_party_long: "Вплив Атаганів"
+  ZAR_communism_party: "ААЗ"
+  ZAR_communism_party_long: "Анмагал Анмалу Зарантії" # (?)
+  ZAR_democratic_party: "ТА"
+  ZAR_democratic_party_long: "Татраніт Акавар" # (?)
+  ZAR_fascism_party: "Вплив Амсармудів"
+  ZAR_fascism_party_long: "Вплив Амсармудів"
+
  ### ПЕРСОНАЖІ ###
   ZAR_mekiouzza_ataghan: "Мекіузза Атаган"
   ZAR_wiwurgh: "Вівург Тасавент"
@@ -3931,6 +5292,26 @@
  ZEL_mai_gounama: "Май Ґунама"
 
 # country_ZOO
+ ### НАЗВИ ПАРТІЙ ###
+  ZOO_neutrality_party: "Корона Зонґо"
+  ZOO_neutrality_party_long: "Корона Зонґо"
+  ZOO_neutrality_party_queen_mother: "Королівська рада — мані"
+  ZOO_neutrality_party_queen_mother_long: "Королівська рада — мані-лоялісти"
+  ZOO_communism_party: "Королівська рада — жерці"
+  ZOO_communism_party_long: "Королівська рада — союзники головної жриці Аяни"
+  ZOO_communism_party_queen_mother: "Провідництво віри"
+  ZOO_communism_party_queen_mother_long: "Провідництво віри"
+  ZOO_democratic_party: "Демократи-дисиденти"
+  ZOO_democratic_party_long: "Демократи-дисиденти"
+  ZOO_democratic_anarbek_party: "Королівська рада — інтелігенція"
+  ZOO_democratic_anarbek_party_long: "Королівська рада — інтелігенція Анарбека"
+  ZOO_democratic_party_queen_mother: "Віровідступники"
+  ZOO_democratic_party_queen_mother_long: "Віровідступники"
+  ZOO_fascism_party: "Королівська рада — мані"
+  ZOO_fascism_party_long: "Королівська рада — військові союзники мані Зуби"
+  ZOO_fascism_party_queen_mother: "Корона Зонґо"
+  ZOO_fascism_party_queen_mother_long: "Корона Зонґо"
+
  ### АЛЬЯНСИ ###
   ZOO_alliance_faction: "Східнозебриканський альянс"
   ZOO_centaur_pact_faction: "Східнозебриканський пакт"

@@ -36,9 +36,6 @@
   commercial_nuclear_reactor_desc: "Ця споруда виробляє в області збагачену суміш урану та кристалів для використання в ядерній зброї та електроенергію для цивільної економіки.\n\nКожен ядерний реактор споживає §R14§! £resources_strip|8£.\n$reactor_resource_shortage$"
   reactor_resource_shortage: "Якщо у Вас немає £resources_strip|8£, виробництво ядерних бомб уповільниться."
 
- #bop
-  BOP_TOOLTIP_STABLE: "Баланс сил наразі стабільний."
-
  #bba_decisions_l
   war_escalation_text: "£generic_war_escalation_text_icon Рівень ескалації війни: §Y[?PLB.PLB_war_escalation_level]§!"
   war_escalation_level_tt: "§YПоточна ескалація війни§!\nРівень ескалації збільшується з часом, а також унаслідок різних дій, які вживають чейнджлінґи.\n\nТривалість війни: §Y+[?PLB.PLB_escalation_time_increase_total]§!\nЧейнджлінґи розпочали великий наступ (+1) [GetChangelingRenewedOffensiveText]\n\nЧейнджлінґи виділили принаймні 25 дивізій (+1) [GetChangeling25DivisionsText]\n\nЧейнджлінґи виділили принаймні 300 літаків (+1) [GetChangelingAircraftsText]"
@@ -62,8 +59,8 @@
  #characters_l
   EFFECT_RETIRE_CHARACTER: "Усунути: $NAME|H$ в державі $COUNTRY|Y$."
   EFFECT_CONTEXT_LEADER: "($FLAG$$LEADER|H$)"
-  #CHARACTER_ADVISOR_ON_ADD_TOOLTIP:0 "При найме:"
-  #CHARACTER_ADVISOR_ON_REMOVE_TOOLTIP:0 "При увольнении:"
+  CHARACTER_ADVISOR_ON_ADD_TOOLTIP: "Коли найнято:"
+  CHARACTER_ADVISOR_ON_REMOVE_TOOLTIP: "Коли звільнено:"
 
  #collections_l
   COLLECTION_STATES_IN_ASIA: "Усі області у Грифонії"
@@ -106,10 +103,10 @@
   CONFIRMDELETETEXT_RETURNDESC: "Використане озброєння буде повернене на склад, а §Yвійськові частини§! повернуться в §Yзапаси поні-ресурсів§!. Будь-які §Yекспедиційні війська§! будуть надіслані додому."
   CONFIRMDELETETEXT_NAVYDESC: "Кораблі будуть §RЗНИЩЕНІ§!, а §Yвійськові частини§! повернуться в §Yзапаси поні-ресурсів§!."
   CONFIRMDELETETEXT_RAILWAY_GUNS_TEXT: "Залізничні гармати будуть §RЗНИЩЕНІ§!, а §Yвійськові частини§! повернуться в §Yзапаси поні-ресурсів§!."
-  CONFIRMDELETETEXT_RAILWAY_GUNS_ENCIRCLED_SINGLE: "§RВійськова частина знаходиться в оточенні; Ви втратите все її оснащення та $VALUE|%0$ поні-ресурсів!§!"
-  CONFIRMDELETETEXT_RAILWAY_GUNS_ENCIRCLED_MULTI: "§R$NUM$ військ. част. знаходяться в оточенні; Ви втратите все їхнє оснащення та $VALUE|%0$ поні-ресурсів!§!"
-  CONFIRM_DELETE_ENCIRCLED_SINGLE: "§RВійськова частина знаходиться в оточенні; Ви втратите все її оснащення та $VALUE|%0$ поні-ресурсів!§!"
-  CONFIRM_DELETE_ENCIRCLED_MULTI: "§R$NUM$ військ. част. знаходяться в оточенні; Ви втратите все їхнє оснащення та $VALUE|%0$ поні-ресурсів!§!"
+  CONFIRMDELETETEXT_RAILWAY_GUNS_ENCIRCLED_SINGLE: "§RВійськова частина оточена; Ви втратите все її оснащення та $VALUE|%0$ поні-ресурсів!§!"
+  CONFIRMDELETETEXT_RAILWAY_GUNS_ENCIRCLED_MULTI: "§R$NUM$ військ. част. оточені; Ви втратите все їхнє оснащення та $VALUE|%0$ поні-ресурсів!§!"
+  CONFIRM_DELETE_ENCIRCLED_SINGLE: "§RВійськова частина оточена; Ви втратите все її оснащення та $VALUE|%0$ поні-ресурсів!§!"
+  CONFIRM_DELETE_ENCIRCLED_MULTI: "§R$NUM$ військ. част. оточені; Ви втратите все їхнє оснащення та $VALUE|%0$ поні-ресурсів!§!"
   FE_IRONMAN: "Режим Ironpony"
   FE_IRONMAN_TOOLTIP: "У режимі Ironpony використання консольних команд заблоковане, а гра автоматично зберігається в одному файлі. В цьому режимі відступати нікуди."
   IRONMAN_START: "Запустити Ironpony"
@@ -128,7 +125,7 @@
   ACHIEVEMENTS_VIEW_LOCKED: "§RДосягнення з базової гри не можна заробляти грою в £eaw_text£ Equestria at War!§!" # (&)
   CONFIRMCONSOLIDATEUNITSAREENCIRCLED: "§RОбрані війська оточені; Ви втратите все їхнє оснащення та $VALUE|%0$ їхніх поні-ресурсів!§!"
   CONFIRMCONSOLIDATE_EQUIPMENT_GAIN_CONSOLIDATE_TITLE: "Це буде повернуто на §Hсклад§!/у §Hзапас поні-ресурсів§!:" # (&)
-  CONSOLIDATE_TOOLTIP:0 "Объединение недоукомплектованных и поврежденных частей. Накопленный ими опыт сохраняется. Пони ресурсы и техника объединяются."
+  CONSOLIDATE_TOOLTIP: "Об'єднати ослаблені та пошкоджені військові частини. Досвід об'єднаних частин зберігається. Людські ресурси й оснащення об'єднуються." # vnl. — (&)
   FE_SELECT_SCENARIO: "Обрати континент"
   FE_CHANGE_SCENARIO: "Змінити континент"
   FE_DIFFICULTY_VERY_EASY_TOOLTIP: "§L«Усе гаразд, Рейнбоу Деш. Не всі можуть бути такі сміливі, як я».§!"
@@ -137,6 +134,8 @@
   FE_DIFFICULTY_HARD_TOOLTIP: "§L«Так, це вимагає мужності. Але це також вимагає мізків. А іноді ще й добре пообідати та подрімати».§!"
   FE_DIFFICULTY_VERY_HARD_TOOLTIP: "§L«Сьогодні я вивчила, яка якість справді найважливіша. Певного типу дух. Поривання не кидати. Небажання здаватися, зневірятися — це ознака справжнього переможця!»§!"
   FE_HISTORICAL_TOOLTIP: "Держави, керовані ШІ, намагатимуться обирати §Hнаціональні фокуси§! в історичному порядку. Оберіть це, якщо Ви хочете, щоб країни ближче слідували своїм історичним шляхам. Деякі правила гри будуть несумісні з історичним ШІ."
+  RULE_OPTION_DEFAULT_AI_DESC: "ШІ §Yдинамічно прийматиме рішення на основі свого нинішнього стану§!, а також наперед визначених чинників для особливих дій. Перезавантаження збереження може призвести до інакшого прийняття рішень. Опція «Історичні фокуси ШІ» стає вище цієї поведінки." # (&+)
+  RULE_OPTION_RANDOM_AI_DESC: "ШІ §Yвипадковим чином обере ігровий план на початку гри§! та намагатиметься його дотримуватися. На відміну від «За замовчуванням», рішення ШІ не змінюються з перезавантаженням збереження." # (&+)
   BYPASS_FOCUS_TRIGER: "Фокус буде пропущений, якщо:"
   POLITICS_NOELECTIONS: "Вибори: за подіями"
   POLITICS_NEXT_ELECTION: "Вибори: $DATE$"
@@ -209,13 +208,18 @@
   FOCUS_SEARCH_TYPE_TEXT: "Пошук"
   CHOOSE_INSIGNIA: "Обрати емблему"
 
-  SCORCHED_EARTH_STATE_PREVENT_REPAIRS:0 "Ремонт приостановлен, т. к. в регионе действует тактика выжженной земли."
-  SCORCHED_EARTH_STATE_DOES_NOT_CONTROL_STATE:1 "£trigger_no! Вы не контролируете этот регион.\n"
-  SCORCHED_EARTH_STATE_ALREADY_SCORCHED:1 "£trigger_no! В этом регионе уже действует тактика выжженной земли.\n"
-  SCORCHED_EARTH_STATE_CANT_AFFORD:1 "£trigger_no! Недостаточно политической власти.\n"
-  SCORCHED_EARTH_STATE_NO_SUPPLY_BUILDINGS:1 "trigger_no! В регионе нет зданий снабжения.\n"
-  SCORCHED_EARTH_STATE:2 "\n§HВыжженная земля§!\n\nИзбавиться от железнодорожного сообщения в этом регионе за £pol_power §H$COST$§!, повредив все железные дороги и лишив жителей возможности их чинить."
-  SCORCHED_EARTH_STATE_UNDO:0 "Поручить ремонт железных дорог в этом регионе."
+  SCORCHED_EARTH_STATE_PREVENT_REPAIRS: "Ремонт призупинений через випалену землю в області."
+  SCORCHED_EARTH_STATE_DOES_NOT_CONTROL_STATE: "£trigger_no! Область не під Вашим контролем\n"
+  SCORCHED_EARTH_STATE_ALREADY_SCORCHED: "£trigger_no! Земля в цій області вже випалена.\n"
+  SCORCHED_EARTH_STATE_CANT_AFFORD: "£trigger_no! Недостатньо політичної влади\n\n"
+  SCORCHED_EARTH_STATE_NO_SUPPLY_BUILDINGS: "£trigger_no! В області немає жодних споруд постачання.\n"
+  SCORCHED_EARTH_STATE: "\n§HВипалена земля§!\n\nДозволяє пошкодити залізниці в цій області за £pol_power $COST|H$, що не дозволяє їх полагодити."
+  SCORCHED_EARTH_STATE_UNDO: "Наказати полагодити залізниці в цій області."
+
+  # EAW Added
+  CHANGE_BACKGROUND_TT: "§HИзменить активный фон§!"
+  CHANGE_BACKGROUND_SELECT_ALL: "§HПереключить активацию всех фонов§!\nЕсли выбрано несколько фонов, они будут циклически сменять друг друга на экране меню. Если ни один фон не выбран, игра переключится на фон, соответствующий текущему обновлению."
+  CHANGE_BACKGROUND_TOGGLE: "§GНажмите§!, чтобы §Yдобавить или удалить§! этот фон из списка активных."
 
  #constructions
   CIC_BANK_HEADER: "Надлишок економічного потенціалу" # РЛ, vnl.
@@ -249,8 +253,8 @@
   MANPOWER_PROVINCE_TOOLTIP: "Поні-ресурси: $VAL|*Y$"
   NAVAL_SERVICE_MANPOWER_DESC: "Службові поні-ресурси, необхідні для підтримання працездатності нашого флоту."
   AIR_SERVICE_MANPOWER_DESC: "Службові поні-ресурси, необхідні для підтримання працездатності нашої авіації."
-  MANPOWER_RAILWAY_GUN:0 "Обслуживающий персонал железнодорожного орудия"
-  MANPOWER_RAILWAY_GUN_DESC:0 "§TЭтому §Hжелезнодорожному орудию§! необходимо $AMOUNT|G$ ед. обслуживающего персонала.§!"
+  MANPOWER_RAILWAY_GUN: "Службові поні-ресурси залізничної гармати"
+  MANPOWER_RAILWAY_GUN_DESC: "§TЦій §Hзалізничній гарматі§! потрібно $AMOUNT|G$ осіб у якості службових поні-ресурсів.§!"
 
  #deployment_l
   CONVEYOR_MANPOWER_NEED: "Необхідні поні-ресурси: $AMOUNT|H$"
@@ -331,6 +335,7 @@
   DIPLOMACY_NUMBER_FOREIGN_MANPOWER_SENT:0 "Отправить $MANPOWER|H$ ед. пони ресурсов государству $COUNTRY|H$."
   DIPLOMACY_REQUEST_FOREIGN_MANPOWER_ACTION_DESC:0 "Запросить иностранные пони ресурсы для заполнения гарнизонов."
   DIPLOMACY_REQUEST_FOREIGN_MANPOWER_ACTION_DESC_MORE:0 "Запросить больше иностранных пони ресурсов для заполнения гарнизонов.\nУ нас уже есть $NUMBER|H*$ ед. пони ресурсов из этого государства."
+  SEND_VOLUNTEERS_INFO: "\nОтправленные дивизии будут удалены с карты на время переброски и появятся на ней в указанной стране по завершении переброски. Дивизии можно отозвать домой и они вернутся автоматически, если вы окажетесь в войне или указанное государство заключит мир."
 
   anti_comintern_pact_opinion: "Підписант пакту проти Кризаліс"
   anti_soviet_pact_call_refused: "Недотримання умов пакту проти Кризаліс"
@@ -341,6 +346,7 @@
   worse_pact_against_us: "Підписант пакту проти Кризаліс"
 
  #doctrines_l
+  SUBDOCTRINE_COMMANDOS_DESC:0 "Каждый боец – император. Все наши солдаты без исключения обязаны уметь справляться со сложными, подчас невыполнимыми задачами, и вносить личный вклад в общее дело. От того, насколько хорошо мы их подготовим, будет зависеть успех на фронте."
   SUBDOCTRINE_COASTAL_AIR_PATROL_DESC:0 "Оборона побережья непосредственно у воды – неэффективный и затратный метод. Быстрые и подвижные самолеты способны лучше прикрывать берега от захватчиков."
   SUBDOCTRINE_BROAD_NAVAL_SUPPORT_DESC:0 "Авианосцы – это разведка, господство в воздухе и возможность наносить авиаудары. Под началом умелых командиров соединений эти универсальные корабли становятся незаменимыми."
   GRAND_DOCTRINE_MOBILE_WARFARE_DESC:0 "Нанесите удар там, где они не ждут. Доктрина маневренной войны направлена на преодоление окопного застоя Фалькорской войны и включает в себя стремительное передвижение с целью упреждения и дезорганизации действий противника."
@@ -349,6 +355,7 @@
   SUBDOCTRINE_NIGHT_BOMBING_DESC:0 "Многие теоретики ошибались: бомбардировщик не всегда способен пробиться к цели. Ночные бомбардировки менее точны, зато самолеты и экипажи гораздо чаще возвращаются с заданий."
   SUBDOCTRINE_GRAND_ASSAULT_DESC:0 "Учитывая тяжелый опыт Фалькорской войны, мы должны применять продуманный и методичный подход к предбоевому планированию. Только тогда, используя все наши преимущества, мы сможем обрушиться на врага, словно лавина."
   peoples_war_people_not_things: "Солдаты важнее вещей" # (!)
+  grand_assault_c3i_theory: "К3р: Командування, Контроль, Кумунікація та Розвідка" # vnl.
 
   SUBDOCTRINE_GREAT_WAR_INFANTRY: "Піхота доби Фалькорської війни"
   SUBDOCTRINE_ARMORED_CAVALRY: "Броньований авангард" # УЛ, спільно з РЛ
@@ -361,14 +368,12 @@
  #effect_l
   EFFECT_MAKE_PUPPET: "$TARGET|UY$ стає суб'єктом держави $COUNTRY|Y$."
   EFFECT_MANPOWER_ADD_COUNTRY: "Поні-ресурси: $VAL|+=0$."
-  EFFECT_DISABLE_TEMPLATE_EDITTING:0 "Отключить редактирование шаблона $NAME|H$ и обучение/расформирование входящих в него частей."
-  EFFECT_ENABLE_TEMPLATE_EDITTING:0 "Включить редактирование шаблона $NAME|H$ и обучение/расформирование входящих в него частей."
+  EFFECT_DISABLE_TEMPLATE_EDITTING: "Забороняє редагувати шаблон дивізій $NAME|H$ та тренувати й розпускати війська з ним."
+  EFFECT_ENABLE_TEMPLATE_EDITTING: "Дозволяє редагувати шаблон дивізій $NAME|H$ та тренувати й розпускати війська з ним."
+  EFFECT_WHITE_PEACE_WITH: "Білий мир із державою $COUNTRY|Y$."
+  EFFECT_SET_TRUCE: "Підписує перемир'я з державою $COUNTRY|H$ до $DATE|H$."
 
  #events_l
-  political.4.d:0 "Коммунистическое революционное движение, когда-то популярное лишь среди радикальных студентов и нарушителей спокойствия, заметно увеличило поддержку за счёт рабочего класса [Root.GetAdjective]. Тот факт, что всё больше наших пони предпочитают отождествлять себя с «классом», подразумевает, что социалистические идеи распространяются не только среди радикалов, желающих свергнуть правительство.\n\nЧлены правящей партии [Root.GetRulingParty] сильно недовольны таким поворотом событий, вспоминая былые стабильные времена. Их проблемы небезосновательны. Можно утверждать, что революция уже происходит на нескольких уровнях общества и может быть слишком поздно её остановить."
-  political.4.a:0 "Они могут называть себя как хотят."
-  political.5.t:0 "Солдаты дезертируют в ополчение коммунистов"
-  political.5.d:0 "'Капиталисты и националисты хотят, чтобы вы проливали свою кровь за них на фронте, обращая рабочих против других рабочих в конфликтах, чуждых истинному социалисту! Вместо того, чтобы объединиться с заграничными рабочими, восстать против угнетателей и свергнуть тиранов!'\n\nАрмия, традиционный бастион лояльности и национальной гордости, оказалась восприимчивой к коммунистической пропаганде, быстро распространяющейся в [Root.GetName]. Солдаты дезертируют, отказываясь сражаться за свою страну, а иногда даже вступая в ряды ополчения, готовящегося к революции."
   GAME_OVER_TT: "§RГра закінчиться для Вас.§!\n"
 
   country_capitulated.0.d_positive_both_no_faction: "[This.GetNewspaperHeader][From.From.GetLeader] оголосив, що боягузлива [Root.GetAdjective]а нація більше не може встояти під тиском розміщених у державі [From.From.GetAdjective]их військ. [Root.GetAdjective]а влада вирішила втекти з держави й створити уряд у вигнанні. Їхні основні війська капітулювали, а [From.From.GetNameDef] тепер контролює їхні головні території.\nПопри те, що війна продовжується, тим не менш це велика перемога для держави [From.From.GetNameDef]."
@@ -378,7 +383,7 @@
 
  #equipment_l
   motorized_equipment_0: "Рання вантажівка"
-  motorized_equipment_0_desc:1 "После начала массового производства автотранспорта в Эквестрии и Скайфоле армии стали использовать обычные гражданские грузовики для перевозки припасов и буксировки техники. Грузовики становятся неотъемлемой частью большинства армий."
+  motorized_equipment_0_desc: "Від початку масового виробництва автотранспорту в Еквестрії та Скайфоллі армії почали використовувати прості цивільні вантажівки для перевезення припасів і буксирування озброєння. Відтоді вони стали невід'ємною частиною більшості армій."
 
  #factions_l
   change_leader_rule_manpower: "Кандидат перевершує лідера по поні-ресурсах"
@@ -459,12 +464,12 @@
 
  #ideas_l
   democratic_influence: "Вплив гармонізму"
-  democratic_influence_desc:0 "Давление со стороны гармонии сделало демократию очень популярной и страна готова сотрудничать с другими гармонистами."
+  democratic_influence_desc: "Гармонійний тиск зробив цю ідеологію дуже популярною, що зробило країну схильною до симпатій до інших гармоністів."
   #generic_democratic_reformer:0 "Pro-Harmony Politician"
   #generic_fascist_demagogue:0 "Pro-Supremacy Politician"
-  democratic_opposition_voicing_protests:0 "Гармоничная оппозиция протестует"
+  democratic_opposition_voicing_protests: "Протести гармонійної опозиції"
   democratic_revolutionaries: "Революціонери-гармоністи"
-  democratic_revolutionaries_desc:0 "Если поддержка гармонии превысит 70%, то вспыхнет гражданская война. Если поддержка гармонии упадёт ниже 30%, то революционная активность затихнет."
+  democratic_revolutionaries_desc: "Якщо підтримка гармонії зросте понад 70%, у країні почнеться громадянська війна. Якщо підтримка гармонії впаде нижче 30%, революційна активність зупиниться."
   the_long_lance: "«Довгий спис»"
   the_long_lance_desc:0 "Длинное копьё - это торпеда, специально разработанная Арсеналом Озерграда, которая превосходит своих зарубежных коллег в два раза по дальности поражения. Это значительно повышает её эффективность."
   undisturbed_isolation_desc:0 "Это государство долгое время было политически изолировано от внешнего мира, предпочитая отступать в случае возникновения угрозы. Его промышленность работает лишь на половине своей потенциальной мощности, что может измениться лишь в случае наступления важных событий, которые выведут эту страну из её сна. Однако, в отличие от изолированной страны, это государство всё же продолжало модернизироваться и развиваться."
@@ -495,9 +500,10 @@
   recruit_in_state_to_pool_tt: "Місцевий агент із даною культурою стане доступний для вербування, якщо в нас є відкрита §Yкомірка для агента§!. Цього агента буде важче помітити при проникненні та виконанні завдань у державах із цією культурою."
 
  #military_industrial_organization_l
-  mio_cat_eq_all_light_tank:0 "Все легкие танки и танки-амфибии"
-  mio_cat_eq_all_medium_tank:0 "Все средние танки и основные боевые танки"
-  mio_cat_eq_all_heavy_tank:0 "Все тяжелые и сверхтяжёлые танки"
+  mio_cat_eq_all_light_tank: "Усі легкі танки й танки-амфібії"
+  mio_cat_eq_all_medium_tank: "Усі середні й основні бойові танки"
+  mio_cat_eq_all_heavy_tank: "Усі важкі та надважкі танки"
+  USA_mio_trait_the_can_do_shipyard:0 "Военно-морская верфь «Можем сделать»" # (!)
 
  #modifiers_l
   democratic_drift: "Щоденна підтримка гармонії"
@@ -517,8 +523,14 @@
   MODIFIER_PRODUCTION_FACTORY_EFFICIENCY_GAIN_FACTOR: "£prod_eff Зростання ефективності виробництва"
   MODIFIER_ARMY_SPEED_FACTOR: "Швидкість дивізій"
   MODIFIER_WEEKLY_MANPOWER: "Щотижневі поні-ресурси"
-  dense_rural_infrastructure_desc:0 "Инфраструктура в этом районе уже сильно насыщена местным населением.\n\nМожно удалить, достигнув максимальной §Hинфраструктуры§! в этой области, или если §Hкатегория области§! имеет уровень §HНеплотный городской регион§! или выше." # (!)
-  trade_opinion_factor_tt: " $MODIFIER_TRADE_OPINION_FACTOR$ $RIGHT|Y=%2$"
+  dense_rural_infrastructure_desc: "Мережі інфраструктури в цій області вже й так дуже насичені щільністю місцевого населення.\n\nЦе можна прибрати, досягши максимального рівня §Hінфраструктури§! в цій області або перевівши область у категорію §H$large_town$§! або вище." # (&+)
+  party_popularity_stability_factor_tt: " $MODIFIER_STABILITY_POPULARITY_FACTOR$: $RIGHT|+=%1$"
+  war_stability_factor_tt: " $MODIFIER_STABILITY_WAR_FACTOR$: $RIGHT|+=%1$"
+  offensive_war_stability_factor_tt:  " $MODIFIER_STABILITY_OFFENSIVE_WAR_FACTOR$: $RIGHT|+=%1$"
+  defensive_war_stability_factor_tt: " $MODIFIER_STABILITY_DEFENSIVE_WAR_FACTOR$: $RIGHT|+=%1$"
+  war_support_factor_neutral_tt: "$MODIFIER_WAR_SUPPORT_FACTOR$: $RIGHT|Y=%1$"
+  war_support_factor_tt: " $MODIFIER_WAR_SUPPORT_FACTOR$: $RIGHT|+=%1$"
+  trade_opinion_factor_tt: " $MODIFIER_TRADE_OPINION_FACTOR$: $RIGHT|Y=%2$"
   resistance_activity_tt: " $MODIFIER_RESISTANCE_ACTIVITY_FACTOR$: $RIGHT|R-=%1$"
   cic_construction_boost_factor_tt: " $MODIFIER_CIC_CONSTRUCTION_BOOST_FACTOR$: $RIGHT|+=%1$"
   military_industrial_organization_research_bonus_tt: " $MODIFIER_MIO_RESEARCH_BONUS$: $RIGHT|+=%1$"
@@ -526,6 +538,9 @@
   trade_laws_cost_factor_tt: " $trade_laws_cost_factor$: $RIGHT|-=%1$"
   economy_cost_factor_tt: " $economy_cost_factor$: $RIGHT|-=%1$"
   mobilization_laws_cost_factor_tt: " $mobilization_laws_cost_factor$: $RIGHT|-=%1$"
+  resource_trade_cost_bonus_per_factory_tt: " $MODIFIER_RESOURCE_TRADE_COST_BONUS_PER_FACTORY$: $RIGHT|+=0$"
+  production_speed_arms_factory_factor_tt: " $modifier_production_speed_arms_factory_factor$: $RIGHT|+=%1$"
+  production_speed_industrial_complex_factor_tt: " $modifier_production_speed_industrial_complex_factor$: $RIGHT|+=%1$"
   license_subject_master_purchase_cost_tt: " $MODIFIER_LICENSE_SUBJECT_MASTER_PURCHASE_COST$: $RIGHT|+=%1$"
   tank_manufacturer_cost_factor_tt: " $tank_manufacturer_cost_factor$: $RIGHT|-=%1$"
   aircraft_manufacturer_cost_factor_tt: " $aircraft_manufacturer_cost_factor$: $RIGHT|-=%1$"
@@ -536,9 +551,18 @@
   army_leader_start_planning_level_tt: " $MODIFIER_ARMY_LEADER_START_LOGISTICS_LEVEL$: $RIGHT|G=0$"
   army_leader_start_logistics_level_tt: " $MODIFIER_ARMY_LEADER_START_PLANNING_LEVEL$: $RIGHT|G=0$"
   industrial_concern_cost_factor_tt: " $industrial_concern_cost_factor$: $RIGHT|-=%1$"
+  industrial_concern_cost_factor_tt: " $industrial_concern_cost_factor$: $RIGHT|-=%1$"
   army_chief_cost_factor_tt: " $army_chief_cost_factor$: $RIGHT|-=%1$"
   navy_chief_cost_factor_tt: " $navy_chief_cost_factor$: $RIGHT|-=%1$"
   air_chief_cost_factor_tt: " $air_chief_cost_factor$: $RIGHT|-=%1$"
+  resistance_damage_to_garrison_on_our_occupied_states_tt: " Урон вражеским гарнизонам в наших регионах, оккупированных врагом: $RIGHT|+=%1$" # (!)
+  equipment_capture_factor_tt: " $MODIFIER_EQUIPMENT_CAPTURE_FACTOR$: $RIGHT|+=%1$"
+  command_power_gain_tt: " $MODIFIER_COMMAND_POWER_GAIN$: $RIGHT|+=2$"
+  max_command_power_tt: " $MODIFIER_MAX_COMMAND_POWER$: $RIGHT|+=0$"
+  extra_marine_supply_grace_tt: " $MODIFIER_MARINE_EXTRA_SUPPLY_GRACE$: $RIGHT|+=1$ ч."
+  surrender_limit_tt: " $MODIFIER_SURRENDER_LIMIT$: $RIGHT|+=%1$"
+  MODIFIER_STATIC_ANTI_AIR_DAMAGE_FACTOR: "Коэффициент урона стационарного ПВО" # (!)
+  MODIFIER_STATIC_ANTI_AIR_HIT_CHANCE_FACTOR: "Коэффициент вероятности попадания стационарного ПВО" # (!)
 
   MODIFIER_EXILED_MAPOWER_GAIN_FACTOR: "Щоденні поні-ресурси у вигнанні"
   MODIFIER_EXILED_GOVERNMENT_WEEKLY_MANPOWER: "Щотижневі поні-ресурси уряду у вигнанні"
@@ -566,12 +590,6 @@
   MODIFIER_RIVER_CROSSING_PENALTY_FACTOR: "Штраф до швидкості від форсування річки" # РЛ
   MODIFIER_RIVER_CROSSING_PENALTY_FACTOR_DESC: "Штраф до швидкості від форсування річки: $VALUE|-=%2$" # РЛ
   MODIFIER_RIVER_CROSSING_PENALTY_FACTOR_AGAINST_A_COUNTRY: "Штраф до швидкості від форсування річки проти держави" # РЛ
-  state_resource_oil: "Нафта"
-  state_resource_aluminium: "Алюміній"
-  state_resource_rubber: "Гума"
-  temporary_state_resource_oil: "Нафта"
-  temporary_state_resource_aluminium: "Алюміній"
-  temporary_state_resource_rubber: "Гума"
   country_resource_oil_tt: " $country_resource_oil$: $RIGHT|+=$"
   country_resource_aluminium_tt: " $country_resource_aluminium$: $RIGHT|+=$"
   country_resource_rubber_tt: " $country_resource_rubber$: $RIGHT|+=$"
@@ -587,6 +605,12 @@
   MODIFIER_AIR_DEFENCE_FACTOR: "Воздушная защита" # (!)
   MODIFIER_AIR_MAX_SPEED: "Максимальная скорость авиации" # (!)
   MODIFIER_AIR_MAX_SPEED_FACTOR: "Максимальная скорость авиации" # (!)
+
+  #added to give similar wording to other similar modifiers tooltips
+  modifier_experience_gain_motorized_combat_factor: "Приріст бойового досвіду мотопіхоти"
+  modifier_experience_gain_mechanized_combat_factor: "Приріст бойового досвіду мехапіхоти"
+  modifier_experience_gain_infantry_combat_factor: "Приріст бойового досвіду піхоти"
+  modifier_experience_gain_artillery_combat_factor: "Приріст бойового досвіду артилерії"
 
   ### Fixes from vanilla hoi4
   MODIFIER_LOCAL_RESOURCE_GAIN_EFFICIENCY_PER_INFRASTRUCTURE:0 "Добыча ресурсов на ед. инфраструктуры" # РЛ
@@ -658,6 +682,11 @@
   GARRISON_ENTRY_MANPOWER_TOOLTIP: "Поні-ресурси за придушення: $MANPOWER|*H$\nПоні-ресурси за дивізію: $MANPOWERDIV|*H$"
   FOREIGN_SUPPORT_TOOLTIP: "Поні-ресурси, надані іншими державами."
 
+ #ship_modules_l
+  ship_sub_snorkel_1: "Базовий шноркель" # vnl.
+  ship_sub_snorkel_2: "Поліпшений шноркель" # vnl.
+  ship_sub_snorkel_2_desc: "Удосконалення конструкції шноркеля зменшує проблеми під час використання головних двигунів у бурхливому морі, одночасно зменшуючи ймовірність виявлення шноркеля на радарі." # vnl.
+
  #special_projects_l
   FACILITY_BUILDINGS: "Експериментальні комплекси"
   FACILITY_OWNED_TITLE: "Комплексів у власності:"
@@ -683,7 +712,7 @@
   tactic_masterful_blitz: "Майстерний бліцкріґ" # РЛ, vnl.
 
  #theater_l
-  THEATRE_PRIORITY_DESC:0 "Приоритетность театров военных действий указывает, какой из них первым получит пополнения техники и пони ресурсов."
+  THEATRE_PRIORITY_DESC: "Пріоритет театру визначає, котрий із них першим отримуватиме припаси та поні-ресурси на поповнення."
 
  #traits_l
   democratic_reformer: "Гармонійний реформатор"
@@ -744,6 +773,10 @@
   IRQ_fliegerfuhrer: "Fliegerführer \n(експерт)"
   substance_addict_desc:1 "§LПристрастие к наркотикам явно изменило рассудок этой личности, причём не в лучшую сторону.§!"
   commando_desc:0 "§LУ коммандо немало талантов: он разбирается в морском десанте, воздушном десанте и операциях в холодную погоду.§!"
+  PRC_survivor_of_the_long_march:0 "Опытный партизан"
+  PRC_survivor_of_the_long_march_desc:0 "§LМожет похвастать многолетним опытом сражений против превосходящих сил противника.§!"
+  disgruntled_desc: "§LЭтот индивидуум не скрывает своего недовольства.§!"
+  motivated_desc: "Компетентный индивидуум — это хорошо. Если он мотивирован — это еще лучше."
   operative_skill_1: "Новобранець"
   brave_desc:0 "Лишь храбрый генерал сможет повести солдат на самые опасные задания." # РЛ
   operative_master_interrogator_desc: "Цей агент може розговорити будь-кого."
@@ -786,12 +819,12 @@
   modern_tank_destroyer_brigade_desc: "Шасі основного бойового танка, оснащене ще більшою гарматою замість башти."
   modern_armor: "Основний бойовий танк"
   modern_armor_desc:0 "Основные боевые танки изменились, дабы справляться с большинством ситуаций на поле боя. Мощные орудия и скошенная броня устранили необходимость в разработке специализированных танков."
-  bicycle_battalion: "Велосипедна піхота"
-  marines_recon_desc:0 "Ничто не способно подготовить вчерашнего гражданского к войне, но наши боевые инструкторы уверяют, что могут натаскать новобранцев так, чтобы они действовали максимально эффективно."
+  bicycle_battalion: "Велосипедна піхота" # vnl.
+  marines_recon_desc: "Ніщо не готує істоту до війни, але наші бойові інструктори запевняють, що вони можуть підійти настільки близько, що лише найзагартованіші новобранці потрапляють туди, де все вирішується."
 
-  fire_support: "Рота тяжёлого вооружения" # (!)
-  mot_fire_support: "Моторизированная рота тяжёлого вооружения" # (!)
-  field_guns: "Полевые орудия" # (!)
+  fire_support: "Важкозбройова рота" # РЛ, vnl.
+  mot_fire_support: "Моторизована важкозбройова рота" # РЛ, vnl.
+  field_guns: "Піхотні гармати" # РЛ, vnl.
 
  #waroverview_l
   CAN_SURRENDER_FACTION_MEMBERS: "Вони зараз вооють разом зі своїм альянсом і здадуться, лише якщо всі основні учасники війни капітулюють.\n§YЛідер§! §YРічкової коаліції§! не капітулює, якщо не здався кожен інший її член.\nДо капітуляції лишилось основних учасників:\n$MEMBER_LIST|Y$"
@@ -869,7 +902,7 @@
   MANAGE_EXILED_GOVERNMENTS: "Уряди у вигнанні"
 
  #from loc file lar_operations
-  caustic_personality: "Уїдливий характер"
+  caustic_personality: "Уїдливий характер" # РЛ, vnl.
   capture_cyphers_bribe_desc:1 "У нас є свій агент «усередині». Ми дамо йому достатньо грошей, щоби той викрав книгу шифрів і передав її нашому агенту."
   capture_cyphers_seduction_desc:0 "Наш агент вступить у контакт із тим, хто має доступ до шифру, і скористається своєю чарівністю — або іншими засобами, — щоб отримати копію."
   operation_infiltrate_armed_forces_navy_desc:0 "Впровадитися в спаяні колективи моряків на [From.GetAdjective]их кораблях буде важко, а ось берегові служби — інша справа. Влаштувавши туди свого агента, ми зможемо вивідати цінну інформацію, а також отримаємо можливість підтримувати потім більш складно.§!"
@@ -884,7 +917,7 @@
  #poland_dlc_decisions_l_russian
   decision_cost_CP_25_pp_50: "£command_power£ §Y25§! £pol_power£ §Y50§!"
   decision_cost_CP_25_pp_50_blocked: "£command_power£ §R25§! £pol_power£ §R50§!"
-  decision_cost_CP_25_pp_50_tooltip: "Прийняття цього рішення коштує [This.GetDecisionCostCP25PP50]"
+  decision_cost_CP_25_pp_50_tooltip: "Прийняття цього рішення коштує [This.GetDecisionCostCP25PP25]"
   decision_cost_CP_25_pp_25: "£command_power£ §Y25§! £pol_power£ §Y25§!"
   decision_cost_CP_25_pp_25_blocked: "£command_power£ §R25§! £pol_power£ §R25§!"
   decision_cost_CP_25_pp_25_tooltip: "Прийняття цього рішення коштує [This.GetDecisionCostCP25PP25]"
@@ -945,6 +978,7 @@
  ## army
   THEATER_GROUP_NAME_PATTERN: "$NUMBER$ $ADJECTIVE$ий театр" # РЛ, vnl.
   OFFICERS_SELECT_CUSTOM:0 "Назначить персонажа на должность §H$NAME$§!" # РЛ
+  NOTIFICATION_WE_CAPTURED_GENERAL_DESC:0 "Наши храбрые войска разбили вражескую дивизию, которой командовал[This.GetVerbGendEndA_RU] §H[This.GetName]§!. Этот §H[This.Owner.GetAdjective]ий§! командующий захвачен в плен и транспортирован в регион $LOCATION|H$." # РЛ
 
  ## decisions
   war_propaganda_convoys_desc: "Навіть цивільні можуть допомогти перемогти у війні — завдяки турботі та уважному ставленню до використання матеріалів, кожен грам сталі може стати вдвічі ціннішим для військових зусиль." # РЛ, vnl.

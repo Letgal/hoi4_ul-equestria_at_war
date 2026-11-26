@@ -65,7 +65,7 @@
  VICTORY_POINTS_9236: "Геджуардс"
  VICTORY_POINTS_6864: "Риверпул"
  VICTORY_POINTS_11109: "Сноуїбері"
- VICTORY_POINTS_185:0 "Foothill Fort" # (!)
+ VICTORY_POINTS_185: "Передгірний Форт"
  VICTORY_POINTS_3305: "Рубрум"
  VICTORY_POINTS_304: "Квебак"
  VICTORY_POINTS_9275: "Вічнозелень"
@@ -255,7 +255,7 @@
  VICTORY_POINTS_8054: "Воронашка"
  VICTORY_POINTS_7201: "Орельське"
  VICTORY_POINTS_11879: "Совацьке"
- VICTORY_POINTS_6989: "Скопардовське"
+ VICTORY_POINTS_6989: "Скопардовський"
  VICTORY_POINTS_10376: "Гусака"
  VICTORY_POINTS_1571: "Голубашка"
  VICTORY_POINTS_2083: "Голдкрестів"
@@ -454,6 +454,7 @@
  VICTORY_POINTS_18783: "Нортпойнт"
  VICTORY_POINTS_18759: "Клотон"
  VICTORY_POINTS_18748: "Кантерфорд"
+ VICTORY_POINTS_18750: "Кламат"
  VICTORY_POINTS_18737: "Клаудсфолл"
  VICTORY_POINTS_18680: "Скворквуд"
  VICTORY_POINTS_18741: "Гаулінґтон"
@@ -660,124 +661,124 @@
  VICTORY_POINTS_10794: "Калкронд"
  VICTORY_POINTS_11999: "Ебберкурніґ"
  VICTORY_POINTS_5069: "Оферкліф"
- VICTORY_POINTS_2794: "Сорго"
- VICTORY_POINTS_16672: "Озелень"
- VICTORY_POINTS_16710: "Спокій"
- VICTORY_POINTS_16721: "Дикий Рис"
- VICTORY_POINTS_6227: "Масикот"
- VICTORY_POINTS_5679: "Кіновар" # жіночий рід
- VICTORY_POINTS_4895: "Рапсодія"
- VICTORY_POINTS_3637: "Пахощі" # алт. Евфонія
- VICTORY_POINTS_2656: "Святкування"
- VICTORY_POINTS_2867: "Пекое"
- VICTORY_POINTS_4494: "Абрикоса"
- VICTORY_POINTS_3998: "Лляна Насінина"
- VICTORY_POINTS_3047: "Амбра"
- VICTORY_POINTS_5502: "Сяйво"
- VICTORY_POINTS_5308: "Синява"
- VICTORY_POINTS_5888: "Селадон"
- VICTORY_POINTS_5891: "Цинобра" # Гвоздика в рос. варіанті
- VICTORY_POINTS_8259: "Жасмин"
- VICTORY_POINTS_6425: "Кориця"
- VICTORY_POINTS_8738: "Охра"
- VICTORY_POINTS_8785: "Каолін"
- VICTORY_POINTS_9080: "Гіацинт"
- VICTORY_POINTS_8936: "Льос"
- VICTORY_POINTS_16653: "Тик"
- VICTORY_POINTS_16670: "Перламутр"
- VICTORY_POINTS_16675: "Прозорливість"
- VICTORY_POINTS_16723: "Хурма" # Персиммон
- VICTORY_POINTS_11011: "Петунце"
- VICTORY_POINTS_7966: "Кукурудзяний Шовк"
- VICTORY_POINTS_10206: "Ауреолін"
- VICTORY_POINTS_8407: "Цинобреза"
- VICTORY_POINTS_8311: "Хризантема" # алт. Конкорд
- VICTORY_POINTS_17104: "Петрикор"
- VICTORY_POINTS_5789: "Бамбук"
- VICTORY_POINTS_17150: "Платан"
- VICTORY_POINTS_10188: "Кедр"
- VICTORY_POINTS_8909: "Базальт"
- VICTORY_POINTS_9029: "Смілка"
- VICTORY_POINTS_4068: "Ґінкґо"
- VICTORY_POINTS_8720: "Комптонія"
- VICTORY_POINTS_2988: "Бузок"
- VICTORY_POINTS_2986: "Парча"
- VICTORY_POINTS_2939: "Шафран"
- VICTORY_POINTS_8886: "Щириця"
- VICTORY_POINTS_8956: "Оцвітина"
- VICTORY_POINTS_3043: "Вишня"
- VICTORY_POINTS_5429: "Гібіскус"
- VICTORY_POINTS_13055: "Теракота"
- VICTORY_POINTS_13049: "Польовий Шпат"
- VICTORY_POINTS_2732: "Суглинки"
- VICTORY_POINTS_12990: "Перидот"
- VICTORY_POINTS_16698: "Сурма"
- VICTORY_POINTS_5434: "Флінт"
- VICTORY_POINTS_8762: "Глід"
- VICTORY_POINTS_4490: "Півонія"
- VICTORY_POINTS_8834: "Ваточник"
- VICTORY_POINTS_8786: "Тюльпанове Дерево"
- VICTORY_POINTS_16703: "Росичка"
- VICTORY_POINTS_8540: "Камфора"
- VICTORY_POINTS_2893: "Сайсі"
- VICTORY_POINTS_13043: "Аґава"
+ VICTORY_POINTS_2794: "Сорго" # Sorghum
+ VICTORY_POINTS_16672: "Озелень" # Verdant
+ VICTORY_POINTS_16710: "Спокій" # Tranquility
+ VICTORY_POINTS_16721: "Дикий Рис" # Wateroats
+ VICTORY_POINTS_6227: "Масикот" # Massicot
+ VICTORY_POINTS_5679: "Кіновар" # Vermilion — «кіновар» жіночого роду
+ VICTORY_POINTS_4895: "Рапсодія" # Rhapsody
+ VICTORY_POINTS_3637: "Пахощі" # Fragrance — алт. Евфонія (Euphony)
+ VICTORY_POINTS_2656: "Святкування" # Jubilee
+ VICTORY_POINTS_2867: "Пекое" # Pekoe
+ VICTORY_POINTS_4494: "Абрикоса" # Apricot
+ VICTORY_POINTS_3998: "Лляна Насінина" # Flaxseed
+ VICTORY_POINTS_3047: "Амбра" # Ambergris
+ VICTORY_POINTS_5502: "Сяйво" # Radiance
+ VICTORY_POINTS_5308: "Синява" # Zaffre
+ VICTORY_POINTS_5888: "Селадон" # Celadon
+ VICTORY_POINTS_5891: "Цинобра" # Cinnabar — РЛ: Гвоздика
+ VICTORY_POINTS_8259: "Жасмин" # Jasmine
+ VICTORY_POINTS_6425: "Кориця" # Cinnamon
+ VICTORY_POINTS_8738: "Охра" # Ochre
+ VICTORY_POINTS_8785: "Каолін" # Kaolin
+ VICTORY_POINTS_9080: "Гіацинт" # Hyacinth
+ VICTORY_POINTS_8936: "Льос" # Loess
+ VICTORY_POINTS_16653: "Тик" # Teak
+ VICTORY_POINTS_16670: "Перламутр" # Nacre
+ VICTORY_POINTS_16675: "Прозорливість" # Serendipity
+ VICTORY_POINTS_16723: "Хурма" # Persimmon (Персиммон)
+ VICTORY_POINTS_11011: "Петунце" # Petuntse
+ VICTORY_POINTS_7966: "Кукурудзяний Шовк" # Cornsilk
+ VICTORY_POINTS_10206: "Ауреолін" # Aureolin
+ VICTORY_POINTS_8407: "Цинобреза" # Cinabrese
+ VICTORY_POINTS_8311: "Хризантема" # Chrysanthemum — алт. Конкорд (Concord)
+ VICTORY_POINTS_17104: "Петрикор" # Petrichor
+ VICTORY_POINTS_5789: "Бамбук" # Bamboo
+ VICTORY_POINTS_17150: "Платан" # Sycamore
+ VICTORY_POINTS_10188: "Кедр" # Cedar
+ VICTORY_POINTS_8909: "Базальт" # Basalt
+ VICTORY_POINTS_9029: "Смілка" # Campion
+ VICTORY_POINTS_4068: "Ґінкґо" # Gingko
+ VICTORY_POINTS_8720: "Комптонія" # Sweetfern
+ VICTORY_POINTS_2988: "Бузок" # Lilac
+ VICTORY_POINTS_5869: "Парча" # Brocade
+ VICTORY_POINTS_2939: "Шафран" # Saffron
+ VICTORY_POINTS_8886: "Щириця" # Amaranth
+ VICTORY_POINTS_8956: "Оцвітина" # Perianth
+ VICTORY_POINTS_3043: "Вишня" # Cerise
+ VICTORY_POINTS_5429: "Гібіскус" # Hibiscus
+ VICTORY_POINTS_13055: "Теракота" # Terracotta
+ VICTORY_POINTS_13049: "Польовий Шпат" # Feldspar
+ VICTORY_POINTS_2732: "Суглинки" # Loam
+ VICTORY_POINTS_12990: "Перидот" # Peridot
+ VICTORY_POINTS_16698: "Сурма" # Antimony
+ VICTORY_POINTS_5434: "Флінт" # Chert
+ VICTORY_POINTS_8762: "Глід" # Hawthorn
+ VICTORY_POINTS_4490: "Півонія" # Peony
+ VICTORY_POINTS_8834: "Ваточник" # Milkweed
+ VICTORY_POINTS_8786: "Тюльпанове Дерево" # Tuliptree
+ VICTORY_POINTS_16703: "Росичка" # Sundew
+ VICTORY_POINTS_8540: "Камфора" # Camphor
+ VICTORY_POINTS_2893: "Сайсі" # Sycee
+ VICTORY_POINTS_13043: "Аґава" # Agave
  VICTORY_POINTS_6475: "Велика Жимолость" # Woodbine
- VICTORY_POINTS_12159: "Фосфор"
- VICTORY_POINTS_13360: "Алое"
- VICTORY_POINTS_8309: "Мірис"
- VICTORY_POINTS_5288: "Живокіст"
- VICTORY_POINTS_5403: "Ячмінь"
- VICTORY_POINTS_5911: "Аґат"
- VICTORY_POINTS_3643: "Гречка"
- VICTORY_POINTS_5450: "Крокіс"
- VICTORY_POINTS_8515: "Лічі"
- VICTORY_POINTS_8808: "Кунжут"
- VICTORY_POINTS_5741: "Підмаренник"
- VICTORY_POINTS_19065: "Буркун"
- VICTORY_POINTS_16665: "Пальчатка"
- VICTORY_POINTS_16662: "Безтурботність"
- VICTORY_POINTS_5534: "Масив"
- VICTORY_POINTS_4231: "Цвіт"
+ VICTORY_POINTS_12159: "Фосфор" # Phosphor
+ VICTORY_POINTS_13360: "Алое" # Aloe
+ VICTORY_POINTS_8309: "Мірис" # Cicely
+ VICTORY_POINTS_5288: "Живокіст" # Comfrey
+ VICTORY_POINTS_5403: "Ячмінь" # Barleycorn
+ VICTORY_POINTS_5911: "Аґат" # Agate
+ VICTORY_POINTS_3643: "Гречка" # Buckwheat
+ VICTORY_POINTS_5450: "Крокіс" # Safflower
+ VICTORY_POINTS_8515: "Лічі" # Lychee
+ VICTORY_POINTS_8808: "Кунжут" # Sesame
+ VICTORY_POINTS_5741: "Підмаренник" # Woodruff
+ VICTORY_POINTS_19065: "Буркун" # Melilot
+ VICTORY_POINTS_16665: "Пальчатка" # Crabgrass
+ VICTORY_POINTS_16662: "Безтурботність" # Serein
+ VICTORY_POINTS_5534: "Масив" # Massif
+ VICTORY_POINTS_4231: "Цвіт" # Blossom
  KXM_VICTORY_POINTS_4231: "Цвіт"
  KIR_VICTORY_POINTS_4231: "Цвіт"
  KIS_VICTORY_POINTS_4231: "Цвіт"
  KIC_VICTORY_POINTS_4231: "Цвіт"
- VICTORY_POINTS_16374: "Лотос"
+ VICTORY_POINTS_16374: "Лотос" # Lotus
  KXM_VICTORY_POINTS_16374: "Лотос"
  KIR_VICTORY_POINTS_16374: "Лотос"
  KIS_VICTORY_POINTS_16374: "Лотос"
  KIC_VICTORY_POINTS_16374: "Лотос"
- VICTORY_POINTS_16634: "Бальзам"
+ VICTORY_POINTS_16634: "Бальзам" # Balsam
  KXM_VICTORY_POINTS_16634: "Бальзам"
  KIR_VICTORY_POINTS_16634: "Бальзам"
  KIS_VICTORY_POINTS_16634: "Бальзам"
  KIC_VICTORY_POINTS_16634: "Бальзам"
- VICTORY_POINTS_2866: "Хлібна Насінина" # (?) Breadseed. Зовсім інше
+ VICTORY_POINTS_2866: "Хлібна Насінина" # (?): Breadseed. Зовсім інше
  KXM_VICTORY_POINTS_2866: "Хлібна Насінина"
  KIR_VICTORY_POINTS_2866: "Хлібна Насінина"
  KIS_VICTORY_POINTS_2866: "Хлібна Насінина"
  KIC_VICTORY_POINTS_2866: "Хлібна Насінина"
- VICTORY_POINTS_2203: "Фалу" # (?) Falu
+ VICTORY_POINTS_2203: "Фалу" # (?): Falu
  KXM_VICTORY_POINTS_2203: "Фалу"
  KIR_VICTORY_POINTS_2203: "Фалу"
  KIS_VICTORY_POINTS_2203: "Фалу"
  KIC_VICTORY_POINTS_2203: "Фалу"
- VICTORY_POINTS_16573: "Сонцестояння"
- VICTORY_POINTS_16579: "Орхідея"
- VICTORY_POINTS_16608: "Стрілиця" # Arrowroot в англійській, але це інше
+ VICTORY_POINTS_16573: "Сонцестояння" # Solstice
+ VICTORY_POINTS_16579: "Орхідея" # Orchid
+ VICTORY_POINTS_16608: "Стрілиця" # АЛ: Arrowroot, але це інше
  VICTORY_POINTS_16639: "Твердиця" # Durum [wheat] = Пшениця тверда # алт. Алойне дерево
- VICTORY_POINTS_4399: "Бритвозлак"
- VICTORY_POINTS_3841: "Акація"
- VICTORY_POINTS_5578: "Азалія"
- VICTORY_POINTS_17113: "В. П. Баобаб" # MilSet = військове поселення?
- VICTORY_POINTS_17127: "В. П. Іроко"
- VICTORY_POINTS_16732: "В. П. Баньян"
- VICTORY_POINTS_2342: "Сумах"
+ VICTORY_POINTS_4399: "Бритвозлак" # Razorgrain
+ VICTORY_POINTS_3841: "Акація" # Acacia
+ VICTORY_POINTS_5578: "Азалія" # Azalea
+ VICTORY_POINTS_17113: "В. П. Баобаб" # Baobab — MilSet = військове поселення?
+ VICTORY_POINTS_17127: "В. П. Іроко" # Iroko
+ VICTORY_POINTS_16732: "В. П. Баньян" # Banyan
+ VICTORY_POINTS_2342: "Сумах" # Sumach
  VICTORY_POINTS_4221: "Мала Жимолость" # Honeysuckle
- VICTORY_POINTS_5729: "Меллорн"
- VICTORY_POINTS_16705: "Астраґал"
- VICTORY_POINTS_16322: "Настурція"
- VICTORY_POINTS_4211: "Фенхель"
+ VICTORY_POINTS_5729: "Меллорн" # Mallorn
+ VICTORY_POINTS_16705: "Астраґал" # Milkvetch
+ VICTORY_POINTS_16322: "Настурція" # Watercress
+ VICTORY_POINTS_4211: "Фенхель" # Fennel
  VICTORY_POINTS_15947: "Туд-Буколе"
  VICTORY_POINTS_15929: "Телекаґон"
  VICTORY_POINTS_16059: "Кавалан"
@@ -826,6 +827,7 @@
  VICTORY_POINTS_9158: "Форміціда"
  VICTORY_POINTS_3774: "Даймондфлейк"
  VICTORY_POINTS_10448: "Вінніпеґ"
+ VICTORY_POINTS_685: "Омматідіум"
  VICTORY_POINTS_492: "Ґрюллоблатод"
  VICTORY_POINTS_7118: "Феслотт"
  VICTORY_POINTS_10318: "Ассіна"
@@ -851,10 +853,10 @@
  VICTORY_POINTS_6597: "Гай Медових Стільників"
  VICTORY_POINTS_17873: "Страумфйорд"
  VICTORY_POINTS_18908: "Мейрші"
- VICTORY_POINTS_19563:0 "Sorgo"
- VICTORY_POINTS_18955:0 "Katou"
- VICTORY_POINTS_19610:0 "Ogardu"
- VICTORY_POINTS_18906:0 "Zatchi"
+ VICTORY_POINTS_19563: "Сорґо"
+ VICTORY_POINTS_18955: "Кату"
+ VICTORY_POINTS_19610: "Оґарду"
+ VICTORY_POINTS_18906: "Затчі"
  VICTORY_POINTS_2257: "Арушгей"
  VICTORY_POINTS_4025: "Фростспринґ"
  VICTORY_POINTS_19732: "Анеґа"
@@ -880,7 +882,7 @@
  VICTORY_POINTS_1117: "Скаллінґ"
  VICTORY_POINTS_12609: "Олдпайн" # Стара Сосна
  VICTORY_POINTS_1446: "Ґейздейл"
- VICTORY_POINTS_16779:0 "Xidid Cawska" # (!)
+ VICTORY_POINTS_16779: "Хідід-Чауска"
  VICTORY_POINTS_19249: "Оаза Ширва"
  VICTORY_POINTS_13823: "Бакан"
  VICTORY_POINTS_14255: "Ґаллопан"
@@ -931,9 +933,9 @@
  VICTORY_POINTS_12945: "Пшижецька"
  VICTORY_POINTS_14000: "Боругерд" # (&)
  VICTORY_POINTS_9256: "Халдун" # (&)
- VICTORY_POINTS_15148:0 "Cape Gale" # (!)
- VICTORY_POINTS_15164:0 "Blizzard Bay"
- VICTORY_POINTS_20037:0 "Waterspout"
+ VICTORY_POINTS_15148: "Мис Буремного Вітру"
+ VICTORY_POINTS_15164: "Затока Заметілей"
+ VICTORY_POINTS_20037: "Водяний Смерч"
 
  VICTORY_POINTS_13921: "Еш-Шмейрекія" # 1000
  VICTORY_POINTS_13955: "Мейнзва" # 1001
@@ -1001,7 +1003,7 @@
  VICTORY_POINTS_16554: "Мзінґа" # 1127
  VICTORY_POINTS_16601: "Зана" # 1128
  VICTORY_POINTS_17111: "Евасо-Зебро" # 1129
- VICTORY_POINTS_11627: "Сайрс-Голлоу" # 113
+ VICTORY_POINTS_11627: "Сайрз-Голлоу" # 113
  VICTORY_POINTS_1372: "Ітебра" # 1130
  VICTORY_POINTS_16645: "Кісмейнайо" # 1131
  VICTORY_POINTS_16584: "Зарава" # 1132
@@ -1232,7 +1234,7 @@
  VICTORY_POINTS_11672: "Клаудсдейл" # 68
  VICTORY_POINTS_18629: "Аскаліон" # 688
  VICTORY_POINTS_3431: "Вейверфронт" # 69
- VICTORY_POINTS_18736: "Террасія" # 695
+ VICTORY_POINTS_18736: "Коконат-Раш" # РЛ: Кокосовий потік
  VICTORY_POINTS_18681: "Айн-Тротґуре" # 697
  VICTORY_POINTS_18417: "Зебіноп" # 703
  VICTORY_POINTS_18365: "Амейнсья" # 704
@@ -1442,32 +1444,32 @@
  VICTORY_POINTS_19467: "Заура"
  VICTORY_POINTS_19420: "Заззеб"
  VICTORY_POINTS_5973: "Зеббі"
- VICTORY_POINTS_6477: "Vinterwyvern" # (!)
- VICTORY_POINTS_6977: "Peurametsä" # (!)
- VICTORY_POINTS_7291: "Viherlaakso" # (!)
- VICTORY_POINTS_3807: "Talvivaara" # (!)
- VICTORY_POINTS_11853: "Solgud" # (!)
- VICTORY_POINTS_11654: "Carabid" # (!)
- VICTORY_POINTS_9587: "Upper Macintosh" # (!)
- VICTORY_POINTS_10023: "Tetzcilli" # (!)
- VICTORY_POINTS_3856: "Cornutopia" # (!)
- VICTORY_POINTS_11751: "Woodsburgh" # (!)
- VICTORY_POINTS_580: "Hornville" # (!)
- VICTORY_POINTS_3716: "Mangifer" # (!)
- VICTORY_POINTS_7858: "Sunshower" # (!)
- VICTORY_POINTS_9737: "Thealey" # (!)
- VICTORY_POINTS_536: "Meeks" # (!)
- VICTORY_POINTS_11784: "Gemstown" # (!)
- VICTORY_POINTS_3095: "Swampston" # (!)
- VICTORY_POINTS_9930: "Goodgroom" # (!)
- VICTORY_POINTS_11026: "Ramsville" # (!)
- VICTORY_POINTS_3331: "Blueside" # (!)
- VICTORY_POINTS_12674: "Winsome Falls" # (!)
- VICTORY_POINTS_1560: "Utstøttbygd" # (!)
- VICTORY_POINTS_3876: "Klyukva" # (!)
- VICTORY_POINTS_11066: "Landish" # (!)
- VICTORY_POINTS_10370: "Larvae" # (!)
- VICTORY_POINTS_10457: "Gyne" # (!)
- VICTORY_POINTS_4285: "Keyholm" # (!)
- VICTORY_POINTS_913: "Elytron" # (!)
- VICTORY_POINTS_6385: "Svetlopon" # (!)
+ VICTORY_POINTS_6477: "Вінтервіверн"
+ VICTORY_POINTS_6977: "Пеурамется"
+ VICTORY_POINTS_7291: "Вігерлааксо"
+ VICTORY_POINTS_3807: "Талвіваара"
+ VICTORY_POINTS_11853: "Солґуд"
+ VICTORY_POINTS_11654: "Карабід"
+ VICTORY_POINTS_9587: "Верхній Макінтош"
+ VICTORY_POINTS_10023: "Тецсіллі"
+ VICTORY_POINTS_3856: "Корнутопія"
+ VICTORY_POINTS_11751: "Кольтбурґ"
+ VICTORY_POINTS_580: "Горнвілль"
+ VICTORY_POINTS_3716: "Манґіфер"
+ VICTORY_POINTS_7858: "Сонячна Злива" # Саншауер
+ VICTORY_POINTS_9737: "Тілі"
+ VICTORY_POINTS_536: "Мікс"
+ VICTORY_POINTS_11784: "Джемстаун"
+ VICTORY_POINTS_3095: "Суомпстон"
+ VICTORY_POINTS_9930: "Ґудґрум"
+ VICTORY_POINTS_11026: "Ремсвілль"
+ VICTORY_POINTS_3331: "Блусайд"
+ VICTORY_POINTS_12674: "Вінсом-Фолз" # 186
+ VICTORY_POINTS_1560: "Утстьоттбюґд"
+ VICTORY_POINTS_3876: "Клюква"
+ VICTORY_POINTS_11066: "Ландиш"
+ VICTORY_POINTS_10370: "Ларви"
+ VICTORY_POINTS_10457: "Ґіне"
+ VICTORY_POINTS_4285: "Кейгольм"
+ VICTORY_POINTS_913: "Елітрон"
+ VICTORY_POINTS_6385: "Свєтлопонь"

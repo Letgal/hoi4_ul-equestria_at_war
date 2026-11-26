@@ -1023,8 +1023,8 @@ GRY: "Грифія"
  GRY_democratic: "Республіка Зафія"
  GRY_democratic_DEF: "Республіка Зафія"
  GRY_democratic_ADJ: "Зафійськ"
- GRY_neutrality_DEF: "Грифійська Січ"
- GRY_neutrality: "Грифійська Січ"
+ #GRY_neutrality_DEF: "Грифійська Січ" # WFAS: винесено до замін
+ #GRY_neutrality: "Грифійська Січ" # WFAS: винесено до замін
  GRY_neutrality_ADJ: "Грифійськ"
  GRY_communism: "Каївська комуна"
  GRY_communism_DEF: "Каївська комуна"

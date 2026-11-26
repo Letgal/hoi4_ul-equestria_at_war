@@ -53,7 +53,7 @@
   OLE_mieli: "Ілма Міелі"
   ole_Elmo_Wirtanen: "Елмо Віртанен"
   OLE_elain_olsen: "Елайн Олсен"
-  OLE_elain_olsen_desc:0 "§YЖиттєпис§!: Elain lived on the outskirts of Östskog as a peasant who dreamed with owning a tomato garden, until at the age of 16 she enlisted in the army when she discovered that the threat of invasion was real.\n\nElain is very skittish and her performance on the field as a recruit was miserable, but she managed to gain promotions by being very useful at helping her superiors with organization matters until she achieved a more suitable position to exploit her capabilities. She doesn't understand ideologies, she just will do everything in her power to protect her family and friends." # (!)
+  OLE_elain_olsen_desc: "§YБіографія§!: Елайн жила на околицях Естскуґу як селянка, яка мріяла мати томатний сад, аж поки у 16 років не записалася до армії, коли дізналася, що загроза вторгнення є реальною.\n\nЕлайн дуже ляклива, і її результати на полі як новобранця були жалюгідними, але їй вдалося отримати підвищення, будучи дуже корисною в допомозі своєму керівництву з організаційними питаннями, поки не отримала більш відповідну посаду для реалізації своїх здібностей. Вона не розуміється на ідеологіях, вона просто робитиме все, що в її силах, щоб захистити свою сім'ю та друзів." # (@+++)
 
  # Компанії
   OLE_haakon_tank_co: "Haakon Tank Co."
@@ -359,7 +359,7 @@
  OLE_workers_scientific_committee:0 "Робітничий науковий комітет"
  #OLE_workers_scientific_committee_desc:0 "Робітничий науковий комітет"# Different duplicate from Eaw
  OLE_johan_dies_tp:0 "§YКороль Юган «Дьєвулен» мертвий!\n"
- OLE_civil_war:0 "Оленійська громадянська війна"
+ OLE_civil_war:0 "Громадянська війна в Оленії"
  investment:0 "Інвестиції"
  OLE_CHN_cooperation:0 "Чейнджлінзько-оленійська співпраця"
  CHN_refused_OLE_puppet:0 "Відмова від підпорядкування"
@@ -686,3 +686,5 @@
  OLE_johan_exiled_tp: "§YКороль Юган «Дьєвулен» буде засланий.§!\n"
  OLE_johan_dungeon_tp: "§YКороль Юган «Дьєвулен» буде ув’язнений.§!\n"
  V_Seer_TP:0 "§RПровидці підтримають ваші законні претензії на трон, однак ви будете в їхньому боргу.§!\n"
+
+ OLE_rehabilitate_generals_tp: "Список генералів, котрих можна пощадити, якщо вони стали на бік ворога в нашій громадянській війні:\n§Y$OLE_roshuo$\n$OLE_haakon$\n$OLE_perkele_chief$\n$OLE_maantlerhime$\n$OLE_einair_kainen$\n$OLE_alvari_pirhonen$\n$OLE_eilert$\n$OLE_ansa_sito$\n$OLE_virta$\n$OLE_rikka_kaalinpaa$§!"
