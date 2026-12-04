@@ -872,6 +872,259 @@
  ######
  CHN_acornage_colony_tt: "§C$CHN_acornage_colonisation_modifier_updated$§!\n\n$MODIFIER_LOCAL_FACTORIES$: §G+50%§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+50%§!\n$MODIFIER_RESISTANCE_DECAY$: §G+50%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+50.00%§!\n$MODIFIER_GLOBAL_MONTHLY_POPULATION$: §G+75.00%§!\n$MODIFIER_LOCAL_NON_CORE_MANPOWER$: §G+75.00%§!"
 
+# country_CTL
+ CTL_REPUBLIC_fascism: "Чітальський Радж"
+ CTL_REPUBLIC_fascism_DEF: "Чітальський Радж"
+ CTL_REPUBLIC_democratic: "Чітальська конфедерація"
+ CTL_REPUBLIC_democratic_DEF: "Чітальська конфедерація"
+ CTL_REPUBLIC_neutrality: "Чітальська конфедерація"
+ CTL_REPUBLIC_neutrality_DEF: "Чітальська конфедерація"
+
+ CTL_HIN_fascism: "Королівство Гіндія"
+ CTL_HIN_fascism_DEF: "Королівство Гіндія"
+ CTL_HIN_fascism_ADJ: "Гіндійськ"
+ CTL_HIN_democratic: "Гіндійська конфедерація"
+ CTL_HIN_democratic_DEF: "Гіндійська конфедерація"
+ CTL_HIN_democratic_ADJ: "Гіндійськ"
+ CTL_HIN_neutrality: "Королівство Гіндія"
+ CTL_HIN_neutrality_DEF: "Королівство Гіндія"
+ CTL_HIN_neutrality_ADJ: "Гіндійськ"
+ CTL_HIN_communism: "Гіндійська республіка оленів"
+ CTL_HIN_communism_DEF: "Гіндійська республіка оленів"
+ CTL_HIN_communism_ADJ: "Гіндійськ"
+ CTL_HIN_kratokracy: "Трумділанд"
+ CTL_HIN_kratokracy_DEF: "Трумділанд"
+ CTL_HIN_kratokracy_ADJ: "Трумділандськ"
+
+ HIN_UNI_fascism: "Гіндійський Радж"
+ HIN_UNI_fascism_DEF: "Гіндійський Радж"
+ HIN_UNI_fascism_ADJ: "Гіндійськ"
+ HIN_UNI_democratic: "Гіндійська конфедерація"
+ HIN_UNI_democratic_DEF: "Гіндійська конфедерація"
+ HIN_UNI_democratic_ADJ: "Гіндійськ"
+ HIN_UNI_neutrality: "Гіндійська конфедерація"
+ HIN_UNI_neutrality_DEF: "Гіндійська конфедерація"
+ HIN_UNI_neutrality_ADJ: "Гіндійськ"
+ HIN_UNI_communism: "Гіндійська республіка оленів"
+ HIN_UNI_communism_DEF: "Гіндійська республіка оленів"
+ HIN_UNI_communism_ADJ: "Гіндійськ"
+
+ CTL_HIN_V_kratokracy: "Трумділанд"
+ CTL_HIN_V_kratokracy_DEF: "Трумділанд"
+ CTL_HIN_V_kratokracy_ADJ: "Трумділандськ"
+ CTL_HIN_V_fascism: "Трумділанд"
+ CTL_HIN_V_fascism_DEF: "Трумділанд"
+ CTL_HIN_V_fascism_ADJ: "Трумділандськ"
+
+ CTL_TUYA_fascism: "Чітальська Вісь"
+ CTL_TUYA_fascism_DEF: "Чітальська Вісь"
+ CTL_TUYA_fascism_ADJ: "Чітальськ"
+
+ CTL_JAKUB_neutrality: "Повстання Канелі"
+ CTL_JAKUB_neutrality_DEF: "Повстання Канелі"
+ CTL_JAKUB_neutrality_ADJ: "Канелійськ"
+
+ BRS_CTL_color_neutrality: "Барасінґська автономія"
+ BRS_CTL_color_neutrality_DEF: "Барасінґська автономія"
+ BRS_CTL_color_neutrality_ADJ: "Барасінґськ"
+
+ YAR_LMB_democratic: "Ярілство Ламбет"
+ YAR_LMB_democratic_DEF: "Ярілство Ламбет"
+ YAR_LMB_democratic_ADJ: "Ламбетськ"
+ YAR_LMB_neutrality: "Ярілство Ламбет"
+ YAR_LMB_neutrality_DEF: "Ярілство Ламбет"
+ YAR_LMB_neutrality_ADJ: "Ламбетськ"
+
+ HIN_TAU_fascism: "Протекторат Таунґпау"
+ HIN_TAU_fascism_DEF: "Протекторат Таунґпау"
+ HIN_TAU_democratic: "Протекторат Таунґпау"
+ HIN_TAU_democratic_DEF: "Протекторат Таунґпау"
+ HIN_TAU_neutrality: "Протекторат Таунґпау"
+ HIN_TAU_neutrality_DEF: "Протекторат Таунґпау"
+
+ CTL_TAU_democratic: "Протекторат Таунґпау"
+ CTL_TAU_democratic_DEF: "Протекторат Таунґпау"
+ CTL_TAU_neutrality: "Протекторат Таунґпау"
+ CTL_TAU_neutrality_DEF: "Протекторат Таунґпау"
+ CTL_TAU_fascism: "Протекторат Таунґпау"
+ CTL_TAU_fascism_DEF: "Протекторат Таунґпау"
+
+ # НЕ ДОДАНИЙ БЛОК [CTL_CME – HIN_HIP_ADJ]
+ CTL_CME: "Кемелійський протекторат"
+ CTL_CME_DEF: "Протекторат Кемелія"
+ CTL_CME_ADJ: "Верблюдов"
+
+ HIN_CME: "Кемелійський протекторат"
+ HIN_CME_DEF: "Протекторат Кемелія"
+ HIN_CME_ADJ: "Верблюдов"
+
+ CTL_CDR: "Велика Зонікійська держава"
+ CTL_CDR_DEF: "Велика Зонікійська держава"
+ CTL_CDR_ADJ: "Зонікійськ"
+
+ HIN_CDR: "Велика Зонікійська держава"
+ HIN_CDR_DEF: "Велика Зонікійська держава"
+ HIN_CDR_ADJ: "Зонікійськ"
+
+ CTL_MCW: "Макавіанський домініон"
+ CTL_MCW_DEF: "Домініон Макавія"
+ CTL_MCW_ADJ: "Макавіанськ"
+
+ HIN_MCW: "Макавіанський домініон"
+ HIN_MCW_DEF: "Домініон Макавія"
+ HIN_MCW_ADJ: "Макавіанськ"
+
+ CTL_ROA: "Конфедерація Роамських Держав"
+ CTL_ROA_DEF: "Конфедерація Роамських Держав"
+ CTL_ROA_ADJ: "Роамськ"
+
+ HIN_ROA: "Конфедерація Роамських Держав"
+ HIN_ROA_DEF: "Конфедерація Роамських Держав"
+ HIN_ROA_ADJ: "Роамськ"
+
+ CTL_ZUM: "Hazrumenian Union State" # (!)
+ CTL_ZUM_DEF: "the Union State of Hazrumenia" # (!)
+ CTL_ZUM_ADJ: "Хазруменськ"
+
+ HIN_ZUM: "Hazrumenian Union State" # (!)
+ HIN_ZUM_DEF: "the Union State of Hazrumenia" # (!)
+ HIN_ZUM_ADJ: "Хазруменськ"
+
+ CTL_HIP: "Мандатна Гіпогрифія"
+ CTL_HIP_DEF: "Гіндійський мандат у Гіпогрифії"
+ CTL_HIP_ADJ: "Гіпогрифськ"
+
+ HIN_HIP: "Мандатна Гіпогрифія"
+ HIN_HIP_DEF: "Гіндійський мандат у Гіпогрифії"
+ HIN_HIP_ADJ: "Гіпогрифськ"
+ # КІНЕЦЬ БЛОКУ
+
+ CTL_KIR_democratic: "Говерсгольмістська Кірія"
+ CTL_KIR_democratic_DEF: "Вільна конфедерація Кірії"
+ CTL_KIR_democratic_ADJ: "Кіріанськ"
+
+ # НЕ ДОДАНИЙ БЛОК [CTL_KIR_generic – HIN_KHM_ADJ]
+ CTL_KIR_generic: "Гіндійська Кірія"
+ CTL_KIR_generic_DEF: "Сполучені провінції Кірії"
+ CTL_KIR_generic_ADJ: "Кірійськ"
+
+ HIN_KIR_generic: "Kirin Overlordship" # (!)
+ HIN_KIR_generic_DEF: "the Hindian Overlordship of Kiria" # (!)
+ HIN_KIR_generic_ADJ: "Кірійськ"
+
+ CTL_KHM: "Герцогство Зайкірія"
+ CTL_KHM_DEF: "Герцогство Зайкірія"
+ CTL_KHM_ADJ: "Зайкірійськ"
+
+ HIN_KHM: "Сполучені провінції Зайкірії"
+ HIN_KHM_DEF: "Сполучені провінції Зайкірії"
+ HIN_KHM_ADJ: "Зайкірійськ"
+ # КІНЕЦЬ БЛОКУ
+
+ Deerkind_formable_democratic: "Федеративні Штати Роду Оленячого"
+ Deerkind_formable_democratic_DEF: "Федеративні Штати Роду Оленячого"
+ Deerkind_formable_neutrality: "Унітарна держава роду оленячого"
+ Deerkind_formable_neutrality_DEF: "Унітарна держава роду оленячого"
+ Deerkind_formable_fascism: "Імперська оленяча гегемонія"
+ Deerkind_formable_fascism_DEF: "Імперська оленяча гегемонія"
+ Deerkind_formable_communism: "Паноленячий Союз"
+ Deerkind_formable_communism_DEF: "Паноленячий Союз"
+ Deerkind_formable_ADJ: "Оленяч"
+
+ ### ПАРТІЇ ###
+  CTL_fascism_hoversholm_party: "Говерсгольмова вісь"
+  CTL_fascism_hira_party: "Рамачанина вісь"
+  CTL_fascism_gurat_party: "Ґуратова вісь"
+
+  CTL_neutrality_party_dem: "Чітальська народна партія"
+  CTL_democratic_party_dem: "Ліберальна партія Чіталу"
+  CTL_national_party: "Національна партія Чіталу"
+
+  CTL_democratic_party_co7: "Давіртанненова банда"
+  CTL_neutrality_party_co7: "Рада семи"
+  CTL_fascism_party_co7: "Реформістські фракції"
+
+  CTL_neutrality_party_con: "Республіканська партія–Г"
+  CTL_neutrality_party_con_long: "Республіканська партія Чітальської конфедерації — говерсгольмісти"
+
+  CTL_communism_party_con: "Республіканська партія–Ш"
+  CTL_communism_party_con_long: "Республіканська партія Чітальської конфедерації — шахіти"
+
+  CTL_real_neutrality_party_con: "Республіканська партія–Ц"
+  CTL_real_neutrality_party_con_long: "Республіканська партія Чітальської конфедерації — централісти"
+
+  CTL_fascism_party_con: "National Rejuvination Party" # (!)
+  CTL_fascism_party_con_long: "Chitali National Rejuvination Party" # (!)
+
+  CTL_neutrality_party_ben: "Якобіанські традиціоналісти"
+  CTL_democratic_party_ben: "Бендженові лоялісти"
+
+  CTL_fascism_party_jak: "Дім Кудлінен"
+  CTL_neutrality_part_jak: "Дім Кудлінен"
+
+  CTL_fascism_party_bhu: "Віту Ґурат" # (&): не знаю, що це значить. слід перевірити. ~ L.H.
+
+ ### ПЕРСОНАЖІ ###
+  CTL_benjen_v: "Бенджен V"
+  CTL_council_of_three: "Рада трьох"
+  CTL_dannya_shah: "Даннія-шах"
+  CTL_jakob_kudlinen: "Якоб Кудлінен"
+  CTL_jakob_ii: "Якоб II"
+  CTL_jeff: "Іеффрі Гуддарнен"
+  CTL_liem: "Ліем Весфельт"
+  CTL_vaalan: "Ваалан Лаукканен"
+  CTL_sven: "Свен Авендлен"
+  CTL_winter_glades: "Вінтер Ґлейдс"
+  CTL_bhushan: "Бгушан Ґурат"
+  CTL_bhushan_ii: "Бгушан II"
+  CTL_davirtannen: "Бенджен Давіртаннен"
+  CTL_ivar_hoversholm: "Івар Говерсгольм"
+  CTL_konnar: "Коннар"
+  CTL_dreia_lavborg: "Дрея з Лавборґа"
+  CTL_jarald_virannen: "Яральд Віраннен"
+  CTL_ana_srati: "Ана Шраті"
+  CTL_LMB_elik: "Елік Бароннен"
+  CTL_LMB_wasil: "Васіль Кагнлі"
+  CTL_LMB_pensha: "Пенша Рашантх"
+  CTL_LMB_jakob: "Якуб I"
+  CTL_ascended_hoversholm: "ВОЗНЕСЕНИЙ ІВАР ГОВЕРСГОЛЬМ"
+  CTL_raili_ninessen: "Райлі Нінессен"
+  CTL_eva_pillai: "Ева Піллаї"
+
+ CTL_faction: "Осткранбійський альянс"
+ CTL_Olenian_Alliance: "Відновники Дірлаґа" # інак. Реставраціоністи
+ CTL_Hindian_Alliance: "Всегіндійський національний блок"
+
+ ### РИСИ ###
+ CTL_benjen_trait: "Добрий вікінг"
+ CTL_the_harmonic_benjen_trait: "Добрий вікінг"
+ CTL_prince_of_cervids: "Принц оленевих"
+ CTL_the_cooler_benjen_trait: "Спадкоємець повелителів морів"
+ seer_occultist: "Протеже Коннара"
+ CTL_intellectual: "Найнудніший олень Чіталу"
+ CTL_staunch_progressive: "Запальний прогресивіст"
+ CTL_kind_soul: "Revolutionary Equinophile" # (!)
+ CTL_enlightened_executive: "Narcissistic Visionary" # (!)
+ CTL_scheming_spymistress: "Scheming Spymistress" # (!)
+ CTL_scheming_spymistress2: "The Watchful Mother of Chital" # (!)
+ CTL_scheming_spymistress3: "Мати і захисниця"
+ CTL_liberator: "Vituvippavar" # (!)
+ CTL_upjumped_socialite: "Jumped-up Socialite" # (!)
+ CTL_biased_bureaucrat: "Biased Businessdeer" # (!)
+ CTL_bureaucratic_nightmare: "Бюрократичний кошмар"
+ CTL_bloated_manufacturer: "Bloated Manufacturer" # (!)
+ CTL_voice_of_the_people: "Голос народу"
+ CTL_father_of_a_new_chital: "Батько Чіталу"
+ CTL_whippersnapper: "Presumptuous Pipsqueak" # (!)
+ CTL_whippersnapper_restrained: "Secluded Sovereign" # (!)
+ CTL_whippersnapper_embraced: "Jakob's Favorite Nephew" # (!)
+ CTL_a_bride_for_chital: "A Bride for Chital" # (!)
+ CTL_pride_of_the_south: "Гордість півдня"
+ CTL_neolib_moment: "Найнудніший олень у Чіталі"
+ CTL_to_the_nines: "To the Nines" # (!)
+ CTL_dannya_trait: "Carpetbagging Insurgent" # (!)
+
+ ### НАЗВИ ###
 # country_EQS_TNO
  EQS_TWI_TABBY: "Кантерлотське регентство"
  EQS_TWI_TABBY_DEF: "Регентство Еквестрійського князівства"

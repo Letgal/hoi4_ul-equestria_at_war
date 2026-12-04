@@ -105,6 +105,7 @@
 + [x] `country_CRY_NLR` (переклав *Green Kitten*)
 + [x] `country_CRY_SOL` (переклав *Green Kitten*)
 + [x] `country_CTH` (умовно; переклав *StasJesus*)
++ [x] `country_CTL` (переклав *Bovcun*)
 + [x] `country_CYA` (переклав *Green Kitten*)
 + [x] `country_DED` (переклав *Bovcun*) — `(&)`
 + [ ] `country_DEP` (умовно завершено)
