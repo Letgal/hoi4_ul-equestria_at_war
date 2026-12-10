@@ -324,6 +324,15 @@
 # eaw_yeti_tech
  yeti_race: "Раса єті"
 
+ TITLE_YETI_LANDWARFARE_SUBTITLE: "Держава та війна"
+ TITLE_YETI_AIRWARFARE_SUBTITLE: "Повітряна спеціалізація"
+ TITLE_YETI_STORMCREATURES_SUBTITLE: "Істоти бурі"
+
+ yeti_folder: "Технології єті"
+ yeti_folder_desc: "Промислові, соціальні та військові технології, притаманні расі єті."
+
+ storm_creatures: "Істоти бурі"
+
 # eaw_zebra_tech
  zebra_folder: "Технології зебр"
  zebra_folder_desc: "Промислові, соціальні та військові технології, притаманні расі зебр."
