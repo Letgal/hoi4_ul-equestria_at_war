@@ -161,9 +161,9 @@
  modifier_army_sub_unit_heavy_dragons_attack_factor: "Атака старших драконів"
  modifier_army_sub_unit_heavy_dragons_defence_factor: "Захист старших драконів"
 
- modifier_army_sub_unit_storm_creatures_attack_factor: "Атака істот шторму"
- modifier_army_sub_unit_storm_creatures_defence_factor: "Захист істот шторму"
- modifier_army_sub_unit_storm_creatures_speed_factor: "Швидкість істот шторму"
+ modifier_army_sub_unit_storm_creatures_attack_factor: "Атака істот бурі"
+ modifier_army_sub_unit_storm_creatures_defence_factor: "Захист істот бурі"
+ modifier_army_sub_unit_storm_creatures_speed_factor: "Швидкість істот бурі"
 
  modifier_army_sub_unit_dervishes_attack_factor: "Атака дервішів"
  modifier_army_sub_unit_dervishes_defence_factor: "Захист дервішів"

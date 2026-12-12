@@ -11,20 +11,20 @@
  KIR_PSOL_alerticon_8_tt: "[!KIR_PSOL_alerticon_8_click]"
 
  #The text for your alerts. Some of them include named data scripted loc and require additional processing in their scripted loc reference.
- KIR_PSOL_alerticon_title_1: "§YНемає керівної партії§! (провінційний сейм)"
- KIR_PSOL_alerticon_title_1_desc: "Провінційні сейми без керівної партії: [THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
- KIR_PSOL_alerticon_title_2: "§YВиберіть нову керівну партію§! (провінційний сейм)"
+ KIR_PSOL_alerticon_title_1: "§YНемає керівної партії§! (провінційний сойм)"
+ KIR_PSOL_alerticon_title_1_desc: "Провінційні сойми без керівної партії: [THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
+ KIR_PSOL_alerticon_title_2: "§YВиберіть нову керівну партію§! (провінційний сойм)"
  KIR_PSOL_alerticon_title_2_desc: "Ми можемо вибрати нову керівну партію для: [THIS.KIR_PSOL_alert_location_array_recursive_loc_2]"
- KIR_PSOL_alerticon_title_3: "§YПризупинений провінційний сейм§!"
- KIR_PSOL_alerticon_title_3_desc: "Призупинені провінційні сейми: [THIS.KIR_PSOL_alert_location_array_recursive_loc_3]"
+ KIR_PSOL_alerticon_title_3: "§YПризупинений провінційний сойм§!"
+ KIR_PSOL_alerticon_title_3_desc: "Призупинені провінційні сойми: [THIS.KIR_PSOL_alert_location_array_recursive_loc_3]"
  KIR_PSOL_alerticon_title_4: "§YНемає керівної партії§! (муніципалітет)"
  KIR_PSOL_alerticon_title_4_desc: "Муніципалітети без керівної партії: [THIS.KIR_PSOL_alert_location_array_recursive_loc_4]"
  KIR_PSOL_alerticon_title_5: "§YВиберіть нову керівну партію§! (муніципалітет)"
  KIR_PSOL_alerticon_title_5_desc: "Ми можемо вибрати нову керівну партію для: [THIS.KIR_PSOL_alert_location_array_recursive_loc_5]"
 
- KIR_PSOL_alert_location_array_recursive_loc_1_tt: "\n - Провінційний сейм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_1.GetName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
- KIR_PSOL_alert_location_array_recursive_loc_2_tt: "\n - Провінційний сейм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_2.GetName]§!\nТермін повноважень закінчиться за ([?KIR_PSOL_alert_location_array_recursive_loc_temp_var_2:KIR_STATE_SGUI_PALACE_TERM_REMOVAL_TIMER|Y0]) дн.[THIS.KIR_PSOL_alert_location_array_recursive_loc_2]" #Add for each recursive alert type
- KIR_PSOL_alert_location_array_recursive_loc_3_tt: "\n - Провінційний сейм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_3.GetName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_3]"
+ KIR_PSOL_alert_location_array_recursive_loc_1_tt: "\n - Провінційний сойм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_1.GetName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_1]"
+ KIR_PSOL_alert_location_array_recursive_loc_2_tt: "\n - Провінційний сойм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_2.GetName]§!\nТермін повноважень закінчиться за ([?KIR_PSOL_alert_location_array_recursive_loc_temp_var_2:KIR_STATE_SGUI_PALACE_TERM_REMOVAL_TIMER|Y0]) дн.[THIS.KIR_PSOL_alert_location_array_recursive_loc_2]" #Add for each recursive alert type
+ KIR_PSOL_alert_location_array_recursive_loc_3_tt: "\n - Провінційний сойм: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_3.GetName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_3]"
  KIR_PSOL_alert_location_array_recursive_loc_4_tt: "\n - Муніципалітет: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_4.GetCapitalVictoryPointName]§![THIS.KIR_PSOL_alert_location_array_recursive_loc_4]"
  KIR_PSOL_alert_location_array_recursive_loc_5_tt: "\n - Муніципалітет: §Y[?KIR_PSOL_alert_location_array_recursive_loc_temp_var_5.GetCapitalVictoryPointName]§!\nТермін повноважень закінчиться за ([?KIR_PSOL_alert_location_array_recursive_loc_temp_var_5:KIR_STATE_SGUI_PALACE_TERM_REMOVAL_TIMER|Y0]) дн.[THIS.KIR_PSOL_alert_location_array_recursive_loc_5]" #Add for each recursive alert type
  KIR_PSOL_alert_none: ""

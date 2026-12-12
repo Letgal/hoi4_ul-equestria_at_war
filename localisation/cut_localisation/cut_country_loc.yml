@@ -1125,6 +1125,10 @@
  CTL_dannya_trait: "Carpetbagging Insurgent" # (!)
 
  ### НАЗВИ ###
+ VICTORY_POINTS_17874: "Ааттогамн"
+ CTL_vp_ivorhamn: "Іворгамн"
+ CTL_vp_valdehamn: "Валдегамн"
+
 # country_EQS_TNO
  EQS_TWI_TABBY: "Кантерлотське регентство"
  EQS_TWI_TABBY_DEF: "Регентство Еквестрійського князівства"
